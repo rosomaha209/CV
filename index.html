@@ -1,252 +1,1306 @@
 <!DOCTYPE html>
-
-<html lang="uk">
-<link rel="stylesheet" href="styles/style.css">
-<link rel="stylesheet" href="styles/styleMobile.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
-    
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Junior Back-end Developer</title>
-    <link rel="icon" href="img/icon.png" type="image/x-icon" >
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Sliusar – Messtechnik, Elektronik, Software</title>
+<meta name="description" content="Roman Sliusar, Dresden: vernetzte Mess- und Steuerungssysteme, von der Platine über die Firmware bis zur Web-App. Projekte, Werdegang, Zertifikate und Kontakt.">
+<meta name="theme-color" content="#0a2622">
+<link rel="canonical" href="https://rosomaha209.github.io/CV/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a2622'/%3E%3Cpath d='M3 16h5c2 0 2-9 4-9s3 18 5 18 2-12 4-12 1 3 3 3h5' fill='none' stroke='%23ff6a3a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rosomaha209.github.io/CV/">
+<meta property="og:title" content="Roman Sliusar – Messtechnik, Elektronik, Software">
+<meta property="og:description" content="Vernetzte Mess- und Steuerungssysteme: von der Platine über die Firmware bis zur Web-App.">
+<meta property="og:image" content="https://rosomaha209.github.io/CV/vorschau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Roman Sliusar","url":"https://rosomaha209.github.io/CV/","address":{"@type":"PostalAddress","addressLocality":"Dresden","addressCountry":"DE"},"knowsAbout":["Messtechnik","Elektronik","Leiterplatten","ESP32","C++","LoRaWAN","MQTT","Python"],"sameAs":["https://www.linkedin.com/in/rsliusar/","https://github.com/rosomaha209"]}</script>
+<noscript><style>#lang,input,.btn,.gain,.parts,.find,#more,.read,.hint,#tip,.stage,#mem,#sw,#part,#pcb .stage,#step,.row,[role=status]{display:none!important}section{min-height:0!important}.beam{min-height:0}</style></noscript>
+<style>
+@font-face{font-family:"Barlow Semi Condensed";src:url(schriften/barlow-semi-condensed-700.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Barlow;src:url(schriften/barlow-500.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(schriften/jetbrains-mono-400.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Sofia Sans Semi Condensed";src:url(schriften/sofia-sans-semi-condensed-700-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Sofia Sans";src:url(schriften/sofia-sans-500-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"JetBrains Mono";src:url(schriften/jetbrains-mono-400-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+:root{
+  --mask:#0a2622; --mask-2:#0f332d; --track:#1b4a41; --copper:#d8a25e; --silk:#edf1e4; --silk-dim:#a3b8ac; --signal:#ff6a3a;
+  --sans:Barlow,"Sofia Sans","Segoe UI",Roboto,sans-serif; --head:"Barlow Semi Condensed","Sofia Sans Semi Condensed","Arial Narrow",sans-serif;
+  --mono:"JetBrains Mono",Consolas,"SF Mono",Menlo,monospace;
+  --pad:clamp(20px,4.5vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--mask);color:var(--silk);font-family:var(--sans);font-size:clamp(17px,1.15vw,20px);line-height:1.5;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+a{color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:3px solid var(--copper);outline-offset:4px;border-radius:4px}
+section{position:relative;padding:0 var(--pad)}
+section>canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+section>canvas.gl{inset:auto;-webkit-mask-image:linear-gradient(#000 calc(100% - 70px),transparent);mask-image:linear-gradient(#000 calc(100% - 70px),transparent)}
+#amp>canvas.gl{-webkit-mask-image:none;mask-image:none}
+section>*:not(canvas){position:relative}
+
+@media (max-width:420px){header{gap:1.1rem!important}}
+header{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:flex-end;gap:1.6rem;align-items:center;padding:1.1rem var(--pad)}
+header a,header button{font:inherit;font-size:.95rem;color:var(--silk);background:none;border:0;padding:.6rem 0;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+header #lang{gap:.7rem;color:var(--silk-dim);user-select:none;-webkit-user-select:none}#lang span{border-bottom:2px solid transparent}#lang:hover{color:var(--silk)}#lang .on{color:var(--silk);border-color:var(--signal)}
+
+#hero{min-height:max(100svh,680px);display:grid;grid-template:auto minmax(300px,1fr)/minmax(0,1.15fr) minmax(0,.85fr);column-gap:4vw;padding-top:clamp(84px,12vh,130px)}
+h1{font-size:clamp(3.3rem,9.4vw,9.2rem);line-height:.88;font-weight:700;font-family:var(--head);letter-spacing:-.02em}
+.lead{margin-top:1.5rem;font-size:clamp(1.15rem,1.7vw,1.6rem);line-height:1.35;max-width:25em;text-wrap:pretty}
+.where{margin-top:.7rem;color:var(--silk-dim)}
+.scopebox{display:flex;flex-direction:column;min-height:240px}
+.scope{flex:1;min-height:170px}
+.read{display:flex;gap:2rem;font-family:var(--mono);font-size:.95rem;padding:0 0 .5rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.read i{font-style:normal}.read span{color:var(--silk-dim)} .read b{font-weight:400;display:inline-block;min-width:5.6em;text-align:right}
+.beam{grid-column:1/-1;min-height:280px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.beam.drag{cursor:grabbing}
+#tip{position:absolute;left:0;top:0;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:2px solid var(--signal);background:transparent;touch-action:none;cursor:inherit;will-change:transform;opacity:0;transition:opacity .3s}
+#tip::after{content:"";position:absolute;inset:21px;border-radius:50%;background:var(--signal)}
+.hint{position:absolute;left:0;bottom:clamp(14px,3vh,34px);display:flex;gap:1rem 1.3rem;align-items:center;flex-wrap:wrap;color:var(--silk);max-width:min(100%,34rem)}
+.btn{font:inherit;color:var(--mask);background:var(--silk);border:0;border-radius:6px;padding:.6rem 1.1rem;min-height:44px;cursor:pointer}
+.btn:hover{background:#fff} .btn:active{transform:translateY(1px)}
+
+#amp,#mcu,#pcb{min-height:100svh;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:6vw;align-items:center;padding-block:clamp(70px,12vh,130px)}
+h2{font-size:clamp(2.3rem,5vw,4.6rem);line-height:.95;font-weight:700;font-family:var(--head);letter-spacing:-.01em}
+#amp p,#mcu p,#pcb p,#flt p,#wkz p,#proj p,#weg p,#dat p,#kon p{margin-top:1.2rem;max-width:31em;text-wrap:pretty}
+.gain{margin-top:2rem;display:grid;gap:.5rem;max-width:26rem}
+.gain label{display:flex;justify-content:space-between;align-items:baseline}
+.gain output{font-family:var(--mono);font-size:1.5rem;font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;width:100%;height:44px;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--copper)}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--copper)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;margin-top:-11px;border-radius:50%;background:var(--silk);border:6px solid var(--signal)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--silk);border:6px solid var(--signal)}
+#state,#state3,#state4,#state6{min-height:3em;margin:.4rem 0 .8rem}
+#mcu{padding-block:64px 76px}
+#pcb .stage{grid-template-rows:1fr;min-height:min(74vh,680px);padding:0 0 0 40px}#pcbv{touch-action:pan-y;cursor:grab}#pcbv.drag{cursor:grabbing}
+.row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}#step{min-height:7.6em}#step code{display:block;margin-top:.7rem;font-family:var(--mono);font-size:.92rem;color:var(--copper);font-variant-ligatures:none}
+#flt{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);column-gap:6vw;align-items:center;padding-block:104px 76px}
+#flt .stage{order:-1;grid-template-rows:1fr 170px;min-height:min(80vh,740px);row-gap:1.4rem;padding-right:0}
+#spec{touch-action:pan-y;cursor:ew-resize;min-height:380px}
+#flt .parts{margin-top:1.4rem}#flt .btn{margin-top:1.4rem}
+#wkz,#proj,#weg,#dat,#kon{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:6vw;padding-block:clamp(70px,12vh,130px) 110px}
+#wkz,#proj{padding-bottom:40px}
+#kon{min-height:100svh;padding-bottom:1.4rem}
+#kon .btn{margin-top:1.8rem}#state6{margin-top:1rem}
+#sw{min-height:clamp(340px,48vh,480px);touch-action:pan-y;cursor:grab}#sw.drag{cursor:grabbing}
+#list3{gap:1.5rem;margin-top:2.4rem}
+#list3 span{display:block;color:var(--silk-dim)}
+#list3 a{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.2;overflow-wrap:anywhere;transition:color .3s}
+#list3 .on a{color:var(--signal)}
+.foot{grid-column:1/-1;margin-top:4.5rem;display:grid;grid-template-columns:auto 1fr;gap:.6rem 2.5rem;color:var(--silk-dim);font-size:.95rem}
+.foot summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.25em;color:var(--silk)}
+.foot details a{display:inline-flex;align-items:center;min-height:44px}.foot details{grid-column:1/-1}.foot details p{max-width:44em;margin-top:.2rem!important}
+.langs{margin-top:2.2rem;display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.6rem;max-width:26rem}
+.langs dt{color:var(--silk-dim)}
+.find{margin-top:1.8rem;display:grid;gap:.4rem;max-width:26rem}
+.find input{font:inherit;color:var(--silk);background:var(--mask-2);border:1.5px solid var(--copper);border-radius:6px;padding:.5rem .8rem;min-height:48px;width:100%}
+.find input::placeholder{color:var(--silk-dim)}
+#dat .parts{margin-top:1.1rem}
+#mem{position:relative;min-height:clamp(360px,50vh,500px);touch-action:pan-y}
+#chipname{position:absolute;left:0;top:0;max-width:min(22rem,86vw);padding:.4rem .8rem;border-radius:6px;background:var(--silk);color:var(--mask);font-size:.95rem;line-height:1.3;pointer-events:none}
+#res{list-style:none;padding:0;margin-left:58px}
+#res li{display:flex;justify-content:space-between;gap:.2rem 1.5rem;align-items:center;min-height:48px;padding:.35rem 0;border-bottom:1.5px solid var(--track)}
+#res .by{color:var(--silk-dim);text-align:right;flex:none}
+#more{margin:1.4rem 0 0 58px}
+.list{list-style:none;padding:0 0 0 58px;display:grid;gap:3.2rem}
+.list h3{font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.1;font-family:var(--head)}
+:is(#wkz,#proj,#weg) .list p.yr{margin-top:.35rem;color:var(--silk-dim)}
+:is(#wkz,#proj,#weg) .list p.d{margin-top:.7rem;max-width:34em}
+:is(#wkz,#proj,#weg) .list p.tech{font-variant-ligatures:none;margin-top:.6rem;font-family:var(--mono);font-size:.9rem;color:var(--copper);max-width:none}
+.list a{display:inline-flex;align-items:center;min-height:44px}
+#mcu .stage{grid-template-rows:1fr 170px;min-height:min(80vh,740px);row-gap:1rem}
+#board{touch-action:pan-y;cursor:grab;min-height:380px}
+#board.drag{cursor:grabbing}
+.parts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem;max-width:31rem}
+.parts button{font:inherit;color:var(--silk);background:var(--mask);border:1.5px solid var(--copper);border-radius:6px;padding:.4rem .85rem;min-height:44px;cursor:pointer}
+.parts button:hover{background:var(--track)}
+.parts button[aria-pressed=true]{background:var(--signal);border-color:var(--signal);color:#1c0a03}
+#part{min-height:8.6em;max-width:31em}
+#part p{margin-top:1rem}
+#part code{font-variant-ligatures:none;display:block;margin-top:.7rem;font-family:var(--mono);font-size:.92rem;color:var(--copper);overflow-wrap:anywhere}
+.stage{display:grid;grid-template-rows:150px 1fr;min-height:min(70vh,600px);padding-right:clamp(26px,4vw,64px)}
+.out{min-height:280px}
+.next{position:absolute!important;left:var(--pad);bottom:1.6rem;color:var(--silk-dim)}
+
+@media (max-width:1240px){.read{justify-content:space-between;gap:.5rem;font-size:.8rem}.read b{min-width:4.4em}}
+:lang(uk) .read b{min-width:3.4em}
+@media (max-width:380px){.read b{min-width:3.4em!important}}
+@media (max-width:820px){
+  #hero{grid-template:auto auto minmax(270px,1fr)/minmax(0,1fr);row-gap:1.4rem;padding-top:76px}
+  h1{font-size:clamp(3.3rem,19vw,6rem)}
+  .scopebox{min-height:190px;padding-right:14px}.scope{min-height:140px}
+  .read{justify-content:space-between;gap:.5rem;font-size:.8rem}.read b{min-width:4.4em}
+  #amp,#mcu,#flt,#pcb,#wkz,#proj,#weg,#dat,#kon{grid-template-columns:minmax(0,1fr);row-gap:1.5rem;padding-right:calc(var(--pad) + 24px);padding-bottom:90px}
+  #board{min-height:300px}#pcb{padding-bottom:30px!important}#pcb .stage{padding:0;min-height:350px}#step{min-height:10.5em}
+  .stage,#mcu .stage{padding-right:0;grid-template-rows:140px 1fr;min-height:430px}
+  #mcu .stage{grid-template-rows:1fr 150px;min-height:500px}
+  #flt .stage{order:0;grid-template-rows:1fr 150px;min-height:510px}#spec{min-height:320px}
+  #flt{padding-top:84px}.list{padding-left:0;gap:2.6rem}
+  #mem{min-height:330px}#sw{min-height:340px}.foot{grid-template-columns:minmax(0,1fr)}#res,#more{margin-left:0}#res li{flex-direction:column;align-items:flex-start;padding:.7rem 0}#res .by{text-align:left}
+}
+</style>
 </head>
+<body>
+<header>
+  <a href="#kon" data-en="Contact" data-uk="Контакт">Kontakt</a>
+  <button id="lang" type="button" aria-label="DE EN UA, Sprache wechseln zu English"><span class="on">DE</span><span>EN</span><span>UA</span></button>
+</header>
+<main>
+<section id="hero">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h1><span data-en="Roman" data-uk="Роман">Roman</span><br><span data-en="Sliusar" data-uk="Слюсар">Sliusar</span></h1>
+    <p class="lead" data-en="I develop connected measurement and control systems, from the circuit board through the firmware to the web app." data-uk="Розробляю системи вимірювання й керування, підключені до мережі: від друкованої плати й прошивки до вебзастосунку.">Ich entwickle vernetzte Mess- und Steuerungssysteme: von der Platine über die Firmware bis zur Web-App.</p>
+    <p class="where" data-en="Dresden, Germany" data-uk="Дрезден, Німеччина">Dresden</p>
+  </div>
+  <div class="scopebox" aria-hidden="true">
+    <div class="read"><div><span data-en="Strain" data-uk="Деформація">Dehnung</span> <b id="rE">0</b> <i data-en="µm/m" data-uk="мкм/м">µm/m</i></div><div><span data-en="Bridge" data-uk="Міст">Brücke</span> <b id="rU">0,00</b> <i data-en="mV" data-uk="мВ">mV</i></div></div>
+    <div class="scope" id="s1"></div>
+  </div>
+  <div class="beam" id="beam">
+    <div id="tip" role="slider" tabindex="0" aria-orientation="vertical" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" aria-label="Balken biegen" data-en-label="Bend the beam" data-uk-label="Зігнути балку"></div>
+    <div class="hint"><button class="btn" id="pluck" type="button" data-en="Flick the beam" data-uk="Штовхнути балку">Balken anstoßen</button><span data-en="or pull the end and let go." data-uk="або потягніть за кінець і відпустіть.">oder am Ende ziehen und loslassen.</span></div>
+  </div>
+</section>
 
-<body class="body">
-    <header>
-        <div class="navbar">
-            <a class="navbar__link" href="#home">Home</a>
-            <a class="navbar__link" href="#skills">Skills</a>
-            <a class="navbar__link course__link" href="certificate.html">Courses and trainings</a>
-            <p class="last__name">SLIUSAR</p>
-            <a class="navbar__link" href="#experience">Experience</a>
-            <a class="navbar__link" href="#education">Education</a>
-            <a class="navbar__link" href="#contact">Contacts</a>
-        </div>
-    </header>
-
-    <div class="header-container">
-        <div class="photo-container">
-            <img class="photo" src="img/photo-2.jpg" alt="Моє фото">
-        </div>
-        <div class="header" id="home">
-            <h1 class="name">
-                Roman Sliusar
-            </h1>
-            <p class="position">
-                Junior Back-end Developer
-            </p>
-        </div>
+<section id="amp">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Amplifier" data-uk="Підсилювач">Verstärker</h2>
+    <p data-en="A strain gauge delivers only a few thousandths of a volt. Before anything can be measured, the signal has to grow, but not beyond the supply voltage." data-uk="Тензорезистор дає лише кілька тисячних вольта. Щоб щось виміряти, сигнал треба підсилити, але не вище за напругу живлення.">Ein Dehnungsmessstreifen liefert nur wenige Tausendstel Volt. Bevor man etwas messen kann, muss das Signal wachsen, aber nicht über die Versorgungsspannung hinaus.</p>
+    <div class="gain">
+      <label for="gain"><span data-en="Gain" data-uk="Підсилення">Verstärkung</span><output id="gOut" for="gain">500×</output></label>
+      <input id="gain" type="range" min="1" max="3.7" step="0.01" value="2.7">
     </div>
+    <div id="state" role="status"></div>
+    <button class="btn" id="pluck2" type="button" data-en="Flick the beam again" data-uk="Штовхнути балку ще раз">Balken noch einmal anstoßen</button>
+  </div>
+  <div class="stage" aria-hidden="true"><div id="chip"></div><div class="out" id="s2"></div></div>
+</section>
 
-    <div class="cards">
-        <div class="card__1 container__card">
-            <div class="container__birthday">
-                <p class="year__birth">Ukraine</p>
-            </div>
-            <div class="container_about">
-                <p class="about-description">
-                    I am looking for opportunities to grow in the field of technology, where I can
-                    apply my skills in practical projects and contribute to the development and
-                    success of the team.
-
-                </p>
-            </div>
-        </div>
-        <div id="skills" class="card__2 container__card">
-
-            <ul class="skill__list">
-                <li class="skill-item python">
-                    Python
-                    <hr class="skill-line python-line">
-                </li>
-                <li class="skill-item PyCharm">
-                    Django
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item SQL">
-                    SQL
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item java_core">
-                    Java Core
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item javascript">
-                    JavaScript
-                    <hr class="skill-line">
-                </li>
-
-            </ul>
-            <ul class="skill__list ">
-                <li class="skill-item HTML">
-                    HTML
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item CSS">
-                    CSS
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item Pandas">
-                    Pandas
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item git">
-                    Git
-                    <hr class="skill-line">
-                </li>
-                <li class="skill-item visual__studio">
-                    React
-                    <hr class="skill-line">
-                </li>
-            </ul>
-            <h3 class="skill-title">
-                Skills
-                <hr class="skill-line line__skill">
-            </h3>
-
-        </div>
-        <div id="courses" class="card__3 container__card">
-            <h3 class="certeficate-title">
-                Courses and trainings
-                <hr class="line__skill">
-            </h3>
-
-            <div class="certeficate">
-
-                <article class="certeficate-item"
-                    onclick="openCertificate('img\\Object-oriented_programming.Java_Core.png')">
-                    <img src="img\Object-oriented_programming.Java_Core_BW.png" alt="Java Core"
-                        class="certeficate-java-core size-certeficate">
-                    <h3 class="certeficate__title">
-                        Object-oriented programming.Java Core
-                    </h3>
-                </article>
-
-                <article class="certeficate-item" onclick="openCertificate('img\\Python_Pro.png')">
-                    <img src="img/Python_Pro_BW.png" alt="Python Pro"
-                        class="certeficate-python-hero size-certeficate">
-                    <h3 class="certeficate__title">
-                        Python Pro
-                    </h3>
-                </article>
-
-                <article class="certeficate-item" onclick="openCertificate('img\\Django_ORM_Ninja_Advanced_Techniques_for_Developers.png')">
-                    <img src="img\Django_ORM_Ninja_Advanced_Techniques_for_Developers_BW.png" alt="img\Pandas First Steps"
-                        class="certeficate-PYTHON_BASICS size-certeficate">
-                    <h3 class="certeficate__title">
-                        Django ORM 
-                    </h3>
-                </article>
-
-            </div>
-            <a class="all__certificate" href="certificate.html">See all →</a>
-        </div>
-        <div id="experience" class="card__4 container__card">
-            <h3 class="eperience-title">
-                Pet-Project
-                <hr class="line__skill">
-            </h3>
-            <p class="eperience-discription">
-                In 2020, I developed an <a class="eperience__link"
-                    href="https://github.com/softservedata/lv482/tree/roman" target="_blank">application</a> with a
-                Java-based user interface, comprising two components: a
-                server and a client. This setup allowed for the exchange of messages with users. In 2023, I initiated
-                the development of a website, where the server-side is coded in Python and integrates various APIs.
-                Later, this <a class="eperience__link" href="https://github.com/rosomaha209/CV" target="_blank">page</a>
-                was created, where you can obtain comprehensive information about me.
-                My last Django <a class="eperience__link" href="https://github.com/rosomaha209/Sphere/tree/master" target="_blank">project</a> 
-                with Postgres database and information exchange with React components.
-                Currently, I am actively enhancing my coding skills and acquiring new ones.
-            </p>
-        </div>
-        <div id="education" class="card__5 container__card">
-            <div class="education__container">
-                <h3 class="education-title">
-                    Education
-                    <hr class="line__skill">
-                </h3>
-                <p class="education-discription">
-                    Mechanic. at Voinyliv Vocational School 2012-2015
-                </p>
-            </div>
-            <div class="language">
-                <h3 class="language__title">
-                    Languages
-                    <hr class="line__skill">
-                </h3>
-                <ul class="language__list">
-                    <li>
-                        Ukrainian: Native Speaker
-                    </li>
-                    <li>
-                        Russian: Advanced Proficiency
-                    </li>
-                    <li>
-                        English: Intermediate Proficiency
-                    </li>
-                    <li>
-                        Polish: Intermediate Proficiency
-                    </li>
-                    <li>
-                        German: Pre-Intermediate Proficiency
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <div id="contact" class="card__6 container__card">
-
-            <div class="contact__conatainer">
-                <ul class="contact__list">
-                    <li class="contact__element-list">
-                        <p class="contact__type">
-                            Email:
-                        </p>
-                        <a class="contact__link" href="mailto:rosomaha209@gmail.com">rosomaha209@gmail.com</a>
-                    </li>
-                    <li class="contact__element-list">
-                        <p class="contact__type">
-                            Location:
-                        </p>
-                        <a class="contact__link" href="https://www.google.com/maps/search/?api=1&amp;query=Dresden,Germany" target="_blank">Dresden, Germany</a>
-                    </li>
-                    <li class="contact__element-list">
-                        <p class="contact__type">
-                            Telegram:
-                        </p>
-                        <a class="contact__link" href="https://t.me/rosomaha215" target="_blank">rosomaha215</a>
-                    </li>
-                    <li class="contact__element-list">
-                        <p class="contact__type">
-                            LinkedIn:
-                        </p>
-                        <a class="contact__link" href="https://www.linkedin.com/in/rsliusar/"
-                            target="_blank">rsliusar</a>
-                    </li>
-                    <li class="contact__element-list">
-                        <p class="contact__type">
-                            GitHub:
-                        </p>
-                        <a class="contact__link" href="https://github.com/rosomaha209" target="_blank">rosomaha209</a>
-                    </li>
-                </ul>
-
-            </div>
-            <h3 class="contact_title">
-                Contacts
-                <hr class="line__skill">
-            </h3>
-        </div>
+<section id="mcu">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Microcontroller" data-uk="Мікро&shy;контролер">Mikro&shy;controller</h2>
+    <p data-en="Voltage becomes numbers here. The board I currently use most is the Heltec WiFi LoRa 32 V4, programmed in the Arduino IDE." data-uk="Тут напруга стає числом. Зараз найчастіше працюю з платою Heltec WiFi LoRa 32 V4, яку програмую в Arduino IDE.">Hier wird aus Spannung eine Zahl. Zurzeit arbeite ich am meisten mit dem Heltec WiFi LoRa 32 V4, programmiert in der Arduino-IDE.</p>
+    <div class="gain">
+      <label for="rate"><span data-en="Sampling rate" data-uk="Частота вимірювання">Abtastrate</span><output id="rOut" for="rate">50 Hz</output></label>
+      <input id="rate" type="range" min="0.3" max="2" step="0.01" value="1.7">
     </div>
+    <div id="state3" role="status"></div>
+    <button class="btn" id="pluck3" type="button" data-en="Flick the beam again" data-uk="Штовхнути балку ще раз">Balken noch einmal anstoßen</button>
+    <div class="parts" id="parts" role="group" aria-label="Bauteile der Platine" data-en-label="Parts of the board" data-uk-label="Деталі плати">
+      <button type="button" data-p="adc" aria-pressed="true">GPIO4</button>
+      <button type="button" data-p="oled" aria-pressed="false">OLED</button>
+      <button type="button" data-p="esp" aria-pressed="false">ESP32-S3</button>
+      <button type="button" data-p="lora" aria-pressed="false">LoRa</button>
+      <button type="button" data-p="usb" aria-pressed="false">USB-C</button>
+    </div>
+    <div id="part" aria-live="polite"><p></p><code></code></div>
+  </div>
+  <div class="stage" aria-hidden="true"><div id="board"></div><div id="s3"></div></div>
+</section>
 
-    <footer class="footer">
-        <p class="footer__title">© 2024 Junior Back-end Developer.</p>
-    </footer>
-    <script src="scripts/script.js"></script>
+<section id="flt">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Filter" data-uk="Фільтр">Filter</h2>
+    <p data-en="Mains hum creeps into every cable, and every sensor is noisy. The filter lets the slow oscillation of the beam through and holds back the rest." data-uk="У кожен кабель потрапляють завади від електромережі, а кожен сенсор шумить. Фільтр пропускає повільне коливання балки й затримує решту.">In jedes Kabel streut das Stromnetz ein, und jeder Sensor rauscht. Der Filter lässt die langsame Schwingung des Balkens durch und hält den Rest zurück.</p>
+    <div class="gain">
+      <label for="cut"><span data-en="Cut-off frequency" data-uk="Частота зрізу">Grenzfrequenz</span><output id="cOut" for="cut">12 Hz</output></label>
+      <input id="cut" type="range" min="0" max="2" step="0.01" value="1.08">
+    </div>
+    <div id="state4" role="status"></div>
+    <div class="parts" id="noise" role="group" aria-label="Störung ein- und ausschalten" data-en-label="Switch interference on and off" data-uk-label="Увімкнути або вимкнути завади">
+      <button type="button" data-n="hum" aria-pressed="true" data-en="50 Hz mains hum" data-uk="Мережевий фон 50 Гц">Netzbrummen 50 Hz</button>
+      <button type="button" data-n="rau" aria-pressed="true" data-en="Noise" data-uk="Шум">Rauschen</button>
+    </div>
+    <p data-en="The relief shows which frequencies are in the signal. The frame marks the limit of the filter, and you can drag it." data-uk="Рельєф показує, які частоти є в сигналі. Рамка позначає межу фільтра, її можна перетягувати.">Das Relief zeigt, welche Frequenzen im Signal stecken. Der Rahmen ist die Grenze des Filters. Man kann ihn ziehen.</p>
+    <button class="btn" id="pluck4" type="button" data-en="Flick the beam again" data-uk="Штовхнути балку ще раз">Balken noch einmal anstoßen</button>
+  </div>
+  <div class="stage" aria-hidden="true"><div id="spec"></div><div id="s4"></div></div>
+</section>
 
+<section id="pcb">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Circuit board" data-uk="Друкована плата">Leiterplatte</h2>
+    <p data-en="I develop my own boards, from the schematic to the test. This one is an example made for this page: five LEDs show how far the beam bends." data-uk="Власні плати розробляю від схеми до тесту. Ця плата є прикладом для цієї сторінки: п’ять світлодіодів показують, як сильно вигинається балка.">Eigene Platinen entwickle ich vom Schaltplan bis zum Test. Diese hier ist ein Beispiel für diese Seite: Fünf LEDs zeigen, wie stark sich der Balken biegt.</p>
+    <div class="parts" id="steps" role="group" aria-label="Schritte" data-en-label="Steps" data-uk-label="Етапи">
+      <button type="button" data-s="0" aria-pressed="true" data-en="Schematic" data-uk="Схема">Schaltplan</button>
+      <button type="button" data-s="1" aria-pressed="false" data-en="Layout" data-uk="Розведення">Layout</button>
+      <button type="button" data-s="2" aria-pressed="false" data-en="Fabrication" data-uk="Виготовлення">Fertigung</button>
+      <button type="button" data-s="3" aria-pressed="false" data-en="Assembly" data-uk="Монтаж">Bestückung</button>
+      <button type="button" data-s="4" aria-pressed="false" data-en="Soldering" data-uk="Паяння">Löten</button>
+      <button type="button" data-s="5" aria-pressed="false" data-en="Test" data-uk="Тест">Test</button>
+    </div>
+    <div id="step"><p></p><code aria-hidden="true"></code></div>
+    <div class="row"><button class="btn" id="play7" type="button">Anhalten</button><button class="btn" id="pluck5" type="button" data-en="Flick the beam" data-uk="Штовхнути балку">Balken anstoßen</button></div>
+  </div>
+  <div class="stage" aria-hidden="true"><div id="pcbv"></div></div>
+</section>
+
+<section id="wkz">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Tools" data-uk="Інструменти">Werkzeuge</h2>
+    <p data-en="What I work with, from the sensor to the display." data-uk="Чим я працюю: від сенсора до екрана.">Damit arbeite ich, vom Sensor bis zur Anzeige.</p>
+  </div>
+  <ol class="list" id="list4">
+    <li><h3 data-en="Sensors" data-uk="Сенсори">Sensorik</h3>
+      <p class="d" data-en="I connect analogue and digital sensors, condition their signals and check the readings." data-uk="Підключаю аналогові й цифрові сенсори, готую їхні сигнали та перевіряю результати вимірювань.">Ich schließe analoge und digitale Sensoren an, bereite ihre Signale auf und prüfe die Messwerte.</p>
+      <p class="tech" data-en="Strain gauges, displacement, temperature, acceleration, 0–10 V, 4–20 mA, RS-⁠485, Modbus" data-uk="Тензорезистори, переміщення, температура, прискорення, 0–10 В, 4–20 мА, RS-⁠485, Modbus">DMS, Weg, Temperatur, Beschleunigung, 0–10 V, 4–20 mA, RS-⁠485, Modbus</p></li>
+    <li><h3 data-en="Electronics and prototypes" data-uk="Електроніка й прототипи">Elektronik und Prototypen</h3>
+      <p class="d" data-en="From the schematic and circuit board to an assembled prototype in a fitting enclosure." data-uk="Від схеми й друкованої плати до зібраного прототипу у відповідному корпусі.">Vom Schaltplan über die Leiterplatte bis zum bestückten Prototyp im passenden Gehäuse.</p>
+      <p class="tech" data-en="Fusion 360 Electronics, SMD and THT soldering, 3D printing, oscilloscope, multimeter" data-uk="Fusion 360 Electronics, паяння SMD і THT, 3D-друк, осцилограф, мультиметр">Fusion 360 Electronics, SMD- und THT-Löten, 3D-Druck, Oszilloskop, Multimeter</p></li>
+    <li><h3 data-en="Firmware" data-uk="Прошивки">Firmware</h3>
+      <p class="d" data-en="Programs for microcontrollers that measure, store and send data while saving power." data-uk="Програми для мікроконтролерів: вимірювати, зберігати, передавати дані й заощаджувати енергію.">Programme für Mikrocontroller: messen, speichern, senden und dabei Strom sparen.</p>
+      <p class="tech" data-en="C, C++, ESP32, Arduino, I²C, SPI, UART" data-uk="C, C++, ESP32, Arduino, I²C, SPI, UART">C, C++, ESP32, Arduino, I²C, SPI, UART</p></li>
+    <li><h3 data-en="Radio and networks" data-uk="Радіозв’язок і мережі">Funk und Netzwerk</h3>
+      <p class="d" data-en="Transferring measurements by cable or by low-power radio." data-uk="Передаю результати вимірювань кабелем або радіозв’язком з малим споживанням.">Messwerte übertragen, per Kabel oder über Funk mit wenig Strom.</p>
+      <p class="tech" data-en="LoRaWAN, NB-IoT, MQTT, Wi-Fi, Ethernet, ChirpStack, Node-RED" data-uk="LoRaWAN, NB-IoT, MQTT, Wi-Fi, Ethernet, ChirpStack, Node-RED">LoRaWAN, NB-IoT, MQTT, WLAN, Ethernet, ChirpStack, Node-RED</p></li>
+    <li><h3 data-en="Data and applications" data-uk="Дані й застосунки">Daten und Anwendungen</h3>
+      <p class="d" data-en="Storing, analysing and showing measurements live, in the browser or in a desktop program." data-uk="Зберігаю й аналізую результати вимірювань, показую їх наживо в браузері або в програмі для комп’ютера.">Messwerte speichern, auswerten und live anzeigen, im Browser oder in einem Desktop-Programm.</p>
+      <p class="tech" data-en="Python, SQL, Django, Flask, Vue, TypeScript, Qt, PostgreSQL, InfluxDB, Grafana" data-uk="Python, SQL, Django, Flask, Vue, TypeScript, Qt, PostgreSQL, InfluxDB, Grafana">Python, SQL, Django, Flask, Vue, TypeScript, Qt, PostgreSQL, InfluxDB, Grafana</p></li>
+    <li><h3 data-en="How I work" data-uk="Як я працюю">Arbeitsweise</h3>
+      <p class="d" data-en="Tracking changes, having code reviewed, testing automatically and writing clear documentation." data-uk="Веду історію змін, віддаю код на перевірку, тестую автоматично й пишу зрозумілу документацію.">Änderungen nachvollziehbar verwalten, Code prüfen lassen, automatisch testen und verständlich dokumentieren.</p>
+      <p class="tech" data-en="Git, GitHub Actions, pytest, Docker, Linux, Raspberry Pi" data-uk="Git, GitHub Actions, pytest, Docker, Linux, Raspberry Pi">Git, GitHub Actions, pytest, Docker, Linux, Raspberry Pi</p></li>
+  </ol>
+</section>
+
+<section id="proj">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Projects" data-uk="Проєкти">Projekte</h2>
+    <p data-en="From my first chat program to my own circuit boards." data-uk="Від першої програми-чату до власних плат.">Vom ersten Chat-Programm bis zur eigenen Platine.</p>
+  </div>
+  <ol class="list" id="list">
+    <li><h3 data-en="Measurement systems on my own boards" data-uk="Вимірювальні системи на власних платах">Messsysteme auf eigenen Platinen</h3>
+      <p class="yr" data-en="At work, today" data-uk="На роботі, зараз">Im Beruf, heute</p>
+      <p class="d" data-en="I design the board, program the microcontroller and bring the readings live into the browser." data-uk="Проєктую плату, програмую мікроконтролер і виводжу результати вимірювань наживо в браузер.">Ich entwerfe die Platine, programmiere den Mikrocontroller und bringe die Messwerte live in den Browser.</p>
+      <p class="tech">ESP32, LoRa, Arduino-IDE</p></li>
+    <li><h3 data-en="Smart home on a Raspberry Pi" data-uk="Розумний дім на Raspberry&nbsp;Pi">Smart Home auf dem Raspberry Pi</h3>
+      <p class="yr" data-en="Private, 2026" data-uk="Для себе, 2026">Privat, 2026</p>
+      <p class="d" data-en="My phone gets a message when a 3D print is finished or the robot vacuum is stuck." data-uk="На телефон приходить повідомлення, коли 3D-друк завершено або робот-пилосос застряг.">Mein Handy bekommt eine Nachricht, wenn der 3D-Druck fertig ist oder der Saugroboter feststeckt.</p>
+      <p class="tech">Home Assistant, Docker, MQTT, Linux</p></li>
+    <li><h3>Sphere</h3>
+      <p class="yr" data-en="Web app, 2024" data-uk="Вебзастосунок, 2024">Web-App, 2024</p>
+      <p class="d" data-en="Group chats, a game for two and login by face recognition." data-uk="Групові чати, гра для двох і вхід за розпізнаванням обличчя.">Gruppenchats, ein Spiel für zwei und Anmeldung per Gesichtserkennung.</p>
+      <p class="tech">Python, Django, PostgreSQL, React, Docker</p>
+      <a href="https://github.com/rosomaha209/Sphere/tree/master" data-en="Sphere on GitHub" data-uk="Sphere на GitHub">Sphere auf GitHub</a></li>
+    <li><h3 data-en="Chat program" data-uk="Програма-чат">Chat-Programm</h3>
+      <p class="yr" data-en="SoftServe IT Academy, 2020" data-uk="SoftServe IT Academy, 2020">SoftServe IT Academy, 2020</p>
+      <p class="d" data-en="A server and a client with a graphical interface that exchange messages over the network." data-uk="Сервер і клієнт із графічним вікном, які обмінюються повідомленнями через мережу.">Ein Server und ein Client mit Fenster, die über das Netzwerk Nachrichten austauschen.</p>
+      <p class="tech">Java, TCP</p>
+      <a href="https://github.com/softservedata/lv482/tree/roman" data-en="Chat program on GitHub" data-uk="Програма-чат на GitHub">Chat-Programm auf GitHub</a></li>
+  </ol>
+</section>
+
+<section id="weg">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Background" data-uk="Мій шлях">Werdegang</h2>
+    <p data-en="I came to measurement technology through practical work." data-uk="До вимірювальної техніки я прийшов через практику.">Zur Messtechnik bin ich über die Praxis gekommen.</p>
+    <dl class="langs">
+      <dt data-en="Ukrainian" data-uk="Українська">Ukrainisch</dt><dd data-en="native language" data-uk="рідна">Muttersprache</dd>
+      <dt data-en="Russian" data-uk="Російська">Russisch</dt><dd data-en="advanced" data-uk="дуже добре">sehr gut</dd>
+      <dt data-en="English" data-uk="Англійська">Englisch</dt><dd data-en="intermediate" data-uk="середній рівень">mittleres Niveau</dd>
+      <dt data-en="Polish" data-uk="Польська">Polnisch</dt><dd data-en="intermediate" data-uk="середній рівень">mittleres Niveau</dd>
+      <dt data-en="German" data-uk="Німецька">Deutsch</dt><dd>A2</dd>
+    </dl>
+  </div>
+  <ol class="list" id="list2">
+    <li><h3 data-en="Measurement technology" data-uk="Вимірювальна техніка">Messtechnik</h3>
+      <p class="yr" data-en="since 2025, Dresden" data-uk="з 2025 року, Дрезден">seit 2025, Dresden</p>
+      <p class="d" data-en="Electronics and software for measurement systems, in the lab and on site. In 2026 I added the qualification as an electrician for specified tasks (EFKffT) and the basic course in strain gauge installation." data-uk="Електроніка й програми для вимірювальних систем, у лабораторії та на місці вимірювань. У 2026 році додалися кваліфікація електрика для визначених робіт (EFKffT) і базовий курс з монтажу тензорезисторів.">Elektronik und Software für Messsysteme, im Labor und vor Ort. 2026 kamen die Elektrofachkraft für festgelegte Tätigkeiten und der Grundkurs DMS-Installation dazu.</p></li>
+    <li><h3 data-en="Programming" data-uk="Програмування">Programmieren</h3>
+      <p class="yr" data-en="since 2020, alongside work" data-uk="з 2020 року, паралельно з роботою">seit 2020, neben der Arbeit</p>
+      <p class="d" data-en="First Java at the SoftServe IT Academy, then Python, SQL, web and C." data-uk="Спочатку Java у SoftServe IT Academy, потім Python, SQL, веб і C.">Zuerst Java bei der SoftServe IT Academy, danach Python, SQL, Web und C.</p></li>
+    <li><h3 data-en="Electrical work and construction" data-uk="Електрика, будівництво й монтаж">Elektro, Ausbau und Montage</h3>
+      <p class="yr" data-en="2020 to 2024, Ukraine, Poland and Germany" data-uk="2020–2024, Україна, Польща й Німеччина">2020 bis 2024, Ukraine, Polen und Deutschland</p>
+      <p class="d" data-en="As an electrician, in drywall construction, in landscaping and finally installing solar systems." data-uk="Працював електриком, монтував гіпсокартон, займався озелененням, а згодом установлював сонячні системи.">Als Elektriker, im Trockenbau, im Gartenbau und zuletzt in der Solarmontage.</p></li>
+    <li><h3 data-en="Vocational training as a car mechanic" data-uk="Навчання на автомеханіка">Ausbildung zum Automechaniker</h3>
+      <p class="yr" data-en="2012 to 2015, Voinyliv, Ukraine" data-uk="2012–2015, Войнилів, Україна">2012 bis 2015, Wojnyliw, Ukraine</p></li>
+  </ol>
+  <div class="next" data-en="Next node: data" data-uk="Наступний вузол: дані">Nächster Knoten: Daten</div>
+</section>
+
+<section id="dat">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Data" data-uk="Дані">Daten</h2>
+    <p data-en="At the end, every measurement is stored. My courses and certificates are stored here too: each chip is one of them." data-uk="Наприкінці кожне вимірювання зберігається. Тут зберігаються й мої курси та сертифікати: кожна мікросхема відповідає одному з них.">Am Ende wird jede Messung gespeichert. Hier liegen auch meine Kurse und Zertifikate: Jeder Baustein ist ein Nachweis.</p>
+    <div class="find"><label for="q" data-en="Search certificates" data-uk="Пошук сертифікатів">Nachweise durchsuchen</label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Python, 2026, SQL"></div>
+    <div class="parts" id="topics" role="group" aria-label="Themen" data-en-label="Topics" data-uk-label="Теми"></div>
+    <p id="count" role="status"></p>
+  </div>
+  <div>
+    <div id="mem" aria-hidden="true"><div id="chipname" hidden></div></div>
+    <noscript><p>Die Suche braucht JavaScript. Alle Zertifikate stehen auch in der <a href="certificate.html">einfachen Liste</a>.</p></noscript>
+    <ul id="res"></ul>
+    <button class="btn" id="more" type="button"></button>
+  </div>
+  <div class="next" data-en="Next node: contact" data-uk="Наступний вузол: контакт">Nächster Knoten: Kontakt</div>
+</section>
+
+<section id="kon">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h2 data-en="Contact" data-uk="Контакт">Kontakt</h2>
+    <p data-en="The signal path ends at an open switch. The signal only arrives once the contact is closed." data-uk="Шлях сигналу закінчується розімкненим рубильником. Сигнал дійде, лише коли контакт замкнеться.">Der Signalweg endet an einem offenen Schalter. Erst wenn der Kontakt geschlossen ist, kommt das Signal an.</p>
+    <p data-en="The best way to reach me is by email." data-uk="Найкраще писати мені на пошту.">Am besten bin ich per E-Mail erreichbar.</p>
+    <button class="btn" id="close" type="button">Kontakt schließen</button>
+    <div id="state6" role="status"></div>
+  </div>
+  <div>
+    <div id="sw" aria-hidden="true"></div>
+    <ul class="list" id="list3">
+      <li><span data-en="Email" data-uk="Ел. пошта">E-Mail</span><a href="mailto:rosomaha209@gmail.com">rosomaha209@gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/rsliusar/">rsliusar</a></li>
+      <li><span>GitHub</span><a href="https://github.com/rosomaha209">rosomaha209</a></li>
+      <li><span>Telegram</span><a href="https://t.me/rosomaha215">rosomaha215</a></li>
+    </ul>
+  </div>
+  <div class="foot"><span data-en="© 2026 Roman Sliusar, Dresden" data-uk="© 2026 Роман Слюсар, Дрезден">© 2026 Roman Sliusar, Dresden</span>
+    <details><summary data-en="Privacy" data-uk="Конфіденційність">Datenschutz</summary>
+      <p data-en="This page sets no cookies, does not count visits and loads nothing from other providers. It is hosted on GitHub Pages. When you open it, GitHub, Inc. (USA) stores your IP address for security purposes (Art. 6(1)(f) GDPR). Responsible: Roman Sliusar, rosomaha209@gmail.com." data-uk="Ця сторінка не використовує cookie, не рахує відвідувань і нічого не завантажує від інших сервісів. Вона розміщена на GitHub Pages. Коли ви її відкриваєте, GitHub, Inc. (США) зберігає вашу IP-адресу з міркувань безпеки (ст. 6(1)(f) GDPR). Відповідальна особа: Роман Слюсар, rosomaha209@gmail.com.">Diese Seite setzt keine Cookies, zählt keine Besuche und lädt nichts von anderen Anbietern. Sie liegt bei GitHub Pages. Beim Aufruf speichert GitHub, Inc. (USA) die IP-Adresse aus Sicherheitsgründen (Art. 6 Abs. 1 lit. f DSGVO). Verantwortlich: Roman Sliusar, rosomaha209@gmail.com.</p>
+      <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" data-en="GitHub privacy statement" data-uk="Політика конфіденційності GitHub (англійською)">Datenschutzerklärung von GitHub (englisch)</a></p></details></div>
+</section>
+</main>
+<script>
+(()=>{'use strict';
+const $=s=>document.getElementById(s), TAU=Math.PI*2, clamp=(x,a,b)=>x<a?a:x>b?b:x;
+const C={mask:'#0a2622',mask2:'#0f332d',track:'#1b4a41',copper:'#d8a25e',silk:'#edf1e4',dim:'#a3b8ac',sig:'#ff6a3a'};
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+
+/* ---------- Physik: Kragbalken als gedämpfter Schwinger ---------- */
+const FS=240, N=FS*14, hist=new Float32Array(N), F0=2.1, ZETA=.035, W=TAU*F0;
+let lg=0,en=false,ukf=0;const hz=()=>lg===2?' Гц':' Hz'; // Sprache: 0 Deutsch, 1 Englisch, 2 Ukrainisch
+const EMAX=1000;                      // µm/m bei voller Auslenkung
+const UEXC=5, K=2;                    // Brückenspeisung in V, k-Faktor
+const mV=e=>UEXC*K*e*1e-6/4*1000;     // Viertelbrücke
+let x=0,v=0,drag=null,head=0,acc=0,steps=0;
+const noise=()=>(Math.random()+Math.random()+Math.random()-1.5)*.0045;
+function step(){
+  const h=1/FS;
+  if(drag!==null){const p=x; x+=(drag-x)*.16; v=(x-p)/h;}
+  else{ v+=(-W*W*x-2*ZETA*W*v)*h; x+=v*h; }
+  x=clamp(x,-1.15,1.15); head=(head+1)%N;steps++; hist[head]=x+noise();
+}
+const past=s=>{ // Wert vor s Sekunden
+  const f=s*FS,i=f|0; if(i>=N-2)return 0;
+  const a=hist[(head-i+N)%N],b=hist[(head-i-1+N)%N]; return a+(b-a)*(f-i);
+};
+function pluck(){ if(still.matches){prefill();paint();return;} v=(x>=0?-1:1)*W*.8; wake(); }
+function prefill(){ // Standbild: ausklingende Schwingung
+  for(let i=0;i<N;i++){const t=3.6-i/FS; hist[(head-i+N)%N]=t<0?0:.8*Math.exp(-ZETA*W*t*1.6)*Math.sin(W*t);} }
+
+/* ---------- Kleine 3D-Engine (WebGL2, ohne Bibliothek) ----------
+   Einheit: CSS-Pixel. Bei z=0 deckt sich die Szene genau mit der Seite. */
+const D=1500;
+const lin=h=>[1,3,5].map(i=>Math.pow(parseInt(h.slice(i,i+2),16)/255,2.2));
+const mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)for(let k=0;k<4;k++)o[c*4+r]+=a[k*4+r]*b[c*4+k];return o;};
+const T=(x,y,z)=>new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,x,y,z,1]), Sc=s=>new Float32Array([s,0,0,0,0,s,0,0,0,0,s,0,0,0,0,1]);
+const Rx=a=>{const c=Math.cos(a),s=Math.sin(a);return new Float32Array([1,0,0,0,0,c,s,0,0,-s,c,0,0,0,0,1]);};
+const Ry=a=>{const c=Math.cos(a),s=Math.sin(a);return new Float32Array([c,0,-s,0,0,1,0,0,s,0,c,0,0,0,0,1]);};
+const Rz=a=>{const c=Math.cos(a),s=Math.sin(a);return new Float32Array([c,s,0,0,-s,c,0,0,0,0,1,0,0,0,0,1]);};
+const ap=(m,p,w=1)=>[0,1,2].map(i=>m[i]*p[0]+m[4+i]*p[1]+m[8+i]*p[2]+m[12+i]*w);
+const nrm=v=>{const l=Math.hypot(...v)||1;return v.map(q=>q/l);}, crs=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const LD=nrm([-.45,.8,1]);
+
+/* Geometrie-Baukasten: Farbe und Material stecken in den Eckpunkten, ein Modell = ein Zeichenaufruf */
+class Geo{
+  constructor(){this.v=[];this.m=[.5,.5,.5,.5,0,0,0];}
+  mat(col,rough=.5,metal=0,mode=0,part=0){this.m=[...lin(col),rough,metal,mode,part];return this;}
+  p(a,n,t=[0,0]){this.v.push(a[0],a[1],a[2],n[0],n[1],n[2],t[0],t[1],...this.m);}
+  tri(a,b,c,n,t=[]){this.p(a,n,t[0]);this.p(b,n,t[1]);this.p(c,n,t[2]);}
+  quad(a,b,c,d,n,t=[]){this.tri(a,b,c,n,[t[0],t[1],t[2]]);this.tri(a,c,d,n,[t[0],t[2],t[3]]);}
+  box(x0,y0,z0,x1,y1,z1,b=0){
+    const c=[(x0+x1)/2,(y0+y1)/2,(z0+z1)/2],h=[(x1-x0)/2,(y1-y0)/2,(z1-z0)/2],P=(s,a)=>s.map((q,k)=>c[k]+q*(h[k]-(k===a?0:b))),S=[-1,1];
+    for(let a=0;a<3;a++){const i=(a+1)%3,j=(a+2)%3;
+      for(const s of S){const n=[0,0,0];n[a]=s;const q=(u,w)=>{const z=[0,0,0];z[a]=s;z[i]=u;z[j]=w;return P(z,a);};this.quad(q(-1,-1),q(1,-1),q(1,1),q(-1,1),n);}
+      if(b)for(const u of S)for(const w of S){const q=(k,f)=>{const z=[0,0,0];z[a]=k;z[i]=u;z[j]=w;return P(z,f);};const n=[0,0,0];n[i]=u*.7071;n[j]=w*.7071;this.quad(q(-1,i),q(1,i),q(1,j),q(-1,j),n);}}
+    if(b)for(const u of S)for(const w of S)for(const k of S)this.tri(P([u,w,k],0),P([u,w,k],1),P([u,w,k],2),[u*.577,w*.577,k*.577]);
+    return this;}
+  cyl(x,y,z,ax,r,h,seg=24){ // ax: 1 = y-Achse, 2 = z-Achse
+    const f=(a,k)=>ax===0?[x+k,y+Math.cos(a)*r,z+Math.sin(a)*r]:ax===2?[x+Math.cos(a)*r,y+Math.sin(a)*r,z+k]:[x+Math.cos(a)*r,y+k,z+Math.sin(a)*r],g=a=>ax===0?[0,Math.cos(a),Math.sin(a)]:ax===2?[Math.cos(a),Math.sin(a),0]:[Math.cos(a),0,Math.sin(a)],up=ax===0?[1,0,0]:ax===2?[0,0,1]:[0,1,0],o=ax===0?[x+h,y,z]:ax===2?[x,y,z+h]:[x,y+h,z];
+    for(let i=0;i<seg;i++){const a=i*TAU/seg,b=(i+1)*TAU/seg;this.p(f(a,0),g(a));this.p(f(b,0),g(b));this.p(f(b,h),g(b));this.p(f(a,0),g(a));this.p(f(b,h),g(b));this.p(f(a,h),g(a));this.tri(o,f(a,h),f(b,h),up);}
+    return this;}
+  prism(q,z0,z1,top,bot){
+    for(let i=1;i<q.length-1;i++){const k=[q[0],q[i],q[i+1]];this.tri(...k.map(a=>[...a,z1]),[0,0,1],k.map(top));this.tri(...k.map(a=>[...a,z0]),[0,0,-1],k.map(bot));}
+    const m=this.m;this.m=[...lin('#2a3130'),.7,0,0,0];
+    q.forEach((a,i)=>{const b=q[(i+1)%q.length],n=nrm([b[1]-a[1],a[0]-b[0],0]);this.quad([...a,z0],[...b,z0],[...b,z1],[...a,z1],n);});this.m=m;return this;}
+  pill(x0,x1,w,z0,z1){ // liegende Hülse mit runden Seiten
+    const r=(z1-z0)/2,z=(z0+z1)/2,q=[],n=10;for(const s of[1,-1])for(let i=0;i<=n;i++){const a=-Math.PI/2+Math.PI*i/n;q.push([s*(w-r)+s*Math.cos(a)*r,z+s*Math.sin(a)*r,s*Math.cos(a),s*Math.sin(a)]);}
+    q.forEach((a,i)=>{const b=q[(i+1)%q.length],A=[0,a[2],a[3]],B=[0,b[2],b[3]];this.p([x0,a[0],a[1]],A);this.p([x1,a[0],a[1]],A);this.p([x1,b[0],b[1]],B);this.p([x0,a[0],a[1]],A);this.p([x1,b[0],b[1]],B);this.p([x0,b[0],b[1]],B);
+      for(const[X,k]of[[x0,-1],[x1,1]])this.tri([X,0,z],[X,a[0],a[1]],[X,b[0],b[1]],[k,0,0]);});return this;}
+  tube(a,b,c,d,r,seg=16,k=7){ // Draht entlang einer Bézierkurve
+    const B=t=>[0,1,2].map(i=>(1-t)**3*a[i]+3*(1-t)**2*t*b[i]+3*(1-t)*t*t*c[i]+t**3*d[i]);let prev=null;
+    for(let i=0;i<=seg;i++){const t=i/seg,o=B(t),e=B(Math.min(1,t+.01)),s=B(Math.max(0,t-.01)),dir=nrm(e.map((q,j)=>q-s[j])),u=nrm(crs(dir,Math.abs(dir[2])<.9?[0,0,1]:[0,1,0])),w=crs(dir,u),ring=[];
+      for(let j=0;j<=k;j++){const g=j*TAU/k,n=u.map((q,l)=>q*Math.cos(g)+w[l]*Math.sin(g));ring.push([o.map((q,l)=>q+n[l]*r),n]);}
+      if(prev)for(let j=0;j<k;j++){const A=prev[j],Q=prev[j+1],R=ring[j+1],Z=ring[j];for(const f of[A,Q,R,A,R,Z])this.p(f[0],f[1]);}
+      prev=ring;}
+    return this;}
+}
+const VS=`#version 300 es
+layout(location=0)in vec3 p;layout(location=1)in vec3 n;layout(location=2)in vec2 t;layout(location=3)in vec3 c;layout(location=4)in vec4 m;
+uniform mat4 M,VP,LP;uniform vec3 B;out vec3 W,N,Cc;out vec2 Tt;out vec4 Mm,S;out float St;
+uniform highp sampler2D H;uniform vec4 V;
+void main(){vec3 q=p,k=n;St=0.;
+ if(V.x>1.5){St=texelFetch(H,ivec2(int(t.x+.5),0),0).r;q.z+=St*V.z;}
+ else if(V.x>0.){ivec2 i=ivec2(t);int e=textureSize(H,0).x-1;St=texelFetch(H,i,0).r;q.z=p.z*(St*V.z+.35);q.y+=V.y;if(n.z>.5)k=normalize(vec3((texelFetch(H,ivec2(max(i.x-1,0),i.y),0).r-texelFetch(H,ivec2(min(i.x+1,e),i.y),0).r)*V.z/(2.*V.w),0.,1.));}
+ if(B.y>0.){float u=clamp(-p.x/B.y,0.,1.),s=B.x*(6.*u-3.*u*u)*.5/B.y;q.y-=B.x*(3.*u*u-u*u*u)*.5;q.x-=s*p.y;k=vec3(n.x-s*n.y,n.y+s*n.x,n.z);St=(1.-u)*p.y/B.z;}
+ vec4 w=M*vec4(q,1.);W=w.xyz;N=mat3(M)*k;Tt=t;Cc=c;Mm=m;S=LP*w;gl_Position=VP*w;}`;
+const SH=`uniform mediump sampler2DShadow Z;in vec4 S;
+float sh(float r){vec3 s=S.xyz*.5+.5;if(s.x<0.||s.x>1.||s.y<0.||s.y>1.)return 1.;float a=0.;
+ for(int i=0;i<16;i++){float f=float(i),g=f*2.39996,q=sqrt((f+.5)/16.)*r;a+=texture(Z,vec3(s.xy+vec2(cos(g),sin(g))*q,s.z-.0012));}return a/16.;}`;
+const FRAG=`#version 300 es
+precision highp float;${SH}
+in vec3 W,N,Cc;in vec2 Tt;in vec4 Mm;in float St;uniform sampler2D X;uniform vec3 L;uniform float E,G,Q,P,R,A;uniform vec2 O;out vec4 o;
+const vec3 HOT=vec3(1.,.144,.042),COLD=vec3(.092,.305,.68),SIG=vec3(1.,.144,.042);
+vec3 env(vec3 r,float g){float s=smoothstep(-.5,1.1,r.y*.6+r.z*.55);vec3 a=mix(vec3(.07,.10,.09),vec3(.44,.49,.47),s);
+ float b=smoothstep(.8-g*.6,.98,dot(r,normalize(vec3(-.5,.62,.6))))+.6*smoothstep(.86-g*.6,.99,dot(r,normalize(vec3(.8,.35,.45))));return a+b*vec3(1.7)*(1.-g*.75);}
+void main(){if(W.z<G)discard;vec3 n=normalize(N),v=normalize(vec3(O,${D}.)-W),b=Cc,em=vec3(0.);if(dot(n,v)<0.)n=-n;float g=Mm.x,me=Mm.y;
+ if(Mm.z>.5&&Mm.z<1.5){vec4 x=texture(X,Tt);b=pow(x.rgb,vec3(2.2));if(x.a<.99){me=.9;g=.32;}}
+ if(Mm.z>1.5&&Mm.z<2.5){float e=St*E;b=mix(b,e>0.?HOT:COLD,clamp(abs(e)*1.15,0.,1.));me*=1.-clamp(abs(e)*1.6,0.,.85);}
+ if(Mm.z>4.5){float g5=clamp(St,0.,1.);b=mix(b,SIG,g5);em=SIG*.22*g5;}
+ else if(Mm.z>3.5){b=mix(vec3(.012,.05,.042),Cc,smoothstep(.05,.36,St));em=b*.12;}
+ else if(Mm.z>2.5){em=pow(texture(X,Tt).rgb,vec3(2.2))*1.25;b=vec3(.004);}
+ float nl=max(dot(n,L),0.),nv=max(dot(n,v),.001),a=g*g;vec3 h=normalize(L+v);float nh=max(dot(n,h),0.),d=nh*nh*(a*a-1.)+1.;
+ vec3 f0=mix(vec3(.04),b,me),f=f0+(max(vec3(1.-g),f0)-f0)*pow(1.-nv,5.);float s=nl>0.?sh(R):0.;
+ vec3 sp=f0*(a*a/(3.14159*d*d))*.25/max(mix(nv*nl,1.,a*.5),.05);
+ vec3 amb=mix(vec3(.10,.17,.155),vec3(.62,.68,.66),n.y*.3+n.z*.4+.35);
+ float dk=mix(.32,1.,me);vec3 c=b*(1.-me)*(amb*.55+vec3(1.3,1.27,1.2)*nl*s)+min(sp,vec3(3.))*nl*s*1.4*dk+env(reflect(-v,n),g)*f*(.5+.5*s)*dk*(1.+.7*me)+em;
+ if(Q>.5&&abs(Mm.w-Q)<.5)c=mix(c,SIG*(.9+.5*P),.42+.3*P);
+ c=c/(1.+max(max(c.r,c.g),c.b)*.22);o=vec4(pow(c,vec3(.4545)),1.)*A;}`;
+const FG=`#version 300 es
+precision highp float;${SH}
+uniform float R;out vec4 o;void main(){o=vec4(0.,0.,0.,.44*(1.-sh(R)));}`;
+const FD=`#version 300 es
+precision mediump float;void main(){}`;
+
+let GLS; // ein WebGL-Kontext für alle Szenen; jede bekommt ihr Bild als Kopie
+function shared(){
+  const SZ=2048,glc=document.createElement('canvas'),gl=glc.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true});if(!gl)return null;
+  const start=f=>{const p=gl.createProgram(),o=[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,f]].map(([k,s])=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(p,o);return o;});gl.linkProgram(p);return[p,o];};
+  const done=([p,o])=>{if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p)+o.map(q=>gl.getShaderInfoLog(q)));const u={};for(let i=0;i<gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i++){const a=gl.getActiveUniform(p,i);u[a.name]=gl.getUniformLocation(p,a.name);}return{p,u};};
+  let main,gnd,dep;try{[main,gnd,dep]=[FRAG,FG,FD].map(start).map(done);}catch(e){console.error(e);return null;}
+  const dt=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,dt);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,SZ,SZ,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null);
+  for(const[k,q]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL]])gl.texParameteri(gl.TEXTURE_2D,k,q);
+  const fb=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dt,0);gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+  glc.addEventListener('webglcontextlost',()=>{GLS=null;E1=E2=E3=E4=E5=E6=E7=null;document.querySelectorAll('canvas.gl').forEach(q=>q.remove());paint();}); // dann flache Ansicht
+  return{gl,glc,main,gnd,dep,dt,fb,SZ};
+}
+function engine(sec){
+  if(GLS===undefined)GLS=shared();if(!GLS)return null;const{gl,glc,main,gnd,dep,dt,fb,SZ}=GLS,cv=document.createElement('canvas'),cx=cv.getContext('2d');cv.className='gl';cv.setAttribute('aria-hidden','true');sec.cv.after(cv);
+  const e={gl,cv,x:0,y:0,w:1,h:1,
+    mesh(g,dyn){const vao=gl.createVertexArray(),bf=gl.createBuffer(),o={vao,bf,n:0};gl.bindVertexArray(vao);gl.bindBuffer(gl.ARRAY_BUFFER,bf);let a=0;[3,3,2,3,4].forEach((k,i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,k,gl.FLOAT,false,60,a);a+=k*4;});if(g)e.fill(o,g,dyn);return o;},
+    fill(o,g,dyn){gl.bindBuffer(gl.ARRAY_BUFFER,o.bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(g.v),dyn?gl.DYNAMIC_DRAW:gl.STATIC_DRAW);o.n=g.v.length/15;},
+    tex(src,near,old){const x=old||gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
+      if(!old){gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,near?gl.NEAREST:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,near?gl.LINEAR:gl.LINEAR_MIPMAP_LINEAR);const a=gl.getExtension('EXT_texture_filter_anisotropic');if(a&&!near)gl.texParameterf(gl.TEXTURE_2D,a.TEXTURE_MAX_ANISOTROPY_EXT,8);}
+      if(!near)gl.generateMipmap(gl.TEXTURE_2D);return x;},
+    htex(a,w,h,old){const x=old||gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.R32F,w,h,0,gl.RED,gl.FLOAT,a);for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);return x;},
+    size(x,y,w,h,d,ob=0){Object.assign(e,{x,y,w,h,ob});cv.width=Math.round(w*d);cv.height=Math.round(h*d);cv.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+      const n=200,f=4000;e.VP=new Float32Array([2*D/w,0,0,0, 0,2*D/h,0,0, 0,0,(f+n)/(n-f),-1, 0,0,(f+n)/(n-f)*-D+2*f*n/(n-f),D]);if(ob)e.VP=mul(e.VP,new Float32Array([1,0,0,0,0,1,0,0,0,ob,1,0,0,0,0,1]));},
+    toW:(px,py,z)=>[(px-e.x-e.w/2)*(D-z)/D,-(py-e.y-e.h/2)*(D-z)/D,z],
+    toP:p=>{const k=D/(D-p[2]);return[p[0]*k+e.w/2+e.x,-p[1]*k+e.h/2+e.y,k];},
+    draw(items,o){ // o: g=Grundebene, c=Mitte, r=Radius für den Schatten
+      const z=LD,X=nrm(crs([0,1,0],z)),Y=crs(z,X),r=o.r,dt3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+      const LP=new Float32Array([X[0]/r,Y[0]/r,-z[0]/(2*r),0,X[1]/r,Y[1]/r,-z[1]/(2*r),0,X[2]/r,Y[2]/r,-z[2]/(2*r),0,-dt3(X,o.c)/r,-dt3(Y,o.c)/r,dt3(z,o.c)/(2*r),1]);
+      const go=(q,vp,sh)=>{gl.useProgram(q.p);gl.uniform1i(q.u.H,2);gl.uniformMatrix4fv(q.u.VP,false,vp);if(q.u.LP)gl.uniformMatrix4fv(q.u.LP,false,LP);
+        for(const i of items){if(sh&&i.ns)continue;gl.uniformMatrix4fv(q.u.M,false,i.M);gl.uniform3fv(q.u.B,i.b||[0,0,1]);gl.uniform4fv(q.u.V,i.w||[0,0,0,1]);if(i.h){gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,i.h);}if(!sh){gl.uniform1f(q.u.A,i.a||1);if(i.a){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);}if(i.tex){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,i.tex);}gl.uniform1f(q.u.E,i.e||0);}gl.bindVertexArray(i.m.vao);gl.drawArrays(gl.TRIANGLES,0,i.m.n);if(i.a&&!sh){gl.disable(gl.BLEND);gl.depthMask(true);}}};
+      gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.depthMask(true);
+      gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,null);
+      gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,SZ,SZ);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(2.5,6);go(dep,LP,true);gl.disable(gl.POLYGON_OFFSET_FILL);
+      gl.bindFramebuffer(gl.FRAMEBUFFER,null);if(glc.width<cv.width)glc.width=cv.width;if(glc.height<cv.height)glc.height=cv.height;gl.viewport(0,0,cv.width,cv.height);gl.enable(gl.SCISSOR_TEST);gl.scissor(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+      gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,dt);
+      gl.useProgram(gnd.p);gl.uniform1i(gnd.u.Z,0);gl.uniform1f(gnd.u.R,.016);gl.uniformMatrix4fv(gnd.u.VP,false,e.VP);gl.uniformMatrix4fv(gnd.u.LP,false,LP);gl.uniformMatrix4fv(gnd.u.M,false,T(0,0,o.g));gl.uniform3fv(gnd.u.B,[0,0,1]);gl.uniform1i(gnd.u.H,2);gl.uniform4fv(gnd.u.V,[0,0,0,1]);
+      gl.depthMask(false);gl.bindVertexArray(floor.vao);gl.drawArrays(gl.TRIANGLES,0,6);gl.depthMask(true);
+      gl.useProgram(main.p);gl.uniform1i(main.u.Z,0);gl.uniform1i(main.u.X,1);gl.uniform3fv(main.u.L,LD);gl.uniform1f(main.u.G,o.g);gl.uniform1f(main.u.Q,o.sel||0);gl.uniform1f(main.u.P,o.pulse||0);gl.uniform1f(main.u.R,.0022);gl.uniform2f(main.u.O,0,-e.ob*D);
+      gl.activeTexture(gl.TEXTURE1);if(!e.nil)e.nil=e.tex(new ImageData(1,1),true);gl.bindTexture(gl.TEXTURE_2D,e.nil);go(main,e.VP,false);gl.disable(gl.SCISSOR_TEST);cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(glc,0,glc.height-cv.height,cv.width,cv.height,0,0,cv.width,cv.height);}
+  };
+  const floor=e.mesh(new Geo().mat('#000000')&&(()=>{const g=new Geo();g.quad([-3e3,-3e3,0],[3e3,-3e3,0],[3e3,3e3,0],[-3e3,3e3,0],[0,0,1]);return g;})());
+  return e;
+}
+const canv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;};
+
+/* ---------- Szene 1: Balken ---------- */
+let E1=null,E2=null,E3=null,look=[0,0],lookT=[0,0];
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse')lookT=[e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1];},{passive:true});
+const S1={};
+function gaugeTex(){const c=canv(512,256),g=c.getContext('2d');g.fillStyle='#e2a94f';g.fillRect(0,0,512,256);g.strokeStyle='#5b2a0c';g.lineWidth=11;g.lineJoin='round';g.beginPath();
+  const n=8;g.moveTo(500,44);for(let i=0;i<n;i++){const y=44+i*24;g.lineTo(i%2?60:430,y);g.lineTo(i%2?430:60,y);}g.lineTo(500,44+(n-1)*24);g.stroke();g.fillStyle='#d9dcd6';g.fillRect(462,24,50,56);g.fillRect(462,176,50,56);return c;}
+function build1(){
+  const{L,th,small,cw}=G,H=th/2,Z=small?22:36,b=small?1.2:2.2,g=new Geo().mat('#c3cbc8',.34,.75,2),sec=[[H-b,-Z],[H,-Z+b],[H,Z-b],[H-b,Z],[-H+b,Z],[-H,Z-b],[-H,-Z+b],[-H+b,-Z]],S=56,x0=cw*.8;
+  for(let i=-1;i<S;i++){const a=i<0?x0:-L*i/S,c=-L*(i+1)/S;sec.forEach((p,k)=>{const q=sec[(k+1)%8],n=nrm([0,q[1]-p[1],-(q[0]-p[0])]);g.quad([a,...p],[c,...p],[c,...q],[a,...q],n);});}
+  for(let i=1;i<7;i++)g.tri([-L,...sec[0]],[-L,...sec[i]],[-L,...sec[i+1]],[-1,0,0]);
+  S1.beam=E1.mesh(g);
+  const u0=.04*L,u1=(small?.2:.135)*L,q=new Geo().mat('#ffffff',.5,0,1);for(let i=0;i<14;i++){const a=u0+(u1-u0)*i/14,c=u0+(u1-u0)*(i+1)/14,z=Z*.68;q.quad([-a,H+.7,-z],[-c,H+.7,-z],[-c,H+.7,z],[-a,H+.7,z],[0,1,0],[[1-i/14,0],[1-(i+1)/14,0],[1-(i+1)/14,1],[1-i/14,1]]);}
+  S1.gauge=E1.mesh(q);S1.gt??=E1.tex(gaugeTex());S1.sol=[[-u0-3,H+1,-Z*.45],[-u0-3,H+1,Z*.45]];
+  const hy=small?26:44,W=Z+(small?12:22),k=new Geo().mat('#4a5a57',.42,.7);
+  k.box(0,H,-W,cw,H+hy,W,small?2:4);k.box(0,-H-hy,-W*3,cw,-H,W,small?2:4);k.mat('#cfd6d3',.25,.95);
+  for(const z of[-W*.52,W*.52]){k.cyl(cw/2,H+hy,z,1,small?7:12,small?5:9);k.mat('#1c2423',.7,.3).cyl(cw/2,H+hy+(small?5:9)+.1,z,1,small?3.5:6,.2,6).mat('#cfd6d3',.25,.95);}
+  S1.clamp=E1.mesh(k);S1.wire??=E1.mesh(null);S1.H=H;
+}
+function pose1(){ // Neigung zeigt die Oberseite, die Spitze kommt dem Betrachter entgegen
+  const o=E1.toW(G.clampX,G.y0,0);S1.M=mul(T(...o),mul(Rz(G.small?-.15:-.075),mul(Rx(.62+look[1]*.07),Ry(.2+look[0]*.08))));
+}
+const tipAt=d=>{const s=d*1.5/S1.L3,p=E1.toP(ap(S1.M,[-S1.L3,-d,0]));return p;};
+function hero3(){
+  pose1();const d=x*S1.A,gz=-62,M=S1.M,w=new Geo().mat('#d8a25e',.35,.85),f=u=>d*(3*u*u-u*u*u)/2;
+  S1.sol.forEach((s,i)=>{const a=ap(M,[s[0],s[1]-f(-s[0]/S1.L3),s[2]]),e=E1.toW(G.pad.x+(i?5:-5),G.pad.y,gz+3),up=ap(M,[0,1,.15],0);w.tube(a,a.map((q,j)=>q+up[j]*(G.small?26:52)),[e[0],e[1],e[2]+(G.small?44:92)],e,G.small?1.5:2.3);});
+  E1.fill(S1.wire,w,true);const b=[d,S1.L3,S1.H];
+  E1.draw([{m:S1.beam,M,b,e:x},{m:S1.gauge,M,b,tex:S1.gt},{m:S1.clamp,M},{m:S1.wire,M:T(0,0,0)}],{g:gz,c:ap(M,[-S1.L3/2+20,0,0]),r:S1.L3*.62+60});
+  const t=tipAt(d);tip.style.transform=`translate(${t[0]-G.b.x}px,${t[1]-G.b.y}px)`;
+}
+/* ---------- Szene 2: Verstärker-IC (SOIC-8) ---------- */
+const S2={};
+function build2(){
+  const k=G.chip,w=k.w/2,h=k.h/2,t=canv(512,256),c=t.getContext('2d');c.fillStyle='#1b2120';c.fillRect(0,0,512,256);c.strokeStyle='#c9d2ca';c.lineWidth=9;c.lineJoin='round';c.beginPath();c.moveTo(316,56);c.lineTo(316,200);c.lineTo(186,128);c.closePath();c.stroke();c.beginPath();c.arc(50,206,14,0,TAU);c.stroke();
+  const g=new Geo().mat('#1b2120',.62,0).box(-w,-h,8,w,h,40,5).mat('#ffffff',.6,0,1);g.quad([-w+5,-h+5,40.2],[w-5,-h+5,40.2],[w-5,h-5,40.2],[-w+5,h-5,40.2],[0,0,1],[[0,1],[1,1],[1,0],[0,0]]);
+  g.mat('#d9dedb',.24,.95);for(let i=0;i<4;i++)for(const s of[-1,1]){const X=-w+k.w*(i+.5)/4,b=(a,z0,c2,z1)=>g.box(X-6,Math.min(a*s,c2*s),z0,X+6,Math.max(a*s,c2*s),z1,1.2);b(h-2,20,h+9,25);b(h+6,2,h+11,25);b(h+8,0,h+22,5);}
+  S2.m=E2.mesh(g);S2.t=E2.tex(t,false,S2.t);
+}
+function amp3(){const k=G.chip,o=E2.toW(k.x+k.w/2,k.y+k.h/2,0),M=T(...o);E2.draw([{m:S2.m,M,tex:S2.t}],{g:-.5,c:o,r:170});}
+
+/* ---------- Szene 3: Heltec WiFi LoRa 32 V4, Maße in mm aus dem Datenblatt ---------- */
+const S3={rot:[.5,-.26,-.05],off:[0,0]},PX=i=>47.88-1.27-(18-i)*2.54,ROW=11.43;
+const J3=['GND','3V3','3V3','37','46','45','42','41','40','39','38','1','2','3','4','5','6','7'],J2=['GND','5V','Ve','Ve','RX','TX','RST','0','36','35','34','33','47','48','26','21','20','19'];
+function boardTex(){
+  const s=30,W=51.69*s|0,H=25.4*s,c=canv(W,H*2),g=c.getContext('2d');
+  for(const back of[0,1]){g.save();g.translate(0,back*H);g.beginPath();g.rect(0,0,W,H);g.clip();g.fillStyle='#14191a';g.fillRect(0,0,W,H);
+    const X=a=>a*s,Y=a=>(12.7-(back?-a:a))*s;let r=back?77:19;const R=()=>(r=(r*16807)%2147483647)/2147483647;
+    g.strokeStyle='#232c2c';g.lineWidth=5;g.lineCap='round';for(let i=0;i<34;i++){const a=7+R()*38,b=(R()*2-1)*9,l=2+R()*7,d=(R()<.5?-1:1)*(1+R()*2);g.beginPath();g.moveTo(X(a),Y(b));g.lineTo(X(a+l),Y(b));g.lineTo(X(a+l+Math.abs(d)),Y(b+d));g.stroke();}
+    g.fillStyle='#e8ece6';g.textAlign='center';g.textBaseline='middle';g.font='600 34px "Barlow Semi Condensed","Sofia Sans Semi Condensed","Segoe UI",sans-serif';
+    for(const[row,y]of[[J3,ROW],[J2,-ROW]])row.forEach((n,i)=>{const px=X(PX(i+1)),py=Y(y);
+      g.save();g.globalCompositeOperation='destination-out';g.beginPath();i?g.arc(px,py,.86*s,0,TAU):g.rect(px-.86*s,py-.86*s,1.72*s,1.72*s);g.fill();g.globalCompositeOperation='destination-over';g.fillStyle='rgba(226,176,84,.9)';g.fillRect(px-32,py-32,64,64);g.restore();
+      if(back){g.save();g.translate(px,Y(y-Math.sign(y)*2.6));g.rotate(Math.PI);g.fillText(n,0,0);g.restore();}});
+    for(const[a,b]of[[49.4,3.4],[49.4,5.4],[49.4,-3.4],[49.4,-5.4]]){g.fillStyle='#caa052';g.beginPath();g.arc(X(a),Y(b),19,0,TAU);g.fill();g.fillStyle='#0a0d0d';g.beginPath();g.arc(X(a),Y(b),9,0,TAU);g.fill();}
+    g.fillStyle='#e8ece6';if(!back){g.fillRect(X(11.6),Y(1.5),2.3*s,3*s);g.fillStyle='#14191a';g.save();g.translate(X(12.75),Y(0));g.font='700 46px "Barlow Semi Condensed","Sofia Sans Semi Condensed","Segoe UI",sans-serif';g.fillText('V4',0,2);g.restore();g.fillStyle='#e8ece6';g.font='600 30px "Barlow Semi Condensed","Sofia Sans Semi Condensed","Segoe UI",sans-serif';g.fillText('PRG',X(6.6),Y(9.6)+4);g.fillText('RST',X(6.6),Y(-9.6)-4);}
+    else{g.font='600 44px "Barlow Semi Condensed","Sofia Sans Semi Condensed","Segoe UI",sans-serif';g.translate(X(29),Y(3.6));g.rotate(Math.PI);g.fillText('WiFi LoRa 32 V4',0,0);}
+    g.restore();}
+  return c;}
+function build3(){
+  const W=51.69,uT=q=>[q[0]/W,(12.7-q[1])/50.8],uB=q=>[q[0]/W,.5+(12.7+q[1])/50.8],g=new Geo().mat('#ffffff',.55,0,1);
+  g.prism([[2.16,-12.7],[47.88,-12.7],[47.88,12.7],[2.16,12.7],[0,10.54],[0,-10.54]],-1.6,0,uT,uB);
+  g.prism([[47.88,-8.89],[51.69,-5.08],[51.69,5.08],[47.88,8.89]],-1.6,0,uT,uB);
+  // Vorderseite
+  g.mat('#0e1112',.42,0,0,0).box(14.88,-9.3,.5,47.88,9.3,5.5,.45);
+  g.mat('#050707',.12,0,0,0).box(19.7,-6.2,5.4,43,6.2,5.62,.1).mat('#0e1112',.42,0,0,2);for(const q of[-1,1])g.box(18.9,q*6.7-.4,5.4,43.8,q*6.7+.4,5.9,.1).box(31.35+q*12.05-.4,-6.4,5.4,31.35+q*12.05+.4,6.4,5.9,.1);
+  for(const a of[16.8,45.9])for(const b of[-7,7]){g.mat('#aeb6b3',.3,.9).cyl(a,b,5.4,2,1.75,.5,24).mat('#2a3130',.7,.2).box(a-1.1,b-.2,5.8,a+1.1,b+.2,5.94).box(a-.2,b-1.1,5.8,a+.2,b+1.1,5.94);}
+  g.mat('#c9cfcc',.22,.95,0,4).pill(-1.1,6.3,4.47,.05,3.25).mat('#070a0a',.8,0).pill(-1.14,-1.0,4.1,.4,2.9).mat('#1b2222',.6,0).box(-1.18,-3.2,1.4,-1,3.2,1.9);
+  for(const b of[-7.9,7.9])g.mat('#c4cac7',.35,.8).box(1.75,b-1.6,0,5.45,b+1.6,1.3,.15).mat('#efe9d8',.5).cyl(3.6,b,1.3,2,.95,.55,20);
+  g.mat('#d6dad7',.3,.9,0,3).box(48.5,-1.5,0,51.3,1.5,.5,.1).mat('#e2b054',.25,.95,0,3).cyl(49.9,0,.5,2,1.05,.75,24).mat('#e8dfc8',.6,0,0,3).cyl(49.9,0,1.26,2,.55,.02,16);
+  let r=5;const R=()=>(r=(r*16807)%2147483647)/2147483647;
+  for(const[a,b,w,h,q]of[[9,6.4,1.6,2.6,1],[11.3,7,1.2,.7,0],[11.3,5.6,1.2,.7,0],[9.2,3,1,.6,0],[11.4,3.6,1.7,1.3,1],[9.2,-3,1,.6,0],[11.6,-3.7,1.4,1.6,1],[9,-5.4,1,.7,0],[12,-6.6,1.2,1.9,0],[13.2,4.4,.6,1.1,0],[13.2,-4.6,.6,1.1,0]])g.mat(q?'#101314':(R()<.5?'#9a6a3c':'#b9b2a2'),.55,q?0:.2).box(a-w/2,b-h/2,0,a+w/2,b+h/2,q?.95:.7,.08);
+  g.mat('#ff9a3a',.4).box(8.6,-7.4,0,9.6,-6.8,.6,.05).mat('#f4f6f2',.4).box(8.6,-8.5,0,9.6,-7.9,.6,.05);
+  // Rückseite
+  const Bk=(x0,y0,x1,y1,h,b=.1)=>g.box(x0,y0,-1.6-h,x1,y1,-1.6,b);
+  g.mat('#22282a',.5,0,0,5);Bk(23.5,-8.5,30.5,-1.5,.95,.12);g.mat('#c9d2ca',.6,0,0,5).cyl(24.6,-2.6,-2.57,2,.28,.01,12);
+  g.mat('#c9cfcc',.3,.85);Bk(19.2,-6.8,21.2,-4.3,.7);g.mat('#ece6d4',.55);Bk(38.6,-7.5,42.8,7.5,3.4,.3);Bk(.9,-8,5.1,-2,3.4,.3);Bk(.9,2,5.1,8,3.4,.3);
+  g.mat('#8d948f',.4,.6);for(let i=0;i<8;i++)Bk(37.7,-4.6+i*1.25,38.7,-4.2+i*1.25,.5,.02);
+  g.mat('#e2b054',.25,.95).cyl(16.7,3,-2.75,2,1.05,.7,20);g.mat('#101314',.5);Bk(8.6,-2.2,11,.4,.95);Bk(12.6,5,14.6,7.8,.95);
+  // Stiftleisten 2 × 18, Raster 2,54 mm
+  for(const y of[-ROW,ROW]){g.mat('#121617',.6).box(PX(1)-1.27,y-1.25,-4.1,PX(18)+1.27,y+1.25,-1.6,.2);for(let i=1;i<=18;i++){const a=y>0&&i===15;g.mat('#e2b054',.24,.95,0,a?1:0).box(PX(i)-.32,y-.32,-10.1,PX(i)+.32,y+.32,1.1,.1);}}
+  S3.m=E3.mesh(g);S3.t=E3.tex(boardTex());
+  const o=new Geo().mat('#ffffff',.1,0,3,0);o.quad([20.2,-5.7,5.64],[42.6,-5.7,5.64],[42.6,5.7,5.64],[20.2,5.7,5.64],[0,0,1],[[0,1],[1,1],[1,0],[0,0]]);S3.o=E3.mesh(o);
+  S3.oc=canv(128,64);S3.up=canv(1024,512);S3.og=S3.oc.getContext('2d');S3.wire=E3.mesh(null);
+}
+const POSE={adc:[.5,-.26,-.05],oled:[-.3,-.06,0],esp:[.42,Math.PI-.16,.03],lora:[-.62,-.68,-.2],usb:[-.62,.62,.16]},IDS={adc:1,oled:2,lora:3,usb:4,esp:5};
+let sel='adc',rate=50;
+const adc=s=>Math.round(clamp(vout(s)/VMAX,-1,1)*2047+2048);
+function samples(win,delay){ // echte Abtastung: feste Zeitpunkte, Werte aus der Simulation
+  const now=steps/FS,Ts=1/rate,a=[];let k=Math.floor((now-delay)/Ts);for(;;k--){const t=now-delay-k*Ts;if(t>win+Ts)break;a.push([t,adc(past(t+delay))/2047.5-1]);}return a;}
+/* 5×7-Pixelschrift wie auf dem echten Display, je Zeichen 7 Zeilen zu 5 Bit */
+const GL=Object.fromEntries('0:EHJLPHE 1:4C4444E 2:EH1248V 3:V2421HE 4:26AIV22 5:VGU11HE 6:68GUHHE 7:V124888 8:EHHEHHE 9:EHHF12C -:000V000 .:0000CC0 /:0124800 H:HHHVHHH z:00V248V m:00QLLHH u:00HHHJD'.split(' ').map(q=>[q[0],[...q.slice(2)].map(c=>parseInt(c,32))]));
+function oled(){
+  const g=S3.og,o=S3.up.getContext('2d');g.fillStyle='#02060a';g.fillRect(0,0,128,64);g.fillStyle='#bfeaff';
+  const put=(s,x,y,k=1)=>{for(const c of s){const q=GL[c];if(q)q.forEach((r,j)=>{for(let i=0;i<5;i++)if(r>>(4-i)&1)g.fillRect(x+i*k,y+j*k,k,k);});x+=6*k;}return x;},e=Math.round(x*EMAX),r=String(rate)+' Hz';
+  put('um/m',put(String(e),2,1,2)+1,8);put(r,127-r.length*6,8);
+  let l=null;for(const[t,q]of samples(3,0)){const p=[Math.round(127-t/3*127),Math.round(41-q*21)];if(l){const n=Math.max(Math.abs(p[0]-l[0]),Math.abs(p[1]-l[1]),1);for(let i=0;i<=n;i++)g.fillRect(Math.round(l[0]+(p[0]-l[0])*i/n),Math.round(l[1]+(p[1]-l[1])*i/n),1,1);}l=p;}
+  o.imageSmoothingEnabled=false;o.drawImage(S3.oc,0,0,1024,512);if(E3)S3.ot=E3.tex(S3.up,false,S3.ot);
+}
+function mcu3(now){
+  const B=G.brd,k=still.matches?1:.075,top=mcu.el.getBoundingClientRect().top,enter=still.matches?0:clamp((top-innerHeight*.1)/(innerHeight*.8),0,1),P=POSE[sel];
+  S3.rot=S3.rot.map((q,i)=>q+(P[i]-q)*k);if(!S3.drag)S3.off=S3.off.map(q=>q*(still.matches?0:.97));
+  const o=E3.toW(B.x+B.w*.5,B.y+B.h*.52,0),R=mul(Rx(S3.rot[0]+S3.off[1]+look[1]*.08),mul(Ry(S3.rot[1]+S3.off[0]+look[0]*.1-enter*.9),Rz(S3.rot[2]+enter*.5))),M=mul(T(...o),mul(R,mul(Sc(G.mm),T(-25.8,0,-2))));
+  const pin=ap(M,[PX(15),ROW,-10]),ax=nrm(ap(M,[0,0,-1],0)),gz=-G.mm*19,e=E3.toW(G.mpad.x,G.mpad.y,gz+3),l=G.mm*7,w=new Geo().mat('#ff6a3a',.45);
+  w.tube(pin.map((q,i)=>q-ax[i]*G.mm*1.5),pin.map((q,i)=>q+ax[i]*l),[e[0],e[1],e[2]+l*1.4],e,G.mm*.42,22,8);
+  const h=new Geo().mat('#14191a',.5);h.tube(pin.map((q,i)=>q-ax[i]*G.mm*4.5),pin.map((q,i)=>q-ax[i]*G.mm*3),pin.map((q,i)=>q-ax[i]*G.mm*1.5),pin.map((q,i)=>q+ax[i]*G.mm*1),G.mm*.95,4,8);w.v.push(...h.v);
+  E3.fill(S3.wire,w,true);if(!S3.ot||tick%6===0||still.matches)oled();
+  E3.draw([{m:S3.m,M,tex:S3.t},{m:S3.o,M,tex:S3.ot,ns:1},{m:S3.wire,M:T(0,0,0)}],{g:gz,c:o,r:G.mm*42,sel:IDS[sel],pulse:still.matches?.5:.5+.5*Math.sin(now/260)});
+  S3.ant=E3.toP(ap(M,[49.9,0,1.3]));
+}
+function flat(c){ // ohne WebGL: Platine als flache Draufsicht
+  const B=G.brd,m=G.mm*.95,ox=B.x+B.w/2-25.8*m,oy=B.y+B.h*.55,X=a=>ox+a*m,Y=b=>oy-b*m,R=(a,b,w,h,f,r=2)=>{c.fillStyle=f;c.beginPath();c.roundRect(X(a),Y(b),w*m,h*m,r);c.fill();};
+  if(!S3.ft){S3.ft=boardTex();S3.oc=canv(128,64);S3.og=S3.oc.getContext('2d');S3.up=canv(1024,512);}
+  const t=S3.ft;c.save();c.beginPath();[[0,10.5],[2.16,12.7],[47.88,12.7],[47.88,8.9],[51.69,5.1],[51.69,-5.1],[47.88,-8.9],[47.88,-12.7],[2.16,-12.7],[0,-10.5]].forEach(q=>c.lineTo(X(q[0]),Y(q[1])));c.clip();c.drawImage(t,0,0,t.width,t.height/2,X(0),Y(12.7),51.69*m,25.4*m);c.restore();
+  const on=k=>sel===k?C.sig:null;R(-1.1,4.47,7.4,8.94,on('usb')||'#b9c2be',5);R(48.4,1.5,3,3,on('lora')||'#e2b054');R(14.88,9.3,33,18.6,on('oled')||'#0e1112',4);R(15.6,8.6,31.5,17.2,'#0e1112',3);
+  oled();c.drawImage(S3.up,X(20.2),Y(5.7),22.4*m,11.4*m);c.strokeStyle=C.sig;c.lineWidth=5;c.beginPath();c.moveTo(G.mpad.x,G.mpad.y);c.quadraticCurveTo(G.mpad.x,Y(16),X(PX(15)),Y(ROW));c.stroke();S3.ant=[X(49.9),Y(0),1];}
+function drawMcu(){const{c,d}=mcu,now=performance.now();c.setTransform(1,0,0,1,0,0);c.drawImage(mcu.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  const g=clamp(gain/1000,.06,1.4);trace(c,G.m,g);pad(c,G.mpad.x,G.mpad.y,G.small?9:12);
+  if(sel==='lora'&&S3.ant){c.strokeStyle=C.sig;for(let i=0;i<4;i++){const p=still.matches?(i+1)/4:((now/2400+i/4)%1);c.globalAlpha=(1-p)*.9;c.lineWidth=3;c.beginPath();c.arc(S3.ant[0],S3.ant[1],20+p*G.mm*24,-1.25,1.25);c.stroke();}c.globalAlpha=1;}
+  // Digitales Signal hinter dem Controller: gehaltene Abtastwerte
+  digi(c,G.y,now);
+  grid(c,G.s3);const s=G.s3,L=G.m.pts.at(-1)[2]/SPEED,win=3.4,X=t=>s.x+s.w*(1-t/win),Y=q=>s.y+s.h/2-q*s.h*.4,a=samples(win,L);
+  wave(c,s,q=>clamp(vout(q)/VMAX,-1,1)*.4/.44,'#6f8f84',2,L,win);
+  c.save();c.beginPath();c.rect(s.x+3,s.y+3,s.w-6,s.h-6);c.clip();c.strokeStyle=C.sig;c.lineWidth=2.5;c.lineJoin='round';c.beginPath();a.forEach(([t,q],i)=>i?c.lineTo(X(t),Y(q)):c.moveTo(X(t),Y(q)));c.stroke();
+  if(rate<=60){c.fillStyle=C.sig;for(const[t,q]of a){c.beginPath();c.arc(X(t),Y(q),rate<20?5:3,0,TAU);c.fill();}}c.restore();
+  if(E3)mcu3(now);else flat(c);
+}
+function layout3(dpr){
+  const B=box('board',mcu),s3=box('s3',mcu),small=G.small,tx=G.tx;Object.assign(G,{brd:B,s3});
+  G.mm=Math.min(B.w/(small?56:60),B.h/40);G.mpad={x:tx,y:B.y+(small?14:26)};
+  const dx=Math.abs(tx-G.mpad.x),py=G.mpad.y;G.m=path(dx<2?[[tx,0],[tx,py]]:[[tx,0],[tx,Math.max(4,py-dx-20)],[G.mpad.x,Math.max(4,py-20)],[G.mpad.x,py]],G.x.pts.at(-1)[2]);
+  if(small){const ex=G.edge,a=G.x.pts.at(-1)[2];G.m=path([[ex,0],[ex,py-60],[ex-20,py-40],[tx+20,py-40],[tx,py-20],[tx,py]],a);}
+  const yx=s3.x+s3.w*(small?.85:.5);G.y=path([[yx,s3.y+s3.h],[yx,mcu.h]]);
+  const k=G.chip;
+  hero.eng=()=>{E1??=engine(hero);if(!E1)return;const y=G.pad.y-50;E1.size(0,y,hero.w,hero.h-y,dpr);G.L*=1;S1.L3=G.L;look=[0,0];pose1();for(let i=0;i<6;i++){const t=E1.toP(ap(S1.M,[-S1.L3,0,0]))[0],want=G.clampX-G.L;S1.L3*=(G.clampX-want)/(G.clampX-t);}
+    const a=E1.toP(ap(S1.M,[-S1.L3,-50,0])),z=E1.toP(ap(S1.M,[-S1.L3,50,0]));S1.A=G.amp*100/(a[1]-z[1]);const key=[S1.L3|0,small].join();if(S1.key!==key){S1.key=key;build1();}}
+  amp.eng=()=>{E2??=engine(amp);if(!E2)return;E2.size(k.x-70,k.y-70,k.w+150,k.h+160,dpr,.42);build2();}
+  mcu.eng=()=>{if(!E3){E3=engine(mcu);if(E3)build3();}if(!E3)return;const top=Math.max(0,B.y-20);E3.size(B.x-(small?B.x:40),top,small?mcu.w:mcu.w-B.x+40,B.y+B.h-top+10,dpr);}
+}
+/* Texte und Bedienung des Controllers */
+const tr=(...a)=>a[lg];const PART={adc:[['Eingang: Der Analog-Digital-Wandler macht aus der Spannung eine Zahl von 0 bis 4095. Der Nullpunkt liegt in der Mitte, Ruhe ist 2048.','Input: the analogue-to-digital converter turns the voltage into a number from 0 to 4095. Zero sits in the middle, so rest reads 2048.','Вхід: аналого-цифровий перетворювач робить із напруги число від 0 до 4095. Нуль лежить посередині, тому в спокої маємо 2048.'],()=>`int raw = analogRead(4);  // ${adc(x)}`],
+ oled:[['Anzeige: Der Messwert steht direkt auf der Platine, auch ohne Laptop.','Display: the reading is right there on the board, no laptop needed.','Екран: результат видно прямо на платі, без ноутбука.'],()=>'display.drawString(0, 0, String(strain));'],
+ esp:[['Rechner: Zwei Kerne mit bis zu 240 MHz, dazu WLAN und Bluetooth. Er sitzt auf der Rückseite.','Processor: two cores at up to 240 MHz, plus Wi-Fi and Bluetooth. It sits on the back.','Процесор: два ядра до 240 МГц, а також Wi-Fi і Bluetooth. Він на звороті плати.'],()=>'void loop() { measure(); send(); }'],
+ lora:[['Funk: Kleine Datenpakete über weite Strecken, ohne WLAN und mit wenig Strom.','Radio: small data packets over long distances, without Wi-Fi and with little power.','Радіо: малі пакети даних на великі відстані, без Wi-Fi і з малим споживанням.'],()=>'Radio.Send(packet, size);'],
+ usb:[['Anschluss: Programm hochladen und Messwerte am Laptop mitlesen.','Port: upload the program and read the measurements on a laptop.','Роз’єм: завантажити програму й читати результати на ноутбуці.'],()=>`Serial.println(raw);  // ${adc(x)}`]};
+function codeLive(){const t=PART[sel][1](),n=$('part').querySelector('code');if(n.textContent!==t)n.textContent=t;}
+function showPart(){$('part').querySelector('p').textContent=PART[sel][0][lg];$('part').querySelector('code').setAttribute('aria-hidden','true');codeLive();document.querySelectorAll('#parts button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===sel));if(still.matches)paint();}
+$('parts').addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel=b.dataset.p;S3.off=[0,0];showPart();wake();}});
+function setRate(){const r=10**+$('rate').value;rate=r<10?Math.round(r*2)/2:Math.round(r);$('rOut').textContent=String(rate).replace('.',en?'.':',')+hz();
+  const k=rate<=F0*2?0:rate<F0*10?1:2;$('state3').textContent=[['Zu langsam: Das Signal schwingt mit 2,1 Hz. Unter 4,2 Hz erscheint eine falsche Frequenz (Aliasing).','Too slow: the signal oscillates at 2.1 Hz. Below 4.2 Hz a false frequency appears (aliasing).','Замало: сигнал коливається з частотою 2,1 Гц. Нижче 4,2 Гц з’являється хибна частота (аліасинг).'],['Erkennbar, aber eckig. Faustregel: mindestens zehnmal schneller messen, als das Signal schwingt.','Recognisable but jagged. Rule of thumb: sample at least ten times faster than the signal.','Форму видно, але вона ламана. Правило: вимірювати щонайменше вдесятеро частіше, ніж коливається сигнал.'],['Gut: Die Messpunkte folgen dem Signal.','Good: the samples follow the signal.','Добре: точки вимірювання повторюють сигнал.']][k][lg];if(still.matches)paint();}
+$('rate').addEventListener('input',setRate);
+{const b=$('board');let id=null,p=[0,0],o=[0,0];b.addEventListener('pointerdown',e=>{id=e.pointerId;b.setPointerCapture(id);p=[e.clientX,e.clientY];o=[...S3.off];S3.drag=true;b.classList.add('drag');});
+ b.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;S3.off=[clamp(o[0]+(e.clientX-p[0])*.007,-1.3,1.3),clamp(o[1]+(e.clientY-p[1])*.007,-.9,.9)];if(still.matches)paint();});
+ const up=e=>{if(e.pointerId===id){id=null;S3.drag=false;b.classList.remove('drag');}};b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);}
+
+/* ---------- Szene 4: Filter. Echter Tiefpass 4. Ordnung, echtes Spektrum ---------- */
+let E4=null,cut=12,hum=true,rau=true,spKey='',spRow=-1,gate=false;
+const S4={},COL=72,ROWS=34,TS=24,FQ=i=>Math.pow(110/.8,i/(COL-1))*.8,XF=f=>Math.log(f/.8)/Math.log(110/.8)*100;
+const RAW=new Float32Array(N),FIL=new Float32Array(N),SP=new Float32Array(COL*ROWS),HT=new Float32Array(COL*ROWS),NZ=Float32Array.from({length:4096},()=>(Math.random()+Math.random()+Math.random()+Math.random()-2)*.17);
+const resp=f=>1/Math.sqrt(1+Math.pow(f/cut,8)), pf=s=>{const f=s*FS,i=f|0;return i>=N-2?0:FIL[i]+(FIL[i+1]-FIL[i])*(f-i);};
+const WIN=Array.from({length:COL},(_,k)=>{const f=FQ(k),n=Math.round(clamp(12/f*FS,72,400)),a=new Float32Array(n*2);let s=0;for(let j=0;j<n;j++)s+=.5-.5*Math.cos(TAU*(j+.5)/n);for(let j=0;j<n;j++){const w=(1-Math.cos(TAU*(j+.5)/n))/s;a[2*j]=w*Math.cos(TAU*f*j/FS);a[2*j+1]=w*Math.sin(TAU*f*j/FS);}return a;});
+function filt(){ // Störung dazu, dann zwei Biquads (Butterworth) über den ganzen Verlauf
+  const w=Math.tan(Math.PI*Math.min(cut,110)/FS),q=[1.30656,.541196].map(Q=>{const n=1/(1+w/Q+w*w);return[w*w*n,2*(w*w-1)*n,(1-w/Q+w*w)*n];}),z=[0,0,0,0];
+  for(let i=N-1;i>=0;i--){const n=steps-i;let s=clamp(vout(hist[(head-i+N)%N])/VMAX,-1,1)+(hum?.2*Math.sin(TAU*50*n/FS):0)+(rau?NZ[n&4095]:0);RAW[i]=s;
+    for(let k=0;k<2;k++){const[b,a1,a2]=q[k],y=b*s+z[2*k];z[2*k]=2*b*s-a1*y+z[2*k+1];z[2*k+1]=b*s-a2*y;s=y;}FIL[i]=s;}
+}
+function specRow(r,age){for(let k=0;k<COL;k++){const w=WIN[k],n=w.length>>1;let a=0,b=0;for(let j=0;j<n;j++){const q=RAW[age+j]||0;a+=q*w[2*j];b+=q*w[2*j+1];}SP[r*COL+k]=Math.sqrt(Math.hypot(a,b));}}
+function spectrum(){
+  const no=Math.floor(steps/TS),key=[gain,hum,rau].join(),age=steps-no*TS;
+  if(key!==spKey||still.matches||no-spRow>=ROWS){for(let r=0;r<ROWS;r++)specRow(r,age+r*TS);}
+  else if(no>spRow){const d=no-spRow;SP.copyWithin(COL*d,0,COL*(ROWS-d));for(let r=0;r<d;r++)specRow(r,age+r*TS);}
+  spKey=key;spRow=no;const fr=still.matches?1:age/TS;
+  for(let k=0;k<COL;k++){const h=Math.sqrt(resp(FQ(k)));for(let r=0;r<ROWS;r++)HT[r*COL+k]=SP[r*COL+k]*h*(r===0?fr:r===ROWS-1?1-fr:1);}
+  return fr;
+}
+const SX=100/(COL-1),PY=1.75,ZH=30;
+function build4(){
+  const g=new Geo();for(let r=0;r<ROWS;r++){const y=r*PY,b=y+1;for(let k=0;k<COL-1;k++){const f=FQ(k+.5),x0=k*SX,x1=x0+SX,t=[[k,r],[k+1,r],[k+1,r],[k,r]];g.mat(f<4.4?'#ff6a3a':'#d8a25e',.5,0,4);
+      g.quad([x0,y,0],[x1,y,0],[x1,y,1],[x0,y,1],[0,-1,0],t);g.quad([x0,y,1],[x1,y,1],[x1,b,1],[x0,b,1],[0,0,1],t);}
+    for(const[k,x,n]of[[0,0,-1],[COL-1,100,1]])g.quad([x,y,0],[x,b,0],[x,b,1],[x,y,1],[n,0,0],[[k,r],[k,r],[k,r],[k,r]]);}
+  S4.m=E4.mesh(g);
+  const p=new Geo().mat('#10231f',.6,0);p.box(-4,-11,-3.2,104,ROWS*PY+4,-.05,.5).mat('#ffffff',.6,0,1);p.quad([-3.4,-10.4,0],[103.4,-10.4,0],[103.4,-1.2,0],[-3.4,-1.2,0],[0,0,1],[[0,1],[1,1],[1,0],[0,0]]);
+  p.mat('#d8a25e',.3,.9);for(const x of[-1.8,101.8])p.cyl(x,ROWS*PY+1.6,-.05,2,1.1,.25,20);S4.p=E4.mesh(p);
+  const Y=ROWS*PY+1,f=new Geo().mat('#edf1e4',.35,.1);f.box(-.35,-3,0,.35,-2,ZH,.1).box(-.35,Y-1,0,.35,Y,ZH,.1).box(-.35,-3,ZH-1,.35,Y,ZH,.1).mat('#ff6a3a',.35,0,0,9).cyl(0,-4.2,ZH-3,1,2.6,2.2,28);S4.f=E4.mesh(f);
+  const a=new Geo().mat('#cfe3da',.5);a.quad([0,-2,0],[0,Y-1,0],[0,Y-1,ZH-1],[0,-2,ZH-1],[-1,0,0]);S4.a=E4.mesh(a);S4.g=E4.mesh(null);
+}
+function axisTex(){const c=canv(1602,138),g=c.getContext('2d'),X=x=>(x+3.4)*15;g.fillStyle='#10231f';g.fillRect(0,0,1602,138);g.fillStyle=g.strokeStyle='#edf1e4';g.lineWidth=5;g.textAlign='center';g.font='600 54px "Barlow Semi Condensed","Sofia Sans Semi Condensed","Segoe UI",sans-serif';
+  for(const f of[1,2,3,4,5,6,7,8,9,10,20,30,40,50,60,70,80,90,100]){const x=X(XF(f)),m=[1,2,5,10,20,50,100].includes(f);g.beginPath();g.moveTo(x,0);g.lineTo(x,m?38:20);g.stroke();if(m)g.fillText(f===100?'100'+hz():f,f===100?x-26:x,104);}return c;}
+const MF=()=>{const o=E4.toW(G.spec.x+G.spec.w*.5,G.spec.y+G.spec.h*(G.small?.64:.58),0);return mul(T(...o),mul(mul(Rx(-.98+look[1]*.1),Rz(.36+look[0]*.12)),mul(Sc(G.fs),T(-50,-26,0))));};
+function flt3(fr){
+  const M=S4.M=MF(),MX=mul(M,T(XF(cut),0,0)),gl=E4.gl;S4.h=E4.htex(HT,COL,ROWS,S4.h);
+  // Vorderste Linie ohne Filter: was der Filter wegnimmt
+  const w=new Geo().mat('#a3b8ac',.6);for(let k=0;k<COL-1;k++){const a=SP[COL+k]*(ZH-3)+.4,b=SP[COL+k+1]*(ZH-3)+.4;w.quad([k*SX,-.6,a-.28],[(k+1)*SX,-.6,b-.28],[(k+1)*SX,-.6,b+.28],[k*SX,-.6,a+.28],[0,-1,0]);}E4.fill(S4.g,w,true);
+  const gz=-G.fs*(G.small?34:36);
+  E4.draw([{m:S4.p,M,tex:S4.t},{m:S4.m,M,h:S4.h,w:[1,fr*PY,ZH-3,SX]},{m:S4.g,M,ns:1},{m:S4.f,M:MX},{m:S4.a,M:MX,ns:1,a:gate?.3:.17}],{g:gz,c:ap(M,[50,26,4]),r:G.fs*74,sel:gate?9:0,pulse:1});
+}
+function flat4(c){ // ohne WebGL: Spektrum als Balken
+  const s=G.spec,b=s.y+s.h-34,h=s.h-90,X=x=>s.x+14+(s.w-28)*x/100;grid(c,{x:s.x,y:s.y+34,w:s.w,h:s.h-44});const w=(s.w-28)/COL;
+  for(let k=0;k<COL;k++){const x=X(k*SX*.985),f=FQ(k);c.fillStyle=C.track;c.fillRect(x,b-SP[COL+k]*h,w-1.5,SP[COL+k]*h);c.fillStyle=f<4.4?C.sig:C.copper;c.fillRect(x,b-HT[COL+k]*h,w-1.5,HT[COL+k]*h);}
+  c.fillStyle=C.silk;c.fillRect(X(XF(cut))-1.5,s.y+40,3,s.h-54);c.font='14px '+getComputedStyle(document.body).fontFamily;c.textAlign='center';for(const f of[1,2,5,10,20,50])c.fillText(f,X(XF(f)),b+17);c.fillText('100'+hz(),X(XF(100))-10,b+17);c.textAlign='left';
+}
+function digi(c,t,now,lo=-1,hi=1e9){c.lineCap=c.lineJoin='round';c.strokeStyle=C.copper;c.lineWidth=5;c.beginPath();t.p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke();c.strokeStyle=C.sig;c.lineWidth=8;
+  for(let i=1;i<t.pts.length;i++){const p=t.pts[i],u=t.pts[i-1],q=Math.floor((now/1000*SPEED*.5-p[2])/16);if(p[2]>=lo&&p[2]<=hi&&(q*2654435761>>>0)%3){c.beginPath();c.moveTo(u[0],u[1]);c.lineTo(p[0],p[1]);c.stroke();}}}
+function drawFlt(){const{c,d}=flt,now=still.matches?0:performance.now(),s=G.s4,win=3.2,n=s.w/1.2|0;c.setTransform(1,0,0,1,0,0);c.drawImage(flt.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  filt();const fr=spectrum();digi(c,G.f,now);pad(c,G.fpad.x,G.fpad.y,G.small?9:12);trace(c,G.fm,1,pf);trace(c,G.fx,1,pf);
+  grid(c,s);c.save();c.beginPath();c.rect(s.x+3,s.y+3,s.w-6,s.h-6);c.clip();c.lineJoin='round';
+  const go=(a,col,lw,st)=>{c.strokeStyle=col;c.lineWidth=lw;c.beginPath();const m=win*FS|0;for(let i=0;i<=m;i+=st){const X=s.x+s.w*(1-(i+acc*FS)/m),Y=s.y+s.h/2-clamp(a[i],-1.1,1.1)*s.h*.62;i?c.lineTo(X,Y):c.moveTo(X,Y);}c.stroke();};
+  go(RAW,'#587a6e',1.3,1);go(FIL,C.sig,3.2,2);c.restore();
+  if(E4)flt3(fr);else flat4(c);
+}
+function layout4(dpr){
+  const sp=box('spec',flt),s4=box('s4',flt),small=G.small,yx=G.y.p[1][0],ex=G.edge,px=sp.x+sp.w*(small?.62:.6),li=pads('list',proj),lx=small?ex:box('list',proj).x+12;
+  Object.assign(G,{spec:sp,s4,fs:Math.min(sp.w/(small?113:122),sp.h/82)});G.fpad={x:px,y:sp.y+(small?46:14)};const py=G.fpad.y;
+  G.f=path(small?[[yx,0],[yx,18],[yx+20,38],[ex-20,38],[ex,58],[ex,py-60],[ex-20,py-40],[px+20,py-40],[px,py-20],[px,py]]:[[yx,0],[yx,py-62],[yx-20,py-42],[px+20,py-42],[px,py-22],[px,py]]);
+  const mx=s4.x+s4.w*(small?.3:.36);G.fm=path([[mx,sp.y+sp.h*.72],[mx,s4.y]]);
+  const b=s4.y+s4.h,qx=small?s4.x+s4.w*.8:lx;G.fx=path(small?[[qx,b],[qx,b+14],[qx+18,b+32],[ex-18,b+32],[ex,b+50],[ex,flt.h]]:[[qx,b],[qx,flt.h]],G.fm.len+60);
+  layout7(dpr,lx);G.q=path([[lx,0],[lx,wkz.h]],G.r.pts.at(-1)[2]);G.qp=pads('list4',wkz);G.pp=li;G.p=path([[lx,0],[lx,proj.h]],G.q.pts.at(-1)[2]);
+  flt.eng=()=>{if(!E4){E4=engine(flt);if(E4)build4();}if(!E4)return;if(S4.k!==hz()+ukf){S4.k=hz()+ukf;S4.t=E4.tex(axisTex());}const y=Math.max(0,sp.y-30),x=small?0:Math.max(0,sp.x-50);E4.size(x,y,small?flt.w:sp.w+90,sp.y+sp.h-y+8,dpr);}
+}
+function setCut(){const r=10**+$('cut').value;cut=r<10?Math.round(r*2)/2:Math.round(r);$('cOut').textContent=String(cut).replace('.',en?'.':',')+hz();msg4();if(still.matches)paint();}
+const MSG4={none:['Ohne Störung gibt es nichts zu filtern.','Without interference there is nothing to filter.','Без завад фільтрувати нічого.'],weak:['Kaum Signal: Beim Verstärker oben mehr Verstärkung einstellen.','Hardly any signal: turn up the gain at the amplifier above.','Сигналу майже немає: додайте підсилення вище, у розділі «Підсилювач».'],low:['Zu tief: Der Filter schwächt und verzögert auch das Signal.','Too low: the filter also weakens and delays the signal.','Занизько: фільтр послаблює й затримує сам сигнал.'],ok:['Gut: Das Signal bleibt, die Störung ist weg.','Good: the signal stays, the interference is gone.','Добре: сигнал лишився, завади зникли.'],mid:['Fast: Das Netzbrummen ist weg, ein Teil des Rauschens bleibt.','Almost: the mains hum is gone, some of the noise remains.','Майже: мережевий фон зник, частина шуму лишилася.'],high:['Zu hoch: Die Störung kommt durch.','Too high: the interference gets through.','Зависоко: завади проходять.']};
+function msg4(){const k=cut<3?'low':gain<60?'weak':!hum&&!rau?'none':cut<=20?'ok':cut<=34&&hum&&rau?'mid':cut<=34&&hum?'ok':'high',t=MSG4[k][lg],n=$('state4');if(n.textContent!==t)n.textContent=t;}
+$('cut').addEventListener('input',setCut);
+$('noise').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',v);b.dataset.n==='hum'?hum=v:rau=v;msg4();paint();});
+{const b=$('spec');let id=null;const mv=e=>{let u;if(E4&&S4.M){const at=k=>E4.toP(ap(S4.M,[k*100,-3,ZH-3]))[0],m=e.clientX-flt.el.getBoundingClientRect().left;let l=0,h=1;for(let i=0;i<12;i++){u=(l+h)/2;at(u)<m?l=u:h=u;}}else{const o=b.getBoundingClientRect();u=(e.clientX-o.left-14)/(o.width-28);}
+  $('cut').value=clamp(Math.log10(FQ(u*(COL-1))),0,2);setCut();};
+ b.addEventListener('pointerdown',e=>{id=e.pointerId;b.setPointerCapture(id);gate=true;b.classList.add('drag');if(e.pointerType==='mouse')mv(e);});b.addEventListener('pointermove',e=>{if(e.pointerId===id)mv(e);});
+ const up=e=>{if(e.pointerId===id){id=null;gate=false;b.classList.remove('drag');if(still.matches)paint();}};b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);}
+
+/* ---------- Szene 5: Daten. Jeder Nachweis ist ein Speicherbaustein ---------- */
+const CERT=`Object-oriented programming.Java Core|SoftServe|2020-03-06|c|Object_oriented_programming_Java_Core.webp
+Introduction to ChatGPT|Codefinity|2023-12-29|k|Introduction_to_ChatGPT.webp
+Introduction to Python|Codefinity|2023-12-29|p|Introduction_to_Python.webp
+Data Types in Python|Codefinity|2023-12-30|p|Data_Types_in_Python.webp
+Python Data Structures|Codefinity|2023-12-30|p|Python_Data_Structures.webp
+Conditional Statements in Python|Codefinity|2023-12-31|p|Conditional_Statements_in_Python.webp
+Python from Zero to Hero|Codefinity|2023-12-31|p|Python_from_Zero_to_Hero.webp
+Python Loops Tutorial|Codefinity|2023-12-31|p|Python_Loops_Tutorial.webp
+Pandas First Steps|Codefinity|2024-01-01|p|Pandas_First_Steps.webp
+Python Basics: Date and Time Mastery|Codefinity|2024-01-01|p|Python_Basics_Date_and_Time_Mastery.webp
+Ultimate HTML|Codefinity|2024-01-01|w|Ultimate_HTML.webp
+CSS Fundamentals|Codefinity|2024-01-07|w|CSS_Fundamentals.webp
+Intermediate SQL|Codefinity|2024-01-11|s|Intermediate_SQL.webp
+Introduction to SQL|Codefinity|2024-01-11|s|Introduction_to_SQL.webp
+Relational Database and Normalization|Codefinity|2024-01-11|s|Relational_Database_and_Normalization.webp
+SQL from Zero to Hero|Codefinity|2024-01-11|s|SQL_from_Zero_to_Hero.webp
+Python Functions Tutorial|Codefinity|2024-01-12|p|Python_Functions_Tutorial.webp
+Git Essentials|Codefinity|2024-01-15|c|Git_Essentials.webp
+Introduction to Neural Networks|Codefinity|2024-01-20|k|Introduction_to_Neural_Networks.webp
+Intermediate Python: Arguments, Scopes and Decorators|Codefinity|2024-01-21|p|Intermediate_Python_Arguments_Scopes_and_Decorators.webp
+Visualization in Python with matplotlib|Codefinity|2024-01-21|p|Visualization_in_Python_with_matplotlib.webp
+Learning Statistics with Python|Codefinity|2024-01-22|p|Learning_Statistics_with_Python.webp
+NumPy in a Nutshell|Codefinity|2024-01-22|p|NumPy_in_a_Nutshell.webp
+Introduction to JavaScript|Codefinity|2024-01-22|w|Introduction_to_JavaScript.webp
+Python Basics|IT-CORE|2024-01-22|p|PYTHON_BASICS.webp
+Programming for Everyone: Python Basics|Prometheus|2024-02-05|p|Programming_for_Everyone_Python_Basics.webp
+Fundamentals of programming|Prometheus|2024-02-10||Fundamentals_of_programming.webp
+Ultimate NumPy|Codefinity|2024-03-10|p|Ultimate_NumPy.webp
+Getting started with ChatGPT|Prometheus|2024-03-27|k|Getting_started_with_ChatGPT.webp
+Django: Build Your First Website|Codefinity|2024-04-13|pw|Django_build_your_first_website.webp
+Python Extended|IT-CORE|2024-04-22|p|Python_Extended.webp
+Python Pro|Hillel|2024-05-14|p|Python_Pro.webp
+Django ORM Ninja: Advanced Techniques for Developers|Codefinity|2024-06-02|pw|Django_ORM_Ninja_Advanced_Techniques_for_Developers.webp
+Creation and management of FOP|Creative Practice|2024-06-05||Creation_and_management_of_FOP.webp
+Basics of programming with HTML, CSS, and JavaScript|Prometheus|2024-06-05|w|Basics_of_programming_with_HTML_CSS_and_JavaScript.webp
+Python Data Structures|Prometheus|2024-06-06|p|Python_Data_Structures_2.webp
+Engineering course "People's FPV"|Prometheus|2024-06-07|e|Engineering_course_Peoples_FPV.webp
+CS50: Introduction to Artificial Intelligence with Python|Prometheus|2024-06-09|pk|CS50_Introduction_to_Artificial_Intelligence_with_Python.webp
+Python Professional|IT-CORE|2024-06-12|p|Python_Professional.webp
+Basics of programming in Java|Prometheus|2024-06-15|c|Basics_of_programming_in_Java.webp
+Grundkurs DMS-Installation (VDI/VDE-MT 2636)|TU Chemnitz|2026-01-13|e|
+Erste Hilfe für betriebliche Ersthelfer|Deutsches Rotes Kreuz|2026-06-08|h|
+Hubarbeitsbühnen, Theorie|E-Learning|2026-07-24|h|
+Cyber Security Awareness|SoSafe|2026-10-02|h|
+Elektrofachkraft für festgelegte Tätigkeiten (80 UE)|BWE Dresden|2026-10-16|e|
+Django REST Framework|Codefinity|2026-12-29|pw|Django_REST_Framework.webp
+Claude Cowork|Codefinity|2026-12-29|k|Claude_Cowork.webp
+Docker for Python Developers|Codefinity|2026-12-29|pc|Docker_for_Python_Developers.webp
+Gemini in Google Workspace|Codefinity|2026-12-29|k|Gemini_in_Google_Workspace.webp
+Introduction to Claude Code|Codefinity|2026-12-29|k|Introduction_to_Claude_Code.webp
+Ultimate Claude|Codefinity|2026-12-29|k|Ultimate_Claude.webp
+Python for Electrical Engineers|Codefinity|2026-12-29|ep|Python_for_Electrical_Engineers.webp
+C Basics|Codefinity|2026-12-29|c|C_Basics.webp
+Linux Basics|Codefinity|2026-12-29|c|Linux_Basics.webp
+Python Structural Programming|Codefinity|2026-12-29|p|Python_Structural_Programming.webp`.split('\n').map((l,i)=>{const[t,by,d,g,img]=l.split('|');return{i,t,by,d,y:d.slice(0,4),g,img};}), NC=CERT.length;
+const TOP={e:['Elektrotechnik','Electrical','Електротехніка'],p:['Python','Python','Python'],w:['Web','Web','Веб'],s:['SQL','SQL','SQL'],k:['KI','AI','ШІ'],c:['C, Java, Linux','C, Java, Linux','C, Java, Linux'],h:['Sicherheit','Safety','Безпека']};
+const RANK=['Elektrofachkraft','Grundkurs DMS','Python for Electrical','C Basics','Engineering course','Python Pro','Django REST','Docker'].map(q=>CERT.find(c=>c.t.startsWith(q)));
+const ORDER=[...RANK,...CERT.filter(c=>!RANK.includes(c)).reverse()];
+let E5=null,topic='',term='',all=false,hit=new Set(CERT.map(c=>c.i)),hov=-1;
+const S5={h:new Float32Array(NC),p:[]},CX=i=>(i/5|0)*8.8+5,CY=i=>38.5-(i%5)*8.6;
+function memTex(){const c=canv(1560,112),g=c.getContext('2d');g.fillStyle='#10231f';g.fillRect(0,0,1560,112);g.fillStyle='#edf1e4';g.font='600 52px "Barlow Semi Condensed","Sofia Sans Semi Condensed","Segoe UI",sans-serif';g.textBaseline='middle';
+  for(const y of[...new Set(CERT.map(q=>q.y))]){const k=Math.ceil(CERT.findIndex(q=>q.y===y)/5);g.fillText(y,(k*8.8+5)*15,56);}return c;}
+function build5(){
+  const W=NC/5*8.8+1.2,b=new Geo().mat('#10231f',.6,0);b.box(-3,-9,-3,W+3,45,-.05,.5).mat('#ffffff',.6,0,1);b.quad([-3,-8.4,0],[101,-8.4,0],[101,-.93,0],[-3,-.93,0],[0,0,1],[[0,1],[1,1],[1,0],[0,0]]);
+  b.mat('#d8a25e',.3,.9);const g=new Geo(),bx=(a,i)=>{const n=g.v.length;a();for(let k=n;k<g.v.length;k+=15)g.v[k+6]=i;};
+  for(const c of CERT){const x=CX(c.i),y=CY(c.i);
+    for(const s of[-1,1])for(let k=-1;k<2;k++){const X=x+k*1.9,Y=y+s*3.1;b.quad([X-.55,Y-.75,.02],[X+.55,Y-.75,.02],[X+.55,Y+.75,.02],[X-.55,Y+.75,.02],[0,0,1]);bx(()=>g.mat('#d9dedb',.25,.95).box(X-.35,Math.min(Y,y+s*2.2),.1,X+.35,Math.max(Y,y+s*2.2),.55,.08),c.i);}
+    bx(()=>g.mat('#1d2523',.5,0,5).box(x-3.1,y-2.4,.3,x+3.1,y+2.4,2,.3).mat('#c9d2ca',.5,0).cyl(x-2.3,y-1.6,2,2,.32,.03,12),c.i);}
+  for(const x of[-.6,W+.6])for(const y of[.6,43])b.cyl(x,y,-.05,2,.9,.2,18);
+  S5.b=E5.mesh(b);S5.m=E5.mesh(g);S5.t=E5.tex(memTex());
+}
+function drawDat(){const{c,d}=dat,now=performance.now(),st=still.matches,g=G.mem;c.setTransform(1,0,0,1,0,0);c.drawImage(dat.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  digi(c,G.d,st?0:now);if(G.db){digi(c,G.db,st?0:now);pad(c,G.dpad.x,G.dpad.y,8);}
+  const some=hit.size<NC,scan=(now/70)%(NC+60);
+  for(let i=0;i<NC;i++){const w=i===hov?1.5:some?(hit.has(i)?1:0):st?0:Math.max(0,1-Math.abs(scan-i)/3.5)*.55;S5.h[i]+=(w-S5.h[i])*(st?1:.12);}
+  if(E5){const o=E5.toW(g.x+g.w*.5,g.y+g.h*.54,0),M=mul(T(...o),mul(mul(Rx(-.68+look[1]*.1),Rz(-.17+look[0]*.12)),mul(Sc(G.ms),T(-49,-18,0))));S5.x=E5.htex(S5.h,NC,1,S5.x);
+    E5.draw([{m:S5.b,M,tex:S5.t},{m:S5.m,M,h:S5.x,w:[2,0,7,1]}],{g:-G.ms*27,c:ap(M,[49,19,3]),r:G.ms*66});
+    CERT.forEach((q,i)=>S5.p[i]=E5.toP(ap(M,[CX(i),CY(i),1.5+S5.h[i]*7])));
+  }else{const e=G.small?0:50,k=Math.min((g.w-e)/100,g.h/52),x0=g.x+e+(g.w-e-98*k)/2,y0=g.y+(g.h-46*k)/2;CERT.forEach((q,i)=>{const X=x0+CX(i)*k,Y=y0+(44-CY(i))*k;S5.p[i]=[X,Y];c.fillStyle=S5.h[i]>.5?C.sig:C.track;c.beginPath();c.roundRect(X-3.2*k,Y-2.8*k,6.4*k,5.6*k,3);c.fill();});}
+  const n=$('chipname');if(hov>=0&&S5.p[hov]){const p=S5.p[hov],w=n.offsetWidth;n.style.transform=`translate(${clamp(p[0]-g.x-w/2,-g.x+8,dat.w-g.x-w-8)}px,${p[1]-g.y-62}px)`;}
+}
+function drawList(s,p,q){const{c,d}=s;c.setTransform(1,0,0,1,0,0);c.drawImage(s.bg,0,0);c.setTransform(d,0,0,d,0,0);filt();trace(c,p,1,pf);for(const y of q)pad(c,p.p[0][0],y,G.small?8:11);}
+const pads=(id,s)=>[...$(id).querySelectorAll('h3')].map(e=>{const a=e.getBoundingClientRect();return a.top-s.el.getBoundingClientRect().top+Math.min(a.height,34)/2;});
+function layout5(dpr){
+  const g=box('mem',dat),x=G.p.p[0][0];G.mem=g;G.ms=Math.min(g.w/(G.small?108:112),g.h/66);
+  G.w=path([[x,0],[x,weg.h]],G.p.pts.at(-1)[2]);G.wp=pads('list2',weg);G.d=path([[x,0],[x,dat.h]]);G.db=null;
+  if(G.small){G.dpad={x:g.x+g.w*.6,y:g.y+34};const a=G.dpad;G.db=path([[x,a.y-60],[x-20,a.y-40],[a.x+20,a.y-40],[a.x,a.y-20],[a.x,a.y]],a.y-60);}
+  dat.eng=()=>{if(!E5){E5=engine(dat);if(E5)build5();}if(!E5)return;const l=G.small?0:Math.max(0,g.x-60);E5.size(l,g.y,dat.w-l,g.h+20,dpr);}
+}
+function find(){
+  const q=term.toLowerCase().trim().split(/\s+/).filter(Boolean),ok=c=>(!topic||c.g.includes(topic))&&q.every(w=>(c.t+' '+c.by+' '+c.y+' '+[...c.g].map(k=>TOP[k].join(' ')).join(' ')).toLowerCase().includes(w)),L=ORDER.filter(ok);hit=new Set(L.map(c=>c.i));if(hov>=0&&!hit.has(hov))pick(-1);
+  $('topics').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===topic));
+  const n=L.length,show=all?L:L.slice(0,8);$('count').textContent=n?tr(`${n} von ${NC} Nachweisen`,`${n} of ${NC} certificates`,`Сертифікатів: ${n} із ${NC}`):tr('Nichts gefunden. Vielleicht mit einem anderen Wort, zum Beispiel Python?','Nothing found. Try another word, for example Python.','Нічого не знайдено. Спробуйте інше слово, наприклад Python.');
+  $('res').replaceChildren(...show.map(c=>{const li=document.createElement('li'),t=document.createElement(c.img?'a':'span'),m=document.createElement('span');t.textContent=c.t;t.className='t';if(c.img){t.href='zertifikate/'+c.img;t.target='_blank';t.rel='noopener';}m.textContent=c.by+', '+c.y;m.className='by';li.dataset.i=c.i;li.append(t,m);return li;}));
+  $('more').hidden=n<=8;$('more').textContent=all?tr('Weniger anzeigen','Show fewer','Показати менше'):tr(`Alle ${n} anzeigen`,`Show all ${n}`,`Показати всі (${n})`);
+}
+function pick(i){if(i===hov)return;hov=i;const n=$('chipname');n.hidden=i<0;if(i>=0)n.textContent=CERT[i].t;if(still.matches)paint();}
+function topics(){$('topics').replaceChildren(...['',...Object.keys(TOP)].map(k=>{const b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=(k?TOP[k][lg]:tr('Alle','All','Усі'))+' '+(k?CERT.filter(c=>c.g.includes(k)).length:NC);return b;}));find();}
+$('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(b){topic=b.dataset.k;all=false;find();if(still.matches)paint();}});
+$('q').addEventListener('input',e=>{term=e.target.value;all=false;find();if(still.matches)paint();});
+$('more').onclick=()=>{all=!all;find();if(!all)$('res').scrollIntoView({block:'nearest'});};
+$('res').addEventListener('pointerover',e=>{const l=e.target.closest('li');if(l&&e.pointerType==='mouse')pick(+l.dataset.i);});$('res').addEventListener('pointerleave',()=>pick(-1));
+{const m=$('mem'),at=e=>{const o=dat.el.getBoundingClientRect(),x=e.clientX-o.left,y=e.clientY-o.top;let b=-1,m=(G.ms*5.2)**2;S5.p.forEach((p,i)=>{const d=(p[0]-x)**2+((p[1]-y)*1.3)**2;if(d<m){m=d;b=i;}});return b;};
+ m.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')pick(at(e));});m.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')pick(-1);});m.addEventListener('click',e=>{if(e.pointerType!=='mouse'){const i=at(e);pick(i===hov?-1:i);}});}
+
+/* ---------- Szene 6: Kontakt. Ein Messerschalter, der den Signalweg schließt ---------- */
+let E6=null,closed=false,ang=1.05,kdrag=null,flo=0,fhi=0,klast=0;
+const S6={},OPEN=1.05,PIV=[-24,0,8];
+function dome(g,x,y,z,r){for(let i=0;i<8;i++)for(let j=0;j<24;j++){const P=(i,j)=>{const a=i*Math.PI/16,b=j*TAU/24;return[Math.cos(a)*Math.cos(b),Math.cos(a)*Math.sin(b),Math.sin(a)];},q=[P(i,j),P(i,j+1),P(i+1,j+1),P(i+1,j)],v=q.map(n=>[x+n[0]*r,y+n[1]*r,z+n[2]*r]);for(const k of[0,1,2,0,2,3])g.p(v[k],q[k]);}}
+function build6(){
+  const g=new Geo().mat('#c9c3b2',.45,0).box(-42,-16,-6,42,16,0,1.6).mat('#a9a493',.6,0).box(-38,-12.5,0,38,12.5,.5,.3);
+  g.mat('#d08a4a',.26,.95);
+  g.box(-29,-5,.5,-19,5,2.2,.4).box(-28,-3.4,2,-20,-1.5,11,.4).box(-28,1.5,2,-20,3.4,11,.4);           // Gelenk
+  g.box(9,-5,.5,19,5,2.2,.4).box(10,-3,2,18,-1.3,10.5,.4).box(10,1.3,2,18,3,10.5,.4);                      // Klemme
+  g.mat('#d6dad7',.25,.95).cyl(-24,-4.4,8,1,2,8.8,20);
+  for(const x of[-34,27])g.mat('#d08a4a',.28,.95).cyl(x,0,.5,2,4,1.6,28).mat('#d6dad7',.25,.95).cyl(x,0,2.1,2,2.9,1.6,24).mat('#2a3130',.7,.2).box(x-2.2,-.35,3.6,x+2.2,.35,3.78);
+  g.mat('#d08a4a',.28,.95).box(-31,-1.6,.5,-28,1.6,1.7,.2).box(18,-1.6,.5,24,1.6,1.7,.2);
+  g.mat('#2a3130',.5,.2).cyl(27,-9.6,.5,2,2.7,1.2,24).mat('#6a2413',.18,0,0,8).cyl(27,-9.6,1.7,2,2.1,2,24);dome(g,27,-9.6,3.7,2.1);
+  for(const x of[-38.5,38.5])for(const y of[-12.4,12.4])g.mat('#8f8a7b',.5,.3).cyl(x,y,-.05,2,1.5,.7,18);
+  S6.b=E6.mesh(g);
+  const k=new Geo().mat('#d08a4a',.24,.95).box(-3,-1.1,-3.2,43,1.1,3.2,.4).mat('#d6dad7',.25,.95).cyl(42,0,0,0,2.9,3,24).mat('#ff6a3a',.38,0).cyl(45,0,0,0,4.1,18,32).cyl(44.9,0,0,0,4.6,2.4,32).cyl(61.5,0,0,0,4.6,2.6,32);S6.k=E6.mesh(k);
+  S6.w=E6.mesh(null);
+}
+const base6=()=>{const g=G.sw,o=E6.toW(g.x+g.w*.5,g.y+g.h*(G.small?.6:.58),0);return mul(T(...o),mul(mul(Rx(-.72+look[1]*.1),Rz(-.1+look[0]*.1)),mul(Sc(G.ks),T(0,0,0))));};
+const knob=a=>{const M=E6?base6():null,p=[PIV[0]+Math.cos(a)*56,0,PIV[2]+Math.sin(a)*56];return M?E6.toP(ap(M,p)):[G.sw.x+G.sw.w/2+(PIV[0]+Math.cos(a)*56)*G.ks,G.sw.y+G.sw.h*.6-Math.sin(a)*56*G.ks];};
+function kon3(){
+  const M=base6(),gz=-G.ks*26,w=new Geo().mat('#d8a25e',.35,.85);
+  for(const[x,q,on]of[[-34,G.ka,1],[27,G.kb,0]]){const a=ap(M,[x,0,3]),up=ap(M,[0,0,1],0),e=E6.toW(q.x,q.y,gz+3),r=G.ks*.9;if(on||fhi>0&&closed)w.mat('#ff6a3a',.45);else w.mat('#d8a25e',.35,.85);w.tube(a,a.map((v,i)=>v+up[i]*16),[e[0],e[1],e[2]+G.ks*24],e,r,22,8);}
+  E6.fill(S6.w,w,true);
+  E6.draw([{m:S6.b,M},{m:S6.k,M:mul(M,mul(T(...PIV),Ry(-ang)))},{m:S6.w,M:T(0,0,0)}],{g:gz,c:ap(M,[6,0,10]),r:G.ks*66,sel:closed?8:0,pulse:1.3});
+}
+function flat6(c){ // ohne WebGL: Schaltzeichen
+  const g=G.sw,k=G.ks,x0=g.x+g.w/2,y=g.y+g.h*.6,X=a=>x0+a*k;c.lineCap='round';c.strokeStyle=C.copper;c.lineWidth=5;c.beginPath();c.moveTo(G.ka.x,G.ka.y);c.lineTo(X(-34),y);c.lineTo(X(-24),y);c.moveTo(X(16),y);c.lineTo(X(27),y);c.lineTo(G.kb.x,G.kb.y);c.stroke();
+  const p=knob(ang);c.strokeStyle=C.sig;c.lineWidth=9;c.beginPath();c.moveTo(X(-24),y);c.lineTo(X(-24)+(p[0]-X(-24))*.75,y+(p[1]-y)*.75);c.stroke();for(const a of[-24,16]){c.fillStyle=C.copper;c.beginPath();c.arc(X(a),y,9,0,TAU);c.fill();}
+}
+function drawKon(){const{c,d}=kon,st=still.matches,now=performance.now(),dt=Math.min(.05,(now-klast)/1000);klast=now;
+  const want=closed?0:OPEN;ang=kdrag!==null?kdrag:st?want:ang+(want-ang)*Math.min(1,dt*(closed?16:9));
+  if(closed&&ang<.06)fhi+=SPEED*1.1*dt;else if(!closed){flo+=SPEED*1.1*dt;fhi+=SPEED*1.1*dt;}if(st){flo=0;fhi=closed?1e9:0;}
+  c.setTransform(1,0,0,1,0,0);c.drawImage(kon.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  digi(c,G.k1,st?0:now);digi(c,G.k2,st?0:now,flo,fhi);pad(c,G.ka.x,G.ka.y,G.small?9:12);pad(c,G.kb.x,G.kb.y,G.small?9:12);
+  G.kp.forEach((q,i)=>{const on=q.s>=flo&&q.s<=fhi;pad(c,q.x,q.y,G.small?8:11);if(on){c.fillStyle=C.sig;c.beginPath();c.arc(q.x,q.y,G.small?5:7,0,TAU);c.fill();}if(q.on!==on){q.on=on;q.li.classList.toggle('on',on);}});
+  if(E6)kon3();else flat6(c);
+}
+function layout6(dpr){
+  const g=box('sw',kon),small=G.small,x=G.d.p[0][0],o=kon.el.getBoundingClientRect();G.sw=g;G.ks=Math.min(g.w/(small?96:104),g.h/70);
+  const y=g.y+g.h*(small?.2:.5);G.ka={x:small?g.x+14:x,y:small?g.y+34:y};G.kb={x:small?x-26:g.x+g.w-6,y:small?g.y+g.h*.66:y};
+  G.k1=path(small?[[x,0],[x,G.ka.y-60],[x-20,G.ka.y-40],[G.ka.x+20,G.ka.y-40],[G.ka.x,G.ka.y-20],[G.ka.x,G.ka.y]]:[[x,0],[x,y]]);
+  const li=[...$('list3').querySelectorAll('li')],ys=li.map(e=>{const a=e.querySelector('a').getBoundingClientRect();return a.top-o.top+a.height/2;}),b=g.y+g.h-4,end=ys.at(-1);
+  G.k2=path(small?[[G.kb.x,G.kb.y],[x-6,G.kb.y+20],[x,G.kb.y+26],[x,end]]:[[G.kb.x,G.kb.y],[G.kb.x,b-20],[G.kb.x-20,b],[x+20,b],[x,b+20],[x,end]]);
+  G.kp=ys.map((v,i)=>({x,y:v,s:G.k2.len-(end-v),li:li[i],on:li[i].classList.contains('on')}));
+  kon.eng=()=>{if(!E6){E6=engine(kon);if(E6)build6();}if(!E6)return;const l=small?0:Math.max(0,g.x-60),t=Math.max(0,g.y-150);E6.size(l,t,kon.w-l,g.y+g.h-t+24,dpr);}
+}
+function contact(v){if(v===closed)return;closed=v;if(v)flo=fhi=0;msg6();if(still.matches)paint();else wake();}
+function msg6(){const b=$('close');b.textContent=closed?tr('Kontakt öffnen','Open the contact','Розімкнути контакт'):tr('Kontakt schließen','Close the contact','Замкнути контакт');$('state6').textContent=closed?tr('Verbunden. Ich freue mich auf Ihre Nachricht.','Connected. I look forward to hearing from you.','З’єднано. Буду радий вашому повідомленню.'):tr('Offen: Das Signal wartet am Schalter.','Open: the signal is waiting at the switch.','Розімкнено: сигнал чекає біля рубильника.');}
+$('close').onclick=()=>contact(!closed);
+{const b=$('sw');let id=null,mv=0,s=[0,0],a0=0;b.addEventListener('pointerdown',e=>{id=e.pointerId;b.setPointerCapture(id);mv=0;s=[e.clientX,e.clientY];a0=ang;b.classList.add('drag');});
+ b.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;const dx=e.clientX-s[0],dy=e.clientY-s[1];mv=Math.max(mv,Math.hypot(dx,dy));if(mv<6)return;const p=knob(OPEN),q=knob(0),ux=q[0]-p[0],uy=q[1]-p[1];kdrag=clamp(a0-(dx*ux+dy*uy)/(ux*ux+uy*uy)*OPEN,0,OPEN);if(kdrag<.05)contact(true);else if(kdrag>.2)contact(false);if(still.matches)paint();});
+ const up=e=>{if(e.pointerId!==id)return;id=null;b.classList.remove('drag');const k=kdrag;kdrag=null;if(e.type==='pointerup'&&mv<6)contact(!closed);else if(k!==null)contact(k<OPEN*.5);if(still.matches)paint();};b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);}
+
+/* ---------- Szene 7: Leiterplatte. Eigenes Beispiel: Dehnungsanzeige mit fünf LEDs, Maße in mm ---------- */
+let E7=null,pt=0,run7=true,last7=0,step7=-1,plucked=false;
+const S7={off:[0,0]},BW=27,BB=-11.5,BT=15.5,BM=2,LY=[-4.8,-1.4,2,5.4,8.8],DUR=[5,7,8.5,7.5,10,3],STILL=[.99,.99,.99,.99,.86,1];
+const two=(a,w,h)=>[[-a,0,w,h],[a,0,w,h]],so=n=>Array.from({length:n},(_,i)=>i<n/2?[-2.7,(n/4-.5-i)*1.27,1.5,.6]:[2.7,(i-n/2-n/4+.5)*1.27,1.5,.6]);
+const FP={r:two(.95,1,1.35),c:two(.95,1,1.35),d:two(1.05,1,1.35),so8:so(8),so14:so(14),sot:[[.95,1.1,.7,.9],[-.95,1.1,.7,.9],[0,-1.1,.7,.9]],h4:[3.81,1.27,-1.27,-3.81].map(y=>[0,y,1.7,1.7]),h2:[[1.27,0,1.7,1.7],[-1.27,0,1.7,1.7]]};
+/* Schaltzeichen: Linienzüge; sp = Lage der Anschlüsse im Schaltplan */
+const zz=(x,y,v)=>{const p=[[-1.7,0],[-1,0],[-.8,.45],[-.45,-.45],[-.1,.45],[.25,-.45],[.6,.45],[.8,0],[1,0],[1.7,0]];return[p.map(q=>v?[x+q[1],y+q[0]]:[x+q[0],y+q[1]])];};
+const cap=(x,y)=>[[[x,y+1.4],[x,y+.3]],[[x-.95,y+.3],[x+.95,y+.3]],[[x-.95,y-.3],[x+.95,y-.3]],[[x,y-.3],[x,y-1.4]]],rec=(a,b,c,d)=>[[a,b],[c,b],[c,d],[a,d],[a,b]];
+const led=(x,y)=>[[[x-1.7,y],[x-.6,y]],[[x-.6,y+.75],[x-.6,y-.75],[x+.6,y],[x-.6,y+.75]],[[x+.6,y+.75],[x+.6,y-.75]],[[x+.6,y],[x+1.7,y]],[[x-.1,y+.95],[x+.55,y+1.55]],[[x+.45,y+.75],[x+1.1,y+1.35]]];
+const PARTS=[
+ {n:'J1',k:'h4',x:-23.5,y:0,s:[-23,2],sp:[[-21,8],[-21,5.5],[-21,-1.5],[-21,-4]],l:[rec(-25.6,-5.4,-23.4,9.4),...[8,5.5,-1.5,-4].map(y=>[[-23.4,y],[-21,y]])]},
+ {n:'R1',k:'r',a:1,x:-15,y:0,s:[-18,2],sp:[[-18,.3],[-18,3.7]],l:zz(-18,2,1)},
+ {n:'U1',k:'so8',x:-9,y:0,s:[-9,2],sp:[[-15.5,5.5],[-15.5,3.7],[-15.5,.3],[-15.5,-1.5],[-11,-3.7],[-7.5,-1.6],[-2.5,2],[-11,7.7]],l:[[[-14,8],[-4,2],[-14,-4],[-14,8]],...[5.5,3.7,.3,-1.5].map(y=>[[-15.5,y],[-14,y]]),[[-4,2],[-2.5,2]],[[-11,7.7],[-11,6.2]],[[-11,-3.7],[-11,-2.2]],[[-7.5,-1.6],[-7.5,-.1]],[[-13.4,5.5],[-12.4,5.5]],[[-13.4,-1.5],[-12.4,-1.5]],[[-12.9,-1],[-12.9,-2]]]},
+ {n:'U3',k:'sot',x:-2.65,y:-6,s:[-7.5,-7],sp:[[-11.5,-7],[-7.5,-4.4],[-7.5,-9.4]],l:[rec(-9.6,-8.3,-5.4,-5.7),[[-11.5,-7],[-9.6,-7]],[[-7.5,-4.4],[-7.5,-5.7]],[[-7.5,-9.4],[-7.5,-8.3]]],t:'Ref'},
+ {n:'R2',k:'r',x:-1.5,y:.635,s:[.4,2],sp:[[-1.3,2],[2.1,2]],l:zz(.4,2)},
+ {n:'C1',k:'c',a:1,x:1.5,y:-.315,s:[3.6,-.8],sp:[[3.6,-2.2],[3.6,.6]],l:cap(3.6,-.8)},
+ {n:'C3',k:'c',x:-4.35,y:4.5,s:[-3,12.6],sp:[[-3,14],[-3,11.2]],l:cap(-3,12.6)},
+ {n:'C2',k:'c',x:2.65,y:6.985,s:[2,12.6],sp:[[2,11.2],[2,14]],l:cap(2,12.6)},
+ {n:'U2',k:'so14',x:8.5,y:3.175,s:[10.25,2],sp:[[10.25,11],0,0,0,0,[6,2],0,[14.5,-4],[14.5,-1],[14.5,2],[14.5,5],[14.5,8],0,[10.25,-7]],l:[rec(7.5,-5.5,13,9.5),[[6,2],[7.5,2]],[[10.25,11],[10.25,9.5]],[[10.25,-7],[10.25,-5.5]],...[-4,-1,2,5,8].map(y=>[[13,y],[14.5,y]])],t:'µC'},
+ ...LY.map((y,i)=>({n:'R'+(i+3),k:'r',x:18.2,y,s:[17.2,i*3-4],sp:[[15.5,i*3-4],[18.9,i*3-4]],l:zz(17.2,i*3-4)})),
+ ...LY.map((y,i)=>({n:'D'+(i+1),k:'d',x:21.6,y,s:[21.6,i*3-4],sp:[[19.9,i*3-4],[23.3,i*3-4]],l:led(21.6,i*3-4)})),
+ {n:'J2',k:'h2',x:-10.27,y:12.8,s:[-18,12.5],sp:[[-15.5,13.5],[-15.5,11.5]],l:[rec(-19.6,10.5,-17.6,14.5),[[-17.6,13.5],[-15.5,13.5]],[[-17.6,11.5],[-15.5,11.5]]]}];
+const PN=Object.fromEntries(PARTS.map(p=>[p.n,p]));
+for(const p of PARTS){p.pads=FP[p.k].map(q=>p.a?[p.x-q[1],p.y+q[0],q[3],q[2]]:[p.x+q[0],p.y+q[1],q[2],q[3]]);p.tht=p.k[0]==='h';}
+const pin=s=>{const[a,b]=s.split('.');return[PN[a],b-1];};
+/* Verbindungen: von, nach, Leiterbahn, Breite, Netz; bot = Stück auf der Rückseite; sch = Weg im Schaltplan */
+const NETS=[
+ ['J1.2','U1.1',[[-23.5,1.27],[-19.5,1.27],[-17.9,2.87],[-12.665,2.87],[-11.7,1.905]],.3,'S-'],
+ ['J1.3','U1.4',[[-23.5,-1.27],[-19.5,-1.27],[-17.9,-2.87],[-12.665,-2.87],[-11.7,-1.905]],.3,'S+'],
+ ['R1.2','U1.2',[[-15,.95],[-14,.95],[-13.685,.635],[-11.7,.635]],.3,'G1'],
+ ['R1.1','U1.3',[[-15,-.95],[-14,-.95],[-13.685,-.635],[-11.7,-.635]],.3,'G2'],
+ ['U1.7','R2.1',[[-6.3,.635],[-2.45,.635]],.3,'OUT'],
+ ['U1.6','U3.2',[[-6.3,-.635],[-4.6,-.635],[-3.6,-1.635],[-3.6,-4.9]],.3,'REF'],
+ ['R2.2','C1.2',[[-.55,.635],[1.5,.635]],.3,'ADC',[[2.1,2],[3.6,2],[3.6,.6]]],
+ ['C1.2','U2.6',[[1.5,.635],[5.8,.635]],.3,'ADC',[[3.6,.6],[3.6,2],[6,2]]],
+ ['U2.8','R3.1',[[11.2,-.635],[12.3,-.635],[16.465,-4.8],[17.25,-4.8]],.3,'L1'],
+ ['U2.9','R4.1',[[11.2,.635],[12.9,.635],[14.935,-1.4],[17.25,-1.4]],.3,'L2'],
+ ['U2.10','R5.1',[[11.2,1.905],[13.5,1.905],[13.595,2],[17.25,2]],.3,'L3'],
+ ['U2.11','R6.1',[[11.2,3.175],[12.9,3.175],[15.125,5.4],[17.25,5.4]],.3,'L4'],
+ ['U2.12','R7.1',[[11.2,4.445],[12.3,4.445],[16.655,8.8],[17.25,8.8]],.3,'L5'],
+ ...LY.map((y,i)=>[`R${i+3}.2`,`D${i+1}.1`,[[19.15,y],[20.55,y]],.3,'A'+i]),
+ ['J2.1','J1.1',[[-9,12.8],[-9,10.5],[-10,9.5],[-19.5,9.5],[-23.5,5.5],[-23.5,3.81]],.5,'VCC'],
+ ['J2.1','U1.8',[[-9,12.8],[-9,10.5],[-8,9.5],[-7.3,9.5],[-6.3,8.5],[-6.3,1.905]],.5,'VCC'],
+ ['C3.1','U1.8',[[-5.3,4.5],[-6.3,4.5]],.5,'VCC'],
+ ['J2.1','U2.1',[[-9,12.8],[-9,10.5],[-8,9.5],[3.285,9.5],[5.8,6.985]],.5,'VCC'],
+ ['C2.2','U2.1',[[3.6,6.985],[5.8,6.985]],.5,'VCC'],
+ ['J2.1','U3.1',[[-9,12.8],[-9,10.5],[-8,9.5],[-1.85,9.5],[-.85,8.5],[-.85,2.4],[-.85,-2.6],[-.85,-4.05],[-1.7,-4.9]],.5,'VCC']].map(n=>({a:pin(n[0]),b:pin(n[1]),r:n[2],w:n[3],net:n[4],sch:n[5]}));
+const BOT=[[-.85,2.4],[-.85,-2.6]],GNDV=[['U1.5',-6.3,-3.5],['U3.3',-2.65,-8.6],['C1.1',1.5,-2.9],['U2.14',11.2,8.7],['C2.1',.2,6.985],['C3.2',-1.9,4.5],...LY.map((y,i)=>[`D${i+1}.2`,24.2,y])];
+const VIAS=[...GNDV.map(v=>[v[1],v[2]]),...BOT],MNT=[[-24,12.5],[24,12.5],[24,-8.5],[-24,-8.5]];
+const HOLES=[...VIAS.map(v=>[...v,.22]),...PARTS.filter(p=>p.tht).flatMap(p=>p.pads.map(q=>[q[0],q[1],.5]))].sort((a,b)=>a[0]-b[0]).concat(MNT.map(m=>[...m,1.6]));
+const OUTL=(()=>{const r=1.6,o=[];for(const[x,y,a]of[[BW-r,BB+r,-1],[BW-r,BT-r,0],[-BW+r,BT-r,1],[-BW+r,BB+r,2]])for(let i=0;i<=5;i++){const b=(a+i/5)*Math.PI/2;o.push([x+Math.cos(b)*r,y+Math.sin(b)*r]);}return o;})();
+const SMD=PARTS.filter(p=>!p.tht),THT=PARTS.filter(p=>p.tht),SPAD=SMD.flatMap(p=>p.pads).sort((a,b)=>a[0]-b[0]),TPAD=THT.flatMap(p=>p.pads);
+const cutx=(q,x0,x1)=>{for(const[l,s]of[[x0,1],[x1,-1]]){const o=[];q.forEach((a,i)=>{const b=q[(i+1)%q.length],u=(a[0]-l)*s,v=(b[0]-l)*s;if(u>=0)o.push(a);if(u*v<0){const t=u/(u-v);o.push([l,a[1]+(b[1]-a[1])*t]);}});q=o;if(!q.length)return q;}return q;};
+const sg=(t,a,b)=>{const u=clamp((t-a)/(b-a),0,1);return u*u*(3-2*u);},plen=p=>p.reduce((s,q,i)=>i?s+Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1]):0,0);
+function head7(p,f){let l=plen(p)*f;const o=[p[0]];for(let i=1;i<p.length;i++){const a=p[i-1],b=p[i],d=Math.hypot(b[0]-a[0],b[1]-a[1]);if(l>=d){o.push(b);l-=d;}else{if(d)o.push([a[0]+(b[0]-a[0])*l/d,a[1]+(b[1]-a[1])*l/d]);break;}}return o;}
+function tex7(kind){ // 0 Kupfer, 1 geätzt, 2 Lötstopplack, 3 mit Beschriftung, 4 Rückseite
+  const s=G.small?18:26,c=canv(54*s,27*s),g=c.getContext('2d'),X=x=>(x+BW)*s,Y=y=>(BT-y)*s,Cu=kind===1?'rgba(214,142,78,.9)':'#1f6353',Au='rgba(226,176,84,.9)';
+  g.lineCap=g.lineJoin='round';g.textAlign='center';g.textBaseline='middle';
+  const ln=(p,w,f)=>{g.strokeStyle=f;g.lineWidth=w*s;g.beginPath();p.forEach(q=>g.lineTo(X(q[0]),Y(q[1])));g.stroke();},dot=(x,y,r,f)=>{g.fillStyle=f;g.beginPath();g.arc(X(x),Y(y),r*s,0,TAU);g.fill();},clr=f=>{g.globalCompositeOperation='destination-out';f('#000');g.globalCompositeOperation='source-over';};
+  const both=(f,col)=>{if(col[0]==='r')clr(f);f(col);};
+  g.fillStyle=kind?kind===1?'#b9ad78':'#0e4238':'rgba(214,142,78,.9)';g.fillRect(0,0,c.width,c.height);if(!kind)return c;
+  if(kind===4){
+    g.fillStyle=Cu;g.beginPath();g.roundRect(X(-BW+.6),Y(BT-.6),(54-1.2)*s,(27-1.2)*s,s);g.fill();ln(BOT,1.1,'#0e4238');ln(BOT,.5,Cu);for(const b of BOT)dot(...b,.8,'#0e4238');
+    for(const p of THT)p.pads.forEach((q,i)=>{if(!(p.n==='J1'&&i===3||p.n==='J2'&&i===1))dot(q[0],q[1],1.25,'#0e4238');both(f=>dot(q[0],q[1],.85,f),Au);dot(q[0],q[1],.5,'#050807');});
+    for(const v of VIAS){dot(...v,.45,'#2b7a68');dot(...v,.2,'#050807');}for(const m of MNT){dot(...m,2,'#0e4238');dot(...m,1.6,'#050807');}
+    g.save();g.translate(X(6),Y(6));g.scale(1,-1);g.fillStyle='#e8ece6';g.font=`700 ${2.6*s}px "Barlow Semi Condensed","Segoe UI",sans-serif`;g.fillText('DESIGNED IN DRESDEN',0,0);g.restore();return c;}
+  for(const n of NETS){if(n.r.length>8){both(f=>{ln(n.r.slice(0,6),n.w,f);ln(n.r.slice(6),n.w,f);},Cu);}else both(f=>ln(n.r,n.w,f),Cu);}
+  for(const v of GNDV){const[p,i]=pin(v[0]);both(f=>ln([p.pads[i],[v[1],v[2]]],.5,f),Cu);}
+  const P=kind===1?Cu:Au;
+  for(const p of PARTS)for(const q of p.pads)both(f=>{if(p.tht)dot(q[0],q[1],.85,f);else{g.fillStyle=f;g.beginPath();g.roundRect(X(q[0]-q[2]/2),Y(q[1]+q[3]/2),q[2]*s,q[3]*s,.12*s);g.fill();}},P);
+  for(const v of VIAS)both(f=>dot(...v,.45,f),kind===1?Cu:'#2b7a68');for(const h of HOLES)dot(...h,'#050807');
+  if(kind===3){const w='#edf1e4',r=(x,y,a,b)=>ln(rec(x-a,y-b,x+a,y+b),.16,w),t=(q,x,y,h=1.15)=>{g.fillStyle=w;g.font=`700 ${h*s*1.25}px "Barlow Semi Condensed","Segoe UI",sans-serif`;g.fillText(q,X(x),Y(y));};
+    r(-23.5,0,1.5,5.3);r(-10.27,12.8,2.8,1.5);r(-9,0,1.7,2.35);r(8.5,3.175,1.7,4.25);dot(-10.1,1.6,.25,w);dot(7.4,6.6,.25,w);
+    for(const[n,x,y]of[['J1',-20.6,4.6],['J2',-6.2,13.4],['U1',-9,3.3],['U2',8.5,8.3],['U3',-.2,-6.6],['R1',-17.1,0],['R2',-3.2,2.1],['C1',3.2,-.9],['C2',2.2,8.75],['C3',-3.6,6.3],...LY.flatMap((y,i)=>[['R'+(i+3),18.2,y+1.7],['D'+(i+1),21.6,y+1.7]])])t(n,x,y);
+    ['+','S−','S+','−'].forEach((q,i)=>t(q,-26,3.81-2.54*i,1));t('3V3',-6.2,11.9,1);t('ROMAN SLIUSAR',10.5,-7.4,2.1);t('DMS-LED 1.0   2026',10.5,-9.7,1.2);}
+  return c;}
+/* Drehkörper: Profil [Radius, Höhe] */
+function lathe(g,x,y,p,seg=20){for(let k=1;k<p.length;k++){const[r0,z0]=p[k-1],[r1,z1]=p[k],l=Math.hypot(r1-r0,z1-z0)||1,nr=(z1-z0)/l,nz=(r0-r1)/l;for(let i=0;i<seg;i++){const a=i*TAU/seg,b=(i+1)*TAU/seg,V=(r,t,z)=>[x+Math.cos(t)*r,y+Math.sin(t)*r,z],n=t=>[Math.cos(t)*nr,Math.sin(t)*nr,nz];
+  g.p(V(r0,a,z0),n(a));g.p(V(r0,b,z0),n(b));g.p(V(r1,b,z1),n(b));g.p(V(r0,a,z0),n(a));g.p(V(r1,b,z1),n(b));g.p(V(r1,a,z1),n(a));}}return g;}
+const tag=(g,from,i)=>{for(let k=from;k<g.v.length;k+=15)g.v[k+6]=i;};
+const TIN=['#d3d8d6',.28,.92],BLK=['#14191a',.5,0];
+const H_T=60,H_L=70,H_S=80,NS=48,H_ON=140; // Plätze in der Wertetextur: SMD-Pads, THT, LEDs, Signalweg, dauernd an
+function chip7(k){const g=new Geo();
+  if(k==='r')g.mat('#e8e4d8',.6).box(-1,-.62,.06,1,.62,.5,.04).mat('#15191a',.45).box(-.62,-.58,.48,.62,.58,.56,.02);
+  if(k==='c')g.mat('#b48a58',.5).box(-.7,-.6,.08,.7,.6,.95,.06);
+  if(k==='r'||k==='c')for(const s of[-1,1])g.mat(...TIN).box(s<0?-1.03:.66,-.64,.05,s<0?-.66:1.03,.64,k==='r'?.56:1,.05);
+  if(k==='d'){g.mat('#f2f1ea',.5).box(-1,-.62,.06,1,.62,.4,.04);for(const s of[-1,1])g.mat('#e2b054',.3,.9).box(s<0?-1.03:.75,-.6,.05,s<0?-.75:1.03,.6,.44,.03);}
+  if(k[0]==='s'&&k!=='sot'){const n=+k.slice(2),h=n/4*1.27+.0;g.mat(...BLK).box(-1.95,-h+.05,.15,1.95,h-.05,1.6,.16).mat('#4a5557',.6).cyl(-1.35,h-.65,1.6,2,.24,.02,16);
+    g.mat(...TIN);for(const q of FP[k]){const s=Math.sign(q[0]),b=(a,z0,c,z1)=>g.box(Math.min(a*s,c*s),q[1]-.2,z0,Math.max(a*s,c*s),q[1]+.2,z1,.03);b(1.9,.7,2.4,.88);b(2.24,.1,2.44,.88);b(2.24,.05,3.1,.24);}}
+  if(k==='sot'){g.mat(...BLK).box(-1.45,-.65,.1,1.45,.65,1.05,.1).mat(...TIN);for(const q of FP.sot){const s=Math.sign(q[1]);g.box(q[0]-.2,Math.min(.6*s,1.35*s),.05,q[0]+.2,Math.max(.6*s,1.35*s),.24,.03);g.box(q[0]-.2,Math.min(.6*s,.85*s),.05,q[0]+.2,Math.max(.6*s,.85*s),.6,.03);}}
+  if(k[0]==='h')for(const q of FP[k])g.mat('#121617',.6).box(q[0]-1.25,q[1]-1.25,.02,q[0]+1.25,q[1]+1.25,2.5,.25).mat('#e2b054',.24,.95).box(q[0]-.32,q[1]-.32,-2.9,q[0]+.32,q[1]+.32,8.4,.1);
+  return g;}
+function rib(g,p,w,z,idx){for(let i=1;i<p.length;i++){const a=p[i-1],b=p[i],d=Math.hypot(b[0]-a[0],b[1]-a[1]),m=Math.max(1,Math.ceil(d/.7)),ux=(b[0]-a[0])/d,uy=(b[1]-a[1])/d,nx=-uy*w/2,ny=ux*w/2;for(let k=0;k<m;k++){const u=k/m*d-(k?0:w*.2),v=(k+1)/m*d+(k===m-1?w*.2:0),A=[a[0]+ux*u,a[1]+uy*u],B=[a[0]+ux*v,a[1]+uy*v],f=g.v.length;g.quad([A[0]-nx,A[1]-ny,z],[B[0]-nx,B[1]-ny,z],[B[0]+nx,B[1]+ny,z],[A[0]+nx,A[1]+ny,z],[0,0,1]);tag(g,f,idx((A[0]+B[0])/2));}}}
+const sx7=x=>clamp((x+23.5)/29.3,0,1);
+function build7(){
+  const m=g=>E7.mesh(g),side=new Geo().mat('#8d8655',.7);OUTL.forEach((a,i)=>{const b=OUTL[(i+1)%OUTL.length],n=nrm([b[1]-a[1],a[0]-b[0],0]);side.quad([...a,-1.6],[...b,-1.6],[...b,0],[...a,0],n);});S7.side=m(side);
+  const bk=new Geo().mat('#ffffff',.5,0,1);for(let i=1;i<OUTL.length-1;i++){const k=[OUTL[0],OUTL[i],OUTL[i+1]];bk.tri(...k.map(q=>[...q,-1.6]),[0,0,-1],k.map(q=>[(q[0]+BW)/54,(BT-q[1])/27]));}S7.back=m(bk);
+  S7.A=m(null);S7.B=m(null);S7.wx=null;S7.wire=m(null);
+  const ho=new Geo().mat('#050807',.9);for(const h of HOLES)lathe(ho,h[0],h[1],[[h[2],.03],[0,.03]],16);S7.ho=m(ho);S7.hv=S7.ho.n/HOLES.length;
+  const pa=new Geo().mat('#6a7270',.85,.1);for(const q of[...SPAD].reverse())pa.box(q[0]-q[2]*.45,q[1]-q[3]*.45,.02,q[0]+q[2]*.45,q[1]+q[3]*.45,.32,.07);S7.pa=m(pa);S7.pv=S7.pa.n/SPAD.length;
+  const sl=new Geo();SPAD.forEach((q,i)=>{const f=sl.v.length;sl.mat(TIN[0],.25,.92,5).box(q[0]-q[2]*.48,q[1]-q[3]*.48,.01,q[0]+q[2]*.48,q[1]+q[3]*.48,.17,.1);tag(sl,f,i);});S7.sl=m(sl);
+  const th=new Geo();TPAD.forEach((q,i)=>{const f=th.v.length;th.mat(TIN[0],.22,.92,5);lathe(th,q[0],q[1],[[.92,-1.6],[.8,-1.72],[.52,-2.1],[.4,-2.6],[0,-2.75]],18);tag(th,f,H_T+i);});S7.th=m(th);S7.tv=S7.th.n/TPAD.length;
+  S7.chip={};for(const k in FP)S7.chip[k]=m(chip7(k));
+  S7.lens=LY.map((y,i)=>{const g=new Geo().mat('#f3dcc6',.25,0,5).box(-.62,-.55,.4,.62,.55,.85,.12);tag(g,0,H_L+i);return m(g);});
+  const st=new Geo().mat('#b9c2bf',.3,.9).box(-BW-3,BB-3,.02,BW+3,BT+3,.2,.04).mat('#33403d',.7,.1);for(const q of SPAD)st.box(q[0]-q[2]*.45,q[1]-q[3]*.45,.2,q[0]+q[2]*.45,q[1]+q[3]*.45,.22);S7.st=m(st);
+  S7.sq=m(new Geo().mat('#2a3130',.5,.2).box(-1.1,-14,4,1.1,14,7,.4).mat('#ff6a3a',.5).box(-.45,-13.4,.3,.45,13.4,4.2,.15).mat('#7d8582',.8).box(-2.6,-12.6,.2,-.4,12.6,1.3,.5));
+  const bar=new Geo().mat('#ff6a3a',.4,0,5).box(-.25,-14.4,.12,.25,14.4,.5,.1);tag(bar,0,H_ON);bar.mat('#2a3130',.45,.4).box(.7,-15.6,2.2,2.7,15.6,3.8,.4).box(.7,-15.6,-1.6,2.7,-14.6,3,.3).box(.7,14.6,-1.6,2.7,15.6,3,.3);S7.bar=m(bar);
+  const dr=new Geo().mat('#d6dad7',.22,.95);lathe(dr,0,0,[[0,0],[.42,.5],[.42,5]],14);lathe(dr,0,0,[[.9,5],[.9,6],[1.7,7],[1.7,8.6]],24);dr.mat('#2a3130',.45,.4);lathe(dr,0,0,[[1.7,8.6],[2.8,8.9],[2.8,17],[0,17]],28);dr.mat('#ff6a3a',.45);lathe(dr,0,0,[[2.85,10],[2.95,10.1],[2.95,10.9],[2.85,11]],28);S7.dr=m(dr);
+  const nz=new Geo().mat('#1c2423',.5,.2);lathe(nz,0,0,[[0,0],[.45,0],[.5,1.4],[1,2.4]],18);nz.mat('#d6dad7',.25,.95);lathe(nz,0,0,[[1,2.4],[1,8],[1.8,8.6],[1.8,15],[0,15]],22);S7.nz=m(nz);
+  const ir=new Geo().mat('#c9cfcc',.25,.95);lathe(ir,0,0,[[0,0],[.22,.1],[.75,2.6],[.75,4]],18);ir.mat('#8f9894',.35,.9);lathe(ir,0,0,[[.75,4],[1.25,4.3],[1.25,13],[1.9,13.4]],22);ir.mat('#ff6a3a',.55);lathe(ir,0,0,[[1.9,13.4],[2.5,14],[2.3,17]],24);ir.mat('#1c2423',.6);lathe(ir,0,0,[[2.3,17],[2.1,19],[2.3,30],[1.6,32],[0,32]],24);S7.ir=m(ir);
+  const w=new Geo().mat('#c4cac7',.3,.9);w.tube([0,0,0],[-2,0,3],[-6,2,7],[-15,4,9],.3,18,8);S7.zw=m(w);
+  const gl=new Geo().mat('#1f6353',.5,0,5);for(const n of NETS){const i='S-S+OUTADC'.includes(n.net)?x=>H_S+Math.round(sx7(x)*(NS-1)):/^L\d/.test(n.net)?()=>H_L+ +n.net[1]-1:/^A\d/.test(n.net)?()=>H_L+ +n.net[1]:null;if(i)rib(gl,n.r,n.w*1.25,.035,i);}S7.gl=m(gl);
+  S7.tx=[0,1,2,3,4].map(k=>E7.tex(tex7(k)));S7.val=new Float32Array(160);S7.val[H_ON]=1;
+}
+function top7(wx,a,b){if(S7.wx!==wx){S7.wx=wx;for(const[o,x0,x1]of[[S7.A,-99,wx],[S7.B,wx,99]]){const q=cutx(OUTL,x0,x1),g=new Geo().mat('#ffffff',.5,0,1);for(let i=1;i<q.length-1;i++){const k=[q[0],q[i],q[i+1]];g.tri(...k.map(v=>[...v,0]),[0,0,1],k.map(v=>[(v[0]+BW)/54,(BT-v[1])/27]));}E7.fill(o,g,true);}}return[[S7.A,a],[S7.B,b]];}
+/* Lage: im Plan flach, dann geneigt, beim Löten von hinten */
+function pose7(st,t){
+  const f=sg(st+t,1.85,2.12),fl=st===4?sg(t,.38,.52)-sg(t,.9,1):0,e=E7||S7.cam,v=G.pv,o=e.toW(v.x+v.w*.5,v.y+v.h*(G.small?.54:.53),0);
+  const rx=-.06-.68*f+fl*Math.PI,ry=.05*f,rz=.16*f*(1-fl*.4);
+  return{o,M:mul(T(...o),mul(mul(Rx(rx+S7.off[1]+look[1]*.05),Ry(ry+S7.off[0]+look[0]*.07)),mul(Rz(rz),mul(Sc(G.ps),T(0,-BM,0)))))};}
+const past7=u=>Math.min(1,Math.abs(past(u*.28+(still.matches?2:0)))*1.5),lev=()=>{let a=0;for(let i=still.matches?FS*2:0,e=i+FS*.12;i<e;i+=2)a=Math.max(a,Math.abs(hist[(head-i+N)%N]));return Math.min(5,Math.floor(a*6.2));};
+function plan2(c,M,st,t){ // Schaltplan und Layout als Linien, liegen in derselben Ebene wie später die Platine
+  const e=E7||S7.cam,P=(x,y)=>e.toP(ap(M,[x,y,0])),k=G.ps,ln=(p,w,col)=>{if(p.length<2)return;c.strokeStyle=col;c.lineWidth=w;c.beginPath();for(const q of p){const s=P(...q);c.lineTo(s[0],s[1]);}c.stroke();},poly=(p,col)=>{c.fillStyle=col;c.beginPath();for(const q of p){const s=P(...q);c.lineTo(s[0],s[1]);}c.closePath();c.fill();};
+  const txt=(q,x,y,col,h=1.35)=>{const s=P(x,y);c.fillStyle=col;c.font=`400 ${Math.max(9,h*k)}px "JetBrains Mono",Consolas,monospace`;c.fillText(q,s[0],s[1]);};
+  c.save();c.lineCap=c.lineJoin='round';c.textAlign='center';c.textBaseline='middle';
+  const lay=st>0,m=lay?sg(t,.02,.3):0,done=st>1?1:t,pour=lay?sg(done,.86,.98):0;
+  if(lay){c.globalAlpha=m;poly(OUTL,C.mask2);if(pour){c.globalAlpha=pour;poly(OUTL.map(q=>[q[0]*.978,BM+(q[1]-BM)*.956]),'#164038');}c.globalAlpha=m;ln([...OUTL,OUTL[0]],1.6,C.silk);for(const h of MNT){const a=[];for(let i=0;i<=24;i++)a.push([h[0]+1.6*Math.cos(i*TAU/24),h[1]+1.6*Math.sin(i*TAU/24)]);poly(a,C.mask);ln(a,1.2,C.dim);}c.globalAlpha=1;}
+  const at=(p,i)=>{const s=p.sp[i]||p.s,b=p.pads[i];return[s[0]+(b[0]-s[0])*m,s[1]+(b[1]-s[1])*m];},N1=NETS.length;
+  NETS.forEach((n,i)=>{const A=at(...n.a),B=at(...n.b),vcc=n.net==='VCC';
+    if(!lay){if(!vcc){const x=Math.min(A[0],B[0]),f=sg(t,.12+(x+25)/50*.62,.3+(x+25)/50*.62);ln(head7(n.sch||[A,B],f),1.8,C.copper);}return;}
+    const q=clamp(((done-.32)/.52)*(N1*.55+4)-i*.55,0,4)/4,f=q*q*(3-2*q);
+    if(f<1){c.globalAlpha=vcc?m*.7:.8;const h=f?head7(n.r,f).at(-1):A;if(n.sch&&m<.5){c.globalAlpha=.8*(1-m*2);ln(n.sch,1.8,C.copper);c.globalAlpha=.8*Math.max(0,m*2-.4);}ln([h,B],1.1,C.dim);c.globalAlpha=1;}
+    if(f>0){const h=head7(n.r,f);if(n.r.length>8){ln(h.slice(0,6),n.w*k,C.copper);if(h.length>6){c.globalAlpha=.55;ln(h.slice(5,7),n.w*k,'#6fa392');c.globalAlpha=1;}if(h.length>7)ln(h.slice(6),n.w*k,C.copper);}else ln(h,n.w*k,C.copper);if(f<1){const s=P(...h.at(-1));c.fillStyle=C.sig;c.beginPath();c.arc(s[0],s[1],Math.max(3,k*.45),0,TAU);c.fill();}}});
+  if(lay)for(const v of GNDV){const[p,i]=pin(v[0]),f=sg(done,.8,.88);if(f)ln(head7([p.pads[i],[v[1],v[2]]],f),.5*k,C.copper);}
+  if(lay&&done>.8){c.globalAlpha=sg(done,.8,.88);for(const v of VIAS){const s=P(...v);c.fillStyle=C.copper;c.beginPath();c.arc(s[0],s[1],.45*k,0,TAU);c.fill();c.fillStyle=C.mask;c.beginPath();c.arc(s[0],s[1],.2*k,0,TAU);c.fill();}c.globalAlpha=1;}
+  for(const p of PARTS){const cx=p.s[0]+(p.x-p.s[0])*m,cy=p.s[1]+(p.y-p.s[1])*m,z=1-.6*m,u=(p.s[0]+25)/50,f=lay?1:sg(t,u*.66,.2+u*.66),a=1-sg(m,.25,.8);
+    if(a>0&&f>0){c.globalAlpha=a;for(const l of p.l)ln(head7(l,f).map(q=>[cx+(q[0]-p.s[0])*z,cy+(q[1]-p.s[1])*z]),2,C.silk);
+      if(f>.9){const dy=p.k[0]==='h'?0:p.t?1.1:0;c.globalAlpha=a*sg(f,.9,1);if(p.t)txt(p.t,cx,p.k==='sot'?cy:cy-.9,C.dim);
+        if(p.k[0]==='h')txt(p.n,p.n==='J1'?cx-1.5:cx-.6,cy,C.dim);else if(k<7&&/[rd]/.test(p.k)&&p.n!=='R1'&&p.n!=='R2');else if(p.k==='r')txt(p.n,p.a?cx-1.9:cx,p.a?cy:cy+1.3,C.dim);else if(p.k==='c')txt(p.n,cx+2,cy,C.dim);else if(p.k==='d')txt(p.n,cx-1.7,cy+1.35,C.dim);else txt(p.n,p.n==='U1'?cx-2:p.k==='sot'?cx+3.4:cx,p.k==='sot'?cy:cy+dy,C.dim);
+        if(!m)p.sp.forEach((q,i)=>{if(!q)return;const id=p.n+'.'+(i+1),g=GNDV.some(v=>v[0]===id)||id==='J1.4'||id==='J2.2',v=NETS.some(n=>n.net==='VCC'&&[n.a,n.b].some(o=>o[0]===p&&o[1]===i));
+          if(g){ln([q,[q[0],q[1]-.5]],1.8,C.copper);ln([[q[0]-.75,q[1]-.5],[q[0]+.75,q[1]-.5]],1.8,C.copper);ln([[q[0]-.42,q[1]-.85],[q[0]+.42,q[1]-.85]],1.8,C.copper);ln([[q[0]-.12,q[1]-1.2],[q[0]+.12,q[1]-1.2]],1.8,C.copper);}
+          if(v){ln([q,[q[0],q[1]+.5]],1.8,C.copper);ln([[q[0]-.55,q[1]+.3],[q[0],q[1]+1],[q[0]+.55,q[1]+.3]],1.8,C.copper);}});}
+      c.globalAlpha=1;}
+    if(m>.2){c.globalAlpha=sg(m,.2,.8);for(const q of p.pads){const X=cx+q[0]-p.x,Y=cy+q[1]-p.y;if(p.tht){const s=P(X,Y);c.fillStyle=C.copper;c.beginPath();c.arc(s[0],s[1],.85*k,0,TAU);c.fill();c.fillStyle=C.mask;c.beginPath();c.arc(s[0],s[1],.45*k,0,TAU);c.fill();}else poly(rec(X-q[2]/2,Y-q[3]/2,X+q[2]/2,Y+q[3]/2).slice(0,4),C.copper);}
+      const h={so8:[1.7,2.35],so14:[1.7,4.25],h4:[1.5,5.3],h2:[2.8,1.5]}[p.k];if(h)ln(rec(cx-h[0],cy-h[1],cx+h[0],cy+h[1]),1.2,C.silk);
+      if(h&&p.k[0]==='s')txt(p.n,cx,cy,C.silk,1.2);c.globalAlpha=1;}}
+  c.restore();}
+function pcb3(M,o,st,t,now){
+  const I=[],H=S7.val,gz=-G.ps*17,add=(m,X,q)=>I.push({m,M:X,...q}),off=(x,y,z)=>mul(M,T(x,y,z)),cut=(m,n)=>({vao:m.vao,n:Math.max(0,Math.round(n))});H.fill(0,0,H_ON);
+  let a=3,b=3,wx=99,Mb=M;
+  if(st===2){const p=1-sg(t,0,.13);if(p>0)Mb=mul(M,T(p*75,0,p*4));
+    if(t<.63){wx=t<.45?-99:-28+56*sg(t,.45,.63);a=1;b=0;}else if(t<.81){wx=t<.65?-99:-28+56*sg(t,.65,.8);a=2;b=1;}else{wx=t<.84?-99:-28+56*sg(t,.84,.97);a=3;b=2;}
+    const w=clamp((t-.14)/.29,0,1)*HOLES.length,i=Math.min(HOLES.length-1,w|0),u=w-i,h=HOLES[i],g=HOLES[Math.max(0,i-1)],s=sg(u,0,.5),z=w>=HOLES.length?0:u<.55?3-.0*u:3-4.6*Math.sin((u-.55)/.45*Math.PI);
+    if(t>.43||w>0)add(cut(S7.ho,(w>=HOLES.length?HOLES.length:i+(u>.75?1:0))*S7.hv),Mb,{ns:1});
+    const up=(1-sg(t,.06,.14)+sg(t,.43,.5))*34;if(up<33)add(S7.dr,mul(off(g[0]+(h[0]-g[0])*s,g[1]+(h[1]-g[1])*s,z+up),Rz(now/25)));
+    if(Math.abs(wx)<27.9)add(S7.bar,off(wx,BM,0),{h:1,w:[2,0,0,1]});
+  }
+  for(const[m,x]of top7(wx,a,b))if(m.n)add(m,Mb,{tex:S7.tx[x]});add(S7.side,Mb);add(S7.back,Mb,{tex:S7.tx[4]});
+  const pl=st===3?clamp((t-.38)/.6,0,1)*SMD.length:st>3?99:0,rf=st===4?-29+58*sg(t,.02,.27):st>4?99:-99;
+  if(st===3){const dn=1-sg(t,0,.1),aw=sg(t,.27,.38),w=sg(t,.11,.26);
+    if(t<.38)add(S7.st,off(0,-aw*4,dn*26+aw*30+.02));if(t>.05&&t<.32)add(S7.sq,off(29-58*w,BM,.1+(1-sg(t,.05,.11)+sg(t,.26,.32))*30));
+    const x=29-58*w;let n=0;while(n<SPAD.length&&SPAD[SPAD.length-1-n][0]>x)n++;add(cut(S7.pa,n*S7.pv),M);}
+  if(st===4&&rf<28){let n=0;while(n<SPAD.length&&SPAD[SPAD.length-1-n][0]>rf)n++;add(cut(S7.pa,n*S7.pv),M);}
+  if(st>=4){const n=SPAD.filter(q=>q[0]<=rf).length;add(cut(S7.sl,n*S7.sl.n/SPAD.length),M,{h:S7.ht,w:[2,0,0,1]});if(st===4)SPAD.forEach((q,i)=>H[i]=clamp(1-(rf-q[0])/13,0,1)*(1-sg(t,.27,.32)));if(st===4&&rf>-28.5&&rf<28.5)add(S7.bar,off(rf,BM,1.6),{h:1,w:[2,0,0,1]});}
+  SMD.forEach((p,i)=>{const u=clamp(pl-i,0,1);if(u<=0)return;const q=SMD[Math.max(0,i-1)],s=sg(u,.05,.7),x=q.x+(p.x-q.x)*s,y=q.y+(p.y-q.y)*s,z=u<1?Math.sin(Math.PI*Math.min(1,u*1.18))*8*(u<.85?1:0)+(st===3?.2:0):st===3?.2:0,h={r:.56,c:1,d:.85,so8:1.6,so14:1.6,sot:1.05}[p.k];
+    if(u>.3||u>=1){const X=off(u<1?x:p.x,u<1?y:p.y,z),R=p.a?mul(X,Rz(Math.PI/2)):X;add(S7.chip[p.k],R);if(p.k==='d')add(S7.lens[+p.n[1]-1],R,{h:S7.ht,w:[2,0,0,1]});}
+    if(u<1&&pl<SMD.length)add(S7.nz,off(x,y,z+h));});
+  if(st>=4){const d=st>4?0:(1-sg(t,.29,.38))*30;if(st>4||t>.29)for(const p of THT)add(S7.chip[p.k],off(p.x,p.y,d));
+    const w=st>4?6:clamp((t-.54)/.33,0,1)*6,i=Math.min(5,w|0),u=w-i;add(cut(S7.th,(st>4||w>=6?6:i+(u>.45?1:0))*S7.tv),M,{h:S7.ht,w:[2,0,0,1]});
+    if(st===4){TPAD.forEach((q,k)=>H[H_T+k]=w>k+.45?clamp(1.25-(w-k-.45)*1.1,0,1)*(1-sg(t,.86,.9)):0);
+      const up=(1-sg(t,.5,.54)+sg(t,.87,.92))*30;if(up<29){const q=TPAD[i],g=TPAD[Math.max(0,i-1)],s=sg(u,0,.3),X=off(g[0]+(q[0]-g[0])*s,g[1]+(q[1]-g[1])*s,-2.1-up-Math.sin(Math.PI*clamp(u/.3,0,1))*2.4*(i?1:0));
+        add(S7.ir,mul(X,mul(T(.45,0,0),Ry(Math.PI-.62))));add(S7.zw,mul(X,mul(T(-.4,0,-.1+(u>.35&&u<.8?0:-1)),Rx(Math.PI))));}}}
+  if(st>=5){const n=t>.4?lev():0;for(let i=0;i<5;i++)H[H_L+i]=i<n?1:0;for(let i=0;i<NS;i++)H[H_S+i]=t>.3?past7(i/NS):0;add(S7.gl,M,{h:S7.ht,w:[2,0,0,1],ns:1});
+    const w=new Geo(),up=nrm(ap(M,[0,0,1],0)),line=(col,q,x,y,k,i)=>{const a=ap(M,[q[0],q[1],4]),e=E7.toW(x,y,gz+3),r=G.ps*.36;w.mat(col,.45).tube(e,[e[0],e[1],e[2]+G.ps*7],a.map((v,j)=>v+up[j]*G.ps*k),a.map((v,j)=>v+up[j]*G.ps*3.4),r,24,8);w.mat('#121617',.5).tube(a,a.map((v,j)=>v+up[j]*G.ps*1.2),a.map((v,j)=>v+up[j]*G.ps*2.4),a.map((v,j)=>v+up[j]*G.ps*3.6),G.ps*.78,3,8);};
+    PN.J2.pads.forEach((q,i)=>line(i?'#2f3a39':'#c33b22',q,G.pw[i].x,G.pw[i].y,9+i,i));PN.J1.pads.slice(1,3).forEach((q,i)=>line(i?'#ff6a3a':'#d8a25e',q,G.rp.x+(i?5:-5),G.rp.y,9+i*2,i));E7.fill(S7.wire,w,true);
+    add(cut(S7.wire,Math.floor(S7.wire.n/6*sg(t,0,.3))*6),T(0,0,0));}
+  S7.ht=E7.htex(H,160,1,S7.ht);for(const i of I)if('h'in i)i.h=S7.ht;
+  E7.draw(I.filter(i=>i.m.n>0),{g:gz,c:o,r:G.ps*44});
+}
+function flat7(c,M,st){ // ohne WebGL: fertige Platine als Zeichnung
+  const P=(x,y)=>S7.cam.toP(ap(M,[x,y,0])),k=G.ps,box=(x,y,w,h,f)=>{c.fillStyle=f;c.beginPath();for(const q of[[x-w,y-h],[x+w,y-h],[x+w,y+h],[x-w,y+h]]){const s=P(...q);c.lineTo(s[0],s[1]);}c.fill();};
+  plan2(c,M,1,1);if(st<3)return;const n=st>4?lev():0;for(const p of PARTS){if(p.tht&&st<4)continue;const h={r:[.65,.6],c:[.65,.6],d:[.7,.6],so8:[1.95,2.4],so14:[1.95,4.3],sot:[1.45,.65],h4:[1.25,5.1],h2:[2.5,1.25]}[p.k],r=p.a?[h[1],h[0]]:h;box(p.x,p.y,r[0],r[1],p.k==='d'?(+p.n[1]<=n?C.sig:'#f3dcc6'):p.k==='c'?'#b48a58':'#14191a');}}
+function drawPcb(){const{c,d}=pcb,now=performance.now(),dt=Math.min(.05,(now-last7)/1000);last7=now;const r=pcb.el.querySelector('#pcbv').getBoundingClientRect(),mid=r.top+r.height/2;
+  if(run7&&!still.matches&&mid>0&&mid<innerHeight*1.02){pt=Math.min(5.999,pt+dt/DUR[Math.min(5,pt|0)]);if(pt>=5.99)run7=false,btn7();}
+  const st=Math.min(5,pt|0),t=pt-st;if(st!==step7){step7=st;msg7();}
+  if(st===5&&t>.35&&!plucked){plucked=true;if(!still.matches&&Math.abs(x)<.1&&drag===null)pluck();}else if(st<5)plucked=false;
+  c.setTransform(1,0,0,1,0,0);c.drawImage(pcb.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  filt();trace(c,G.r,1,pf);if(G.rb)trace(c,G.rb,1,pf);pad(c,G.rp.x,G.rp.y,G.small?9:12);for(const q of G.pw){if(!G.small){c.strokeStyle=C.copper;c.lineWidth=5;c.beginPath();c.moveTo(q.x,-4);c.lineTo(q.x,q.y);c.stroke();}pad(c,q.x,q.y,G.small?7:10);}
+  if(!S7.drag)S7.off=S7.off.map(q=>q*(still.matches?0:.97));const{o,M}=pose7(st,t),gl=E7&&(st>2||st===2&&t>.005);
+  if(E7)E7.cv.style.visibility=gl?'':'hidden';if(!E7&&st>1)flat7(c,M,st);else if(st<2||st===2&&t<.13)plan2(c,M,Math.min(st,1),st>1?1:t);if(gl)pcb3(M,o,st,t,still.matches?0:now);}
+function layout7(dpr,lx){
+  const v=box('pcbv',pcb),small=G.small,ex=G.edge;G.pv=v;G.ps=Math.min(v.w/(small?57:60),v.h/(small?42:44));
+  G.r=path([[lx,0],[lx,pcb.h]],G.fx.pts.at(-1)[2]);G.rb=null;
+  if(small){const X=v.x+16,y=v.y+v.h*.2,a=v.y-26;G.rb=path([[ex,a],[ex-20,a+20],[X+20,a+20],[X,a+40],[X,y]],G.r.pts[0][2]+a);G.rp={x:X,y};}else G.rp={x:lx,y:v.y+v.h*.3};{const X=v.x+v.w*(small?.5:.42),y=v.y+(small?24:14),q=small?20:28;G.pw=[{x:X+q,y},{x:X,y}];}
+  const l=small?0:Math.max(0,lx-90),t=Math.max(0,v.y-40),w=pcb.w-l,h=v.y+v.h-t+30;S7.cam={toW:(px,py,z)=>[(px-l-w/2)*(D-z)/D,-(py-t-h/2)*(D-z)/D,z],toP:p=>{const k=D/(D-p[2]);return[p[0]*k+w/2+l,-p[1]*k+h/2+t,k];}};
+  pcb.eng=()=>{if(!E7){E7=engine(pcb);if(E7)build7();}if(!E7)return;E7.size(l,t,w,h,dpr);}
+}
+const MSG7=[['Zuerst steht fest, was womit verbunden ist: Sensoranschluss, Verstärker, Referenz, Mikrocontroller und LEDs.','First comes what connects to what: sensor connector, amplifier, reference, microcontroller and LEDs.','Спершу визначаю, що з чим з’єднано: роз’єм сенсора, підсилювач, опорна напруга, мікроконтролер і світлодіоди.'],
+ ['Jedes Bauteil bekommt seinen Platz. Aus Luftlinien werden Leiterbahnen, die Masse liegt als Fläche auf der Rückseite.','Every part gets its place. Airwires turn into tracks, and ground becomes a plane on the back.','Кожна деталь отримує своє місце. Прямі зв’язки стають доріжками, а «земля» лягає суцільним шаром на звороті.'],
+ ['Bohren, Kupfer ätzen, Lötstopplack und Beschriftung auftragen: So wird aus den Daten eine Platine.','Drilling, etching the copper, adding solder mask and lettering: this is how the data becomes a board.','Свердління, травлення міді, паяльна маска й написи: так із файлу виходить плата.'],
+ ['Die Lotpaste kommt durch eine Schablone auf die Pads. Danach wird Bauteil für Bauteil aufgesetzt.','Solder paste goes onto the pads through a stencil. Then the parts are placed one by one.','Паяльну пасту наносять на майданчики крізь трафарет. Потім деталі ставлять одну за одною.'],
+ ['Hitze schmilzt die Paste und verbindet die kleinen Bauteile. Die Stiftleisten werden von hinten mit dem Lötkolben gelötet.','Heat melts the paste and joins the small parts. The pin headers are soldered from the back with an iron.','Тепло плавить пасту й припаює дрібні деталі. Штирові роз’єми паяють зі звороту паяльником.'],
+ ['Strom an, Sensor dran: Die LEDs zeigen, wie stark sich der Balken ganz oben auf der Seite gerade biegt.','Power on, sensor connected: the LEDs show how far the beam at the top of the page is bending right now.','Живлення є, сенсор під’єднано: світлодіоди показують, як сильно зараз вигинається балка вгорі сторінки.']];
+const FACT=[()=>tr(`${PARTS.length} Bauteile, ${NC7} Netze`,`${PARTS.length} parts, ${NC7} nets`,`Деталей: ${PARTS.length}, кіл: ${NC7}`),()=>tr('54 × 27 mm, 2 Lagen','54 × 27 mm, 2 layers','54 × 27 мм, 2 шари'),()=>tr(`${HOLES.length} Bohrungen`,`${HOLES.length} holes`,`Отворів: ${HOLES.length}`),()=>tr(`${SMD.length} SMD-Bauteile, ${SPAD.length} Pads`,`${SMD.length} SMD parts, ${SPAD.length} pads`,`SMD-деталей: ${SMD.length}, майданчиків: ${SPAD.length}`),()=>tr(`${SPAD.length} Lötstellen SMD, ${TPAD.length} THT`,`${SPAD.length} SMD joints, ${TPAD.length} THT`,`Паяних з’єднань: ${SPAD.length} SMD, ${TPAD.length} THT`),()=>`${num(Math.abs(x*EMAX)<.5?0:x*EMAX,0)} ${tr('µm/m','µm/m','мкм/м')}, LED ${lev()}/5`],NC7=new Set(NETS.map(n=>n.net)).size+1;
+function msg7(){const i=Math.max(0,step7),b=$('step');b.querySelector('p').textContent=MSG7[i][lg];b.querySelector('code').textContent=FACT[i]();document.querySelectorAll('#steps button').forEach((q,k)=>q.setAttribute('aria-pressed',k===i));$('pluck5').style.visibility=i===5?'':'hidden';btn7();}
+function btn7(){const b=$('play7');b.hidden=still.matches;b.textContent=run7?tr('Anhalten','Pause','Пауза'):pt>=5.99?tr('Von vorn','Replay','Спочатку'):tr('Weiter','Continue','Далі');}
+$('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('step').setAttribute('aria-live','polite');const i=+b.dataset.s;pt=still.matches?i+STILL[i]*.999:i;run7=true;step7=i;msg7();if(still.matches)paint();else wake();});
+$('play7').onclick=()=>{if(pt>=5.99){pt=0;run7=true;}else run7=!run7;btn7();wake();};
+{const b=$('pcbv');let id=null,p=[0,0],o=[0,0];b.addEventListener('pointerdown',e=>{id=e.pointerId;b.setPointerCapture(id);p=[e.clientX,e.clientY];o=[...S7.off];S7.drag=true;b.classList.add('drag');});
+ b.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;S7.off=[clamp(o[0]+(e.clientX-p[0])*.006,-1,1),clamp(o[1]+(e.clientY-p[1])*.006,-.7,.7)];if(still.matches)paint();});
+ const up=e=>{if(e.pointerId===id){id=null;S7.drag=false;b.classList.remove('drag');}};b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);}
+
+/* ---------- Geometrie ---------- */
+const hero=mk('hero'), amp=mk('amp'), mcu=mk('mcu'), flt=mk('flt'), pcb=mk('pcb'), wkz=mk('wkz'), proj=mk('proj'), weg=mk('weg'), dat=mk('dat'), kon=mk('kon'), ALL=[hero,amp,mcu,flt,pcb,wkz,proj,weg,dat,kon]; let G={};
+function mk(id){const el=$(id),cv=el.querySelector('canvas');return{el,cv,c:cv.getContext('2d'),bg:document.createElement('canvas'),on:id==='hero',w:0,h:0};}
+const box=(id,s)=>{const r=$(id).getBoundingClientRect(),o=s.el.getBoundingClientRect();return{x:r.left-o.left,y:r.top-o.top,w:r.width,h:r.height};};
+let scaleCap=2;
+function layout(){
+  const dpr=Math.min(devicePixelRatio||1,scaleCap);
+  for(const s of ALL){ s.w=s.el.clientWidth;s.h=s.el.clientHeight;s.d=dpr;}
+  const b=box('beam',hero), s1=box('s1',hero), chip=box('chip',amp), s2=box('s2',amp), small=hero.w<=820;
+  const edge=hero.w-(small?14:Math.max(22,parseFloat(getComputedStyle(hero.el).paddingLeft)*.42));
+  const cw=small?44:84, clampX=edge-(small?20:34)-cw, tipX=b.x+(small?44:b.w*.13), th=small?12:18;
+  const y0=b.y+b.h*(small?.36:.42);
+  G={b,s1,s2,small,edge,cw,clampX,L:clampX-tipX,y0,th,ox:small?14:26,oy:small?20:34,amp:Math.min(b.h*(small?.22:.23),130)};
+  const gx=clampX-G.L*.075, padY=y0-G.oy-(small?26:44);
+  G.pad={x:gx,y:padY};
+  const sx=s1.x+s1.w*(small?.82:.7), sy=s1.y+s1.h;
+  G.a=path([[gx,padY],[sx,padY-Math.abs(gx-sx)],[sx,sy]].map(p=>[p[0],Math.max(p[1],sy)]));
+  G.t=path([[gx,padY],[edge-22,padY],[edge,padY+22],[edge,hero.h]]);
+  const bb=box('board',mcu),tx=G.tx=bb.x+bb.w*(small?.78:.74),cy=chip.y+chip.h*(small?.5:.44), cwid=small?120:170, cx=chip.x+chip.w*.42; G.chip={x:cx-cwid/2,y:cy-42,w:cwid,h:84};
+  const pi=cx+cwid*.375,po=cx+cwid*.125,ty=cy-(small?74:92);
+  G.in=path([[edge,0],[edge,ty-22],[edge-22,ty],[pi+14,ty],[pi,ty+14],[pi,cy-60]],G.t.len);
+  G.o=path([[po,cy+60],[po,s2.y]],G.t.len+G.in.len+60);
+  G.x=path(small?[[tx,s2.y+s2.h],[tx,s2.y+s2.h+22],[tx+20,s2.y+s2.h+42],[edge-20,s2.y+s2.h+42],[edge,s2.y+s2.h+62],[edge,amp.h]]:[[tx,s2.y+s2.h],[tx,amp.h]],G.t.len+G.in.len+G.o.len+60);
+  layout3(dpr);layout4(dpr);layout5(dpr);layout6(dpr);
+  hero.lines=[G.a,G.t];hero.seed=7; amp.lines=[G.in,G.o,G.x];amp.seed=23; mcu.lines=[G.m,G.y];mcu.seed=41; flt.lines=[G.f,G.fm,G.fx];flt.seed=67; pcb.lines=[G.r,...(G.rb?[G.rb]:G.pw.map(q=>path([[q.x,0],[q.x,q.y]])))];pcb.seed=77; wkz.lines=[G.q];wkz.seed=109; proj.lines=[G.p];proj.seed=88; weg.lines=[G.w];weg.seed=131; dat.lines=G.db?[G.d,G.db]:[G.d];dat.seed=154; kon.lines=[G.k1,G.k2];kon.seed=201;
+  for(const s of ALL){const q=[s.w,s.h,s.d,lg,ukf,JSON.stringify(s.lines.map(l=>l.p))].join();if(q!==s.sig){s.sig=q;s.dirty=true;}} // nur neu zeichnen, was sich geändert hat
+  paint();
+}
+function path(p,off=0){ // Linienzug in gleich lange Stücke teilen
+  const pts=[];let len=0;const st=7;
+  for(let i=1;i<p.length;i++){const[a,b]=p[i-1],dx=p[i][0]-a,dy=p[i][1]-b,l=Math.hypot(dx,dy);if(l<.5)continue;
+    const n=Math.max(1,Math.round(l/st));for(let k=0;k<n;k++)pts.push([a+dx*k/n,b+dy*k/n,off+len+l*k/n]);len+=l;}
+  pts.push([...p[p.length-1],off+len]);return{p,pts,len};
+}
+/* Platine: feste Leiterbahnen. Sie weichen Text, Bauteilen und einander aus, wie auf einer echten Lage. */
+function board(s,live,seed){
+  const c=s.bg.getContext('2d');c.setTransform(s.d,0,0,s.d,0,0);c.fillStyle=C.mask;c.fillRect(0,0,s.w,s.h);
+  const o=s.el.getBoundingClientRect(),m=G.small?12:22,keep=[...s.el.querySelectorAll('h1,h2,p,.gain,.parts,#board,#s3,#part,#spec,#s4,#pcbv,#step,.row,.list,.langs,.find,#mem,#res,#sw,.foot,#state6,.btn,.hint span,.read,.scope,.out,#chip,.next,#state'),...(s===hero?document.querySelectorAll('header a,header button'):[])]
+    .map(e=>{const b=e.getBoundingClientRect();return[b.left-o.left-m,b.top-o.top-m,b.right-o.left+m,b.bottom-o.top+m];});
+  if(s===hero)keep.push([G.clampX-G.L*.2,G.pad.y-16,G.edge+12,G.y0+90]);
+  const cell=13,used=new Set(),key=(x,y)=>(x/cell|0)+','+(y/cell|0);
+  const mark=(x,y)=>{for(let a=-1;a<2;a++)for(let b=-1;b<2;b++)used.add(key(x+a*cell,y+b*cell));};
+  for(const t of live)for(const q of t.pts)mark(q[0],q[1]);
+  let r=seed;const rnd=()=>(r=(r*16807)%2147483647)/2147483647;rnd();rnd();
+  c.lineCap='round';c.lineJoin='round';const want=G.small?5:9;
+  for(let g=0,tries=0;g<want&&tries<500;tries++){
+    const lanes=2+(rnd()*4|0),gap=11,y=rnd()*s.h,left=rnd()<.5,x1=s.w*(.04+rnd()*.5),d=(rnd()<.5?-1:1)*(30+rnd()*130),A=Math.abs(d),X=t=>left?t:s.w-t,L=[];
+    for(let k=0;k<lanes;k++){const yy=y+k*gap,off=(d>0?-1:1)*k*gap*.42;L.push([[X(-10),yy],[X(x1+off),yy],[X(x1+off+A),yy+d],[X(x1+off+A+40+rnd()*150),yy+d]]);}
+    const pts=[];for(const l of L)for(let i=1;i<4;i++){const[a,b]=[l[i-1],l[i]],n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/6);for(let k=0;k<=n;k++)pts.push([a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n]);}
+    if(pts.some(([a,b])=>b<8||b>s.h-8||used.has(key(a,b))||keep.some(q=>a>q[0]&&a<q[2]&&b>q[1]&&b<q[3])))continue;
+    pts.forEach(q=>mark(...q));g++;
+    for(const l of L){c.strokeStyle=C.track;c.lineWidth=3;c.beginPath();l.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke();
+      const e=l[3];c.fillStyle=C.track;c.beginPath();c.arc(e[0],e[1],6,0,TAU);c.fill();c.fillStyle=C.mask;c.beginPath();c.arc(e[0],e[1],2.4,0,TAU);c.fill();}
+  }
+}
+/* ---------- Zeichnen ---------- */
+const SPEED=620; // px/s, mit denen das Signal läuft
+function trace(c,t,gain=1,src=past){
+  c.lineCap='round';c.lineJoin='round';c.strokeStyle=C.copper;c.lineWidth=5;c.beginPath();t.p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke();
+  c.strokeStyle=C.sig;
+  for(let i=1;i<t.pts.length;i++){const a=t.pts[i-1],b=t.pts[i],m=clamp(Math.abs(src(b[2]/SPEED))*gain*1.25,0,1);
+    if(m<.03)continue;c.globalAlpha=Math.min(1,m*1.7);c.lineWidth=4+m*7;c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.stroke();}
+  c.globalAlpha=1;
+}
+function pad(c,x,y,r=9){c.fillStyle=C.copper;c.beginPath();c.arc(x,y,r,0,TAU);c.fill();c.fillStyle=C.mask;c.beginPath();c.arc(x,y,r*.4,0,TAU);c.fill();}
+function grid(c,s){
+  c.fillStyle=C.mask2;c.beginPath();c.roundRect(s.x,s.y,s.w,s.h,8);c.fill();c.strokeStyle=C.silk;c.lineWidth=1.5;c.stroke();
+  c.strokeStyle=C.track;c.lineWidth=1;c.beginPath();
+  for(let i=1;i<8;i++){const X=Math.round(s.x+s.w*i/8)+.5;c.moveTo(X,s.y+4);c.lineTo(X,s.y+s.h-4);}
+  for(let i=1;i<4;i++){const Y=Math.round(s.y+s.h*i/4)+.5;c.moveTo(s.x+4,Y);c.lineTo(s.x+s.w-4,Y);}c.stroke();
+}
+function wave(c,s,f,col,lw,delay=0,win=3.4){
+  c.save();c.beginPath();c.rect(s.x+3,s.y+3,s.w-6,s.h-6);c.clip();c.strokeStyle=col;c.lineWidth=lw;c.lineJoin='round';c.beginPath();
+  const n=Math.min(480,s.w/1.5|0);for(let i=0;i<=n;i++){const X=s.x+s.w*i/n,Y=s.y+s.h/2-f(past(delay+win*(1-i/n)))*s.h*.44;i?c.lineTo(X,Y):c.moveTo(X,Y);}c.stroke();c.restore();
+}
+const mix=(a,b,t)=>`rgb(${a.map((q,i)=>Math.round(q+(b[i]-q)*t)).join()})`, ALU=[196,205,200], HOT=[255,106,58], COLD=[86,150,214];
+function beam(c){
+  const{clampX,L,y0,th,ox,oy,cw,small}=G, d=x*G.amp, w=u=>y0+d*(3*u*u-u*u*u)/2, X=u=>clampX-u*L, S=40;
+  const q=(p,f)=>{c.fillStyle=f;c.beginPath();p.forEach((a,i)=>i?c.lineTo(...a):c.moveTo(...a));c.closePath();c.fill();};
+  // Schatten auf der Platine
+  c.globalAlpha=.28;c.fillStyle='#000';c.beginPath();c.moveTo(X(0),y0+46);for(let i=0;i<=S;i++)c.lineTo(X(i/S)+10,w(i/S)*.5+(y0+46)*.5);for(let i=S;i>=0;i--)c.lineTo(X(i/S)+10,w(i/S)*.5+(y0+46)*.5+th);c.fill();c.globalAlpha=1;
+  for(let i=S-1;i>=0;i--){const a=i/S,b=Math.min(1,(i+1.06)/S),e=x*(1-(a+b)/2),k=clamp(Math.abs(e)*1.1,0,1),col=mix(ALU,e>0?HOT:COLD,k);
+    q([[X(a),w(a)],[X(b),w(b)],[X(b)+ox,w(b)-oy],[X(a)+ox,w(a)-oy]],col);
+    q([[X(a),w(a)],[X(b),w(b)],[X(b),w(b)+th],[X(a),w(a)+th]],mix([118,132,128],e>0?COLD:HOT,k*.55));}
+  // Dehnungsmessstreifen auf der Oberseite
+  const P=(u,t)=>[X(u)+ox*t,w(u)-oy*t],u0=.045,u1=.045+(small?.15:.105);
+  q([P(u0,.12),P(u1,.12),P(u1,.88),P(u0,.88)],'#f0c98a');
+  c.strokeStyle='#7a3d12';c.lineWidth=small?1.3:2;c.lineJoin='round';c.beginPath();const m=7,us=u0+.018,ue=u1-.01;
+  c.moveTo(...P(u0+.004,.2));for(let i=0;i<m;i++){const t=.2+.6*i/(m-1);c.lineTo(...P(i%2?ue:us,t));c.lineTo(...P(i%2?us:ue,t));}c.lineTo(...P(u0+.004,.8));c.stroke();
+  // Drähte zum Anschluss
+  c.strokeStyle=C.copper;c.lineWidth=2.5;for(const t of[.2,.8]){const a=P(u0+.004,t);c.beginPath();c.moveTo(...a);c.quadraticCurveTo(a[0]+4,(a[1]+G.pad.y)/2-8,G.pad.x+(t>.5?5:-5),G.pad.y);c.stroke();}
+  // Einspannung
+  const hy=small?34:56;q([[clampX,y0-hy],[clampX+cw,y0-hy],[clampX+cw,y0+hy+th],[clampX,y0+hy+th]],'#2b3b38');
+  q([[clampX,y0-hy],[clampX+cw,y0-hy],[clampX+cw+ox*.5,y0-hy-oy*.5],[clampX+ox*.5,y0-hy-oy*.5]],'#40544f');
+  q([[clampX+cw,y0-hy],[clampX+cw+ox*.5,y0-hy-oy*.5],[clampX+cw+ox*.5,y0+hy+th-oy*.5],[clampX+cw,y0+hy+th]],'#1d2a28');
+  for(const yy of[y0-hy*.58,y0+hy*.58+th]){const r=small?6:10,X0=clampX+cw/2;c.fillStyle='#a9b5b0';c.beginPath();c.arc(X0,yy,r,0,TAU);c.fill();c.fillStyle='#2b3b38';c.beginPath();for(let i=0;i<6;i++)c.lineTo(X0+Math.cos(i*TAU/6)*r*.52,yy+Math.sin(i*TAU/6)*r*.52);c.fill();}
+  tip.style.transform=`translate(${X(1)+ox/2-G.b.x}px,${w(1)-oy/2-G.b.y}px)`;
+}
+const tip=$('tip');
+let gain=500;const VMAX=2.5, vout=s=>mV(s*EMAX)/1000*gain;
+function drawHero(){const{c,d}=hero;c.setTransform(1,0,0,1,0,0);c.drawImage(hero.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  trace(c,G.a);trace(c,G.t);grid(c,G.s1);wave(c,G.s1,s=>s*.95,C.sig,3);pad(c,G.pad.x,G.pad.y,G.small?9:12);if(E1)hero3();else beam(c);}
+function drawAmp(){const{c,d}=amp,k=G.chip,g=clamp(gain/1000,.06,1.4);c.setTransform(1,0,0,1,0,0);c.drawImage(amp.bg,0,0);c.setTransform(d,0,0,d,0,0);
+  trace(c,G.in);trace(c,G.o,g);trace(c,G.x,g);c.fillStyle=C.copper;for(let i=0;i<4;i++)for(const q of[-1,1]){c.beginPath();c.roundRect(k.x+k.w*(i+.5)/4-9,k.y+k.h/2+q*60-12,18,24,3);c.fill();}
+  if(E2)amp3();else chip2(c,k);
+  grid(c,G.s2);const L=(G.o.pts.at(-1)[2])/SPEED;
+  c.strokeStyle=C.dim;c.setLineDash([6,6]);c.lineWidth=1.5;c.beginPath();for(const q of[-1,1]){const Y=G.s2.y+G.s2.h/2-q*G.s2.h*.36;c.moveTo(G.s2.x+4,Y);c.lineTo(G.s2.x+G.s2.w-4,Y);}c.stroke();c.setLineDash([]);
+  wave(c,G.s2,s=>clamp(vout(s)/VMAX,-1,1)*.82,C.sig,3.5,L);
+  c.fillStyle=C.dim;c.font='14px '+getComputedStyle(document.body).fontFamily;c.fillText('+2'+(en?'.':',')+'5 '+tr('V','V','В'),G.s2.x+10,G.s2.y+G.s2.h*.14-7);c.fillText('−2'+(en?'.':',')+'5 '+tr('V','V','В'),G.s2.x+10,G.s2.y+G.s2.h*.86+19);
+}
+function chip2(c,k){c.fillStyle=C.copper;for(let i=0;i<4;i++){const X=k.x+k.w*(i+.5)/4;c.fillRect(X-5,k.y-11,10,k.h+22);}
+  c.fillStyle='#141a19';c.beginPath();c.roundRect(k.x,k.y,k.w,k.h,5);c.fill();}
+function dress(s){s.dirty=false;for(const k of[s.cv,s.bg]){k.width=Math.round(s.w*s.d);k.height=Math.round(s.h*s.d);}board(s,s.lines,s.seed);s.eng?.();}
+function paint(){if(!G.b)return;for(const s of ALL)if(s.on&&s.dirty)dress(s);if(hero.on)drawHero();if(amp.on)drawAmp();if(mcu.on)drawMcu();if(flt.on)drawFlt();if(pcb.on)drawPcb();if(wkz.on)drawList(wkz,G.q,G.qp);if(proj.on)drawList(proj,G.p,G.pp);if(weg.on)drawList(weg,G.w,G.wp);if(dat.on)drawDat();if(kon.on)drawKon();}
+
+/* ---------- Anzeige ---------- */
+let tick=0,stateNow='';
+const num=(n,k)=>n.toFixed(k).replace('-','−').replace('.',en?'.':',');
+function readout(){
+  const e=x*EMAX;$('rE').textContent=num(Math.abs(e)<.5?0:e,0);$('rU').textContent=num(Math.abs(mV(e))<.005?0:mV(e),2);
+  tip.setAttribute('aria-valuenow',Math.round(x*100));
+  let pk=0;for(let i=0;i<FS*3.4;i+=3)pk=Math.max(pk,Math.abs(hist[(head-i+N)%N]));
+  const p=vout(pk),st=pk<.05?'idle':p>VMAX?'clip':p<.35?'low':'ok';
+  if(st!==stateNow){stateNow=st;state();}
+  if(mcu.on)codeLive();if(flt.on)msg4();if(pcb.on&&step7===5)$('step').querySelector('code').textContent=FACT[5]();
+}
+const MSG={idle:['Kein Signal: Der Balken ist in Ruhe.','No signal: the beam is at rest.','Немає сигналу: балка в спокої.'],low:['Zu klein: Das Signal nutzt den Messbereich kaum aus.','Too small: the signal barely uses the measuring range.','Замало: сигнал майже не використовує діапазон вимірювання.'],ok:['Gut: Das Signal füllt den Messbereich.','Good: the signal fills the measuring range.','Добре: сигнал заповнює діапазон вимірювання.'],clip:['Übersteuert: Die Spitzen sind abgeschnitten und verloren.','Clipped: the peaks are cut off and lost.','Перевантаження: вершини сигналу зрізано й утрачено.']};
+const state=()=>$('state').textContent=stateNow?MSG[stateNow][lg]:'';
+
+/* ---------- Schleife: läuft nur, wenn sichtbar ---------- */
+let raf=0,last=0,slow=0;
+function loop(t){raf=0;if(document.hidden||still.matches)return;
+  const dt=Math.min((t-last)/1000||0,.05);last=t;acc+=dt;while(acc>=1/FS){step();acc-=1/FS;}
+  paint();if(++tick%8===0)readout();
+  slow=slow*.95+(dt>.026?.05:0);if(slow>.6&&scaleCap>1){scaleCap=1;slow=0;layout();} // langsames Gerät: geringere Auflösung
+  if(ALL.some(s=>s.on))wake();}
+function wake(){if(!raf&&!still.matches)raf=requestAnimationFrame(loop);}
+
+/* ---------- Bedienung ---------- */
+const B=$('beam');let base=0,pid=null;
+B.addEventListener('pointerdown',e=>{if(e.target.closest('.btn'))return;if(e.pointerType!=='mouse'&&e.target!==tip)return;
+  pid=e.pointerId;B.setPointerCapture(pid);B.classList.add('drag');base=e.clientY-x*G.amp;drag=x;if(e.target===tip)e.preventDefault();wake();});
+B.addEventListener('pointermove',e=>{if(e.pointerId!==pid)return;drag=clamp((e.clientY-base)/G.amp,-1,1);if(still.matches){x=drag;hist[head]=x;readout();paint();}});
+const drop=e=>{if(e.pointerId!==pid)return;pid=null;drag=null;B.classList.remove('drag');if(still.matches){prefill();x=0;readout();paint();}};
+B.addEventListener('pointerup',drop);B.addEventListener('pointercancel',drop);
+tip.addEventListener('keydown',e=>{const k={ArrowUp:-.2,ArrowDown:.2}[e.key];
+  if(k){e.preventDefault();drag=clamp((drag??0)+k,-1,1);if(still.matches){x=drag;readout();paint();}wake();}
+  else if(e.key===' '||e.key==='Enter'||e.key==='Escape'){e.preventDefault();if(drag===null)pluck();else{drag=null;if(still.matches){x=0;prefill();readout();paint();}}}});
+tip.addEventListener('blur',()=>{if(pid===null)drag=null;});
+$('pluck').onclick=pluck;$('pluck2').onclick=pluck;$('pluck3').onclick=pluck;$('pluck4').onclick=pluck;$('pluck5').onclick=pluck;
+const setGain=()=>{gain=10**+$('gain').value;const r=gain<100?Math.round(gain):Math.round(gain/10)*10;gain=r;$('gOut').textContent=r.toLocaleString(CODE[lg])+'×';readout();if(still.matches)paint();};
+$('gain').addEventListener('input',setGain);
+const CODE=['de','en','uk'],NAME=['Deutsch','English','Українська'],TITLE=[document.title,'Roman Sliusar – Measurement, Electronics, Software','Роман Слюсар – вимірювальна техніка, електроніка, програми'];
+function setLang(n,ready=true){lg=n;en=n===1;document.documentElement.lang=CODE[n];document.title=TITLE[n];
+  document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.de??=e.textContent;e.textContent=e.dataset[CODE[n]];});
+  document.querySelectorAll('[data-en-label]').forEach(e=>{e.dataset.deLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',e.dataset[CODE[n]+'Label']);});
+  const b=$('lang');[...b.children].forEach((q,i)=>q.classList.toggle('on',i===n));b.setAttribute('aria-label','DE EN UA, '+tr('Sprache wechseln zu ','switch language to ','змінити мову на ')+NAME[(n+1)%3]);
+  if(n===2&&!ukf)Promise.all(UKF.map(f=>document.fonts.load(f,'Гц'))).catch(()=>{}).then(()=>{ukf=1;if(ready||begun)layout();});
+  if(ready){state();setGain();setRate();setCut();showPart();topics();msg6();msg7();layout();}}
+const UKF=['700 20px "Sofia Sans Semi Condensed"','500 20px "Sofia Sans"'];let begun=false;
+$('lang').onclick=()=>{const n=(lg+1)%3;setLang(n);try{history.replaceState(null,'',location.pathname+(n?'?lang='+CODE[n]:'')+location.hash);}catch{}};
+{const n=CODE.indexOf(new URLSearchParams(location.search).get('lang'));if(n>0)setLang(n,false);}
+
+function start(){
+begun=true;tip.style.opacity=1;
+const io=new IntersectionObserver(l=>{for(const e of l)ALL.find(s=>s.el===e.target).on=e.isIntersecting;last=performance.now();if((mcu.on||flt.on)&&!hero.on&&!pcb.on&&stateNow==='idle'&&drag===null&&!still.matches)pluck();paint();wake();});ALL.forEach(s=>io.observe(s.el));
+document.addEventListener('visibilitychange',()=>{last=performance.now();wake();});
+still.addEventListener('change',()=>{if(still.matches){prefill();x=0;v=0;}btn7();layout();wake();});
+let dim='';const dims=()=>ALL.map(s=>s.el.clientWidth+'x'+s.el.clientHeight).join();new ResizeObserver(()=>{const d=dims();if(d!==dim){dim=d;layout();}}).observe(document.body);
+if(still.matches){prefill();pt=5.999;}else setTimeout(()=>{if(drag===null)pluck();},500);
+setGain();setRate();setCut();showPart();topics();msg6();msg7();dim=dims();layout();wake();
+const idle=window.requestIdleCallback||(f=>setTimeout(f,60));
+const pre=new IntersectionObserver(l=>{for(const e of l)if(e.isIntersecting){const s=ALL.find(s=>s.el===e.target);idle(()=>{if(s.dirty)dress(s);});}},{rootMargin:'70% 0px'});ALL.forEach(s=>pre.observe(s.el));
+}
+const fonts=Promise.all(['700 20px "Barlow Semi Condensed"','500 20px Barlow','400 20px "JetBrains Mono"'].map(f=>document.fonts.load(f))).catch(()=>{});
+requestAnimationFrame(()=>setTimeout(()=>Promise.race([fonts,new Promise(q=>setTimeout(q,1500))]).then(start),0)); // erst der Text, dann die Bilder
+})();
+</script>
 </body>
-
 </html>

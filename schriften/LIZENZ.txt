@@ -1,0 +1,5 @@
+Schriften auf dieser Seite, von Google Fonts, Lizenz: SIL Open Font License 1.1 (https://openfontlicense.org)
+Barlow, Barlow Semi Condensed: The Barlow Project Authors, https://github.com/jpt/barlow
+Sofia Sans, Sofia Sans Semi Condensed: The Sofia Sans Project Authors, https://github.com/lettersoup/Sofia-Sans
+JetBrains Mono: The JetBrains Mono Project Authors, https://github.com/JetBrains/JetBrainsMono
+Geaendert: In den beiden Dateien von Sofia Sans sind die ueblichen kyrillischen Buchstabenformen als Standard eingestellt (sonst bulgarische Formen). Die uebrigen Dateien sind unveraendert.
